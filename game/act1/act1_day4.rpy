@@ -262,15 +262,23 @@ label act1_day4:
     s "I'll go get some napkins from the bathroom for us all."
     show monika om at f41
     m "Good idea Sayori."
-    hide sayori
+    hide sayori with moveoutright
     show monika forward at t11
     mc "Don't get lost now, young lady"
-    s "Yes DAD~"
+    show sayori turned om oe at peak_left
+    s "Yes {ib}DAD{ib}"
+    hide sayori
+    show monika forward happ ce cm
     "We both giggle to each other as she skips out of the room."
+    show monika oe
     mc "Wow! Cupcakes and tea? Is this a common thing or just for special occasions."
+    show monika om lpoint at f11
     m "Well, you joining was quite the special occasion, so Natsuki wanted to do something special for it."
+    show monika cm at t11
     mc "I'm pretty sure I'm not high enough on her list to make cupcakes for."
+    show monika ldown rhip om at f11
     m "Don't sell yourself short. Sure, she'll deny it, but this celebration is for you in a way."
+    show monika lean happ om oe at f11
     m "I mean, you are worth the effort after all."
     mc "It- uh, Wha-"
     "As I start to fluster in my shock, Monika looks over and starts to blush and giggle."
