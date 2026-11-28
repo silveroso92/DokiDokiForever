@@ -282,8 +282,11 @@ label act1_day4:
     m "I mean, you are worth the effort after all."
     mc "It- uh, Wha-"
     "As I start to fluster in my shock, Monika looks over and starts to blush and giggle."
+    show monika forward happ rhip lpoint om oe at f11
     m "Come on, let's push these desks together so we can sit as a group."
+    show monika cm at t11
     "My squeaky voiced response didn't help my embarrassment."
+    show monika ce
     mc "Uhyeahokay-"
     scene bg club_desktable
     with dissolve_scene_half
@@ -295,24 +298,42 @@ label act1_day4:
     "She's just being nice"
     "Not all girls who are nice to you have ulterior motives."
     "Right?"
-    hide monika
+    show monika forward at t44
     "Right."
     "It's probably because I'm the only guy here."
     "Yeah. That's it!"
-    show yuri turned at t43
+    show yuri turned happ at t43
     show natsuki turned at t42
     "As we're finishing, Natsuki and Yuri arrive to set down the tea and cupcakes."
-    show sayori turned at t41
+    show sayori turned at t41 with moveinright
     "Sayori comes back in with a stack of paper towels from the bathroom and sets them in the middle of the tables."
-    show monika forward at t44
+    show monika at sink
+    show yuri at sink
+    show sayori at sink
     "As we all sit down, Natsuki takes everyone's attention with her reveal."
+    show natsuki om at f42
     n "Feast your eyes on these!"
+    show natsuki cm at t42
     "She opens the container to reveal 5 cupcakes that are decorated to look like cats."
+    show monika
+    show yuri 
+    show sayori
     "Everyone shows Natsuki appreciation for the design as she walks around and hands one to everyone."
+    show natsuki at t44 zorder 2
+    pause 1.0
+    show natsuki at t42 zorder 2
+    pause 1.0
+    show natsuki at player_perspective
+    pause 1.0
+    show natsuki at t31
     "When she gets to Sayori she begins to close the container without providing the last cupcake."
+    show sayori tap pout 
     "Sayori begins to give Natsuki the puppy dog eyes as Natsuki struggles to keep a straight face."
+    show natsuki om ce at f31
     n "Pfft.. Alright alright. Here you go."
+    
     "Sayori holds the cupcake with both hands as if it's an ancient artifact."
+    
     s "Thank you thank you thank you thank you!"
     n "It's no biggie. I already figured you wanted two. Why else would I bring 6 for the 5 of us?"
     n "Alright everyone. Enjoy!"
