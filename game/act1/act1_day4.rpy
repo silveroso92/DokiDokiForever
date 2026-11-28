@@ -331,11 +331,15 @@ label act1_day4:
     "Sayori begins to give Natsuki the puppy dog eyes as Natsuki struggles to keep a straight face."
     show natsuki om ce at f31
     n "Pfft.. Alright alright. Here you go."
-    
+    show natsuki cm at t31
+    show sayori at t41
     "Sayori holds the cupcake with both hands as if it's an ancient artifact."
-    
+    show sayori turned happ ce om at f41 zorder 2
     s "Thank you thank you thank you thank you!"
+    show sayori cm at t41
+    show natsuki om at f42
     n "It's no biggie. I already figured you wanted two. Why else would I bring 6 for the 5 of us?"
+    show natsuki
     n "Alright everyone. Enjoy!"
     hide yuri
     hide natsuki
@@ -350,41 +354,57 @@ label act1_day4:
     "The rich chocolate cake almost melts in my mouth as the creamy frosting pairs its sweetness with the richness of the chocolate."
     mc "This is the best cupcake I've ever had."
     show natsuki turned turned at t33
-    "Natsuki begins to grin"
+    pause 1.0 #"Natsuki begins to grin"
+    show natsuki om at f33
     n "You got that right! I am a pro after all."
     "I then point to Sayori."
     show sayori turned at t31
     mc "Can I get half of that?"
+    show sayori om at f33
     s "What? No!"
+    hide natsuki
+    show sayori cm at t11 
     mc "You had one already! Plus this is way too good to just be one!"
+    show sayori om 
     "Sayori then places the entire cupcake in her mouth."
+    show sayori cm at f11
     s "Mawe iw nawhw"
     "As she tries to chew, I shake my head at her as the girls laugh."
     show sayori turned at t32
-    show yuri turned at t31
+    show yuri turned at f31
     y "Really now, Sayori. This is quite unbecoming of the vice president of our club."
+    show yuri at dip
     "She sets a full cup of tea next to Sayori and begins to pour some for me."
     mc "Sorry Yuri. I'm pretty sure that it's my influence."
+    show natsuki turned om at f33 
     n "Either that or the sugar is getting to her."
     hide natsuki
     hide sayori
     show yuri turned at t11
+    pause 0.5
+    show yrui at dip
     "Yuri places a cup of tea next to me as she sets the kettle back down."
     hide yuri
     "While I'm not much of a fan of tea, I guess I can drink it to be polite."
     "As I prepare for a bitter, earthy taste in my mouth, I am surprised by the fragrant taste that somehow blends perfectly with the cupcakes."
     mc "This tea is amazing! What kind of tea is it?"
-    show yuri turned at t11
-    "Yuri begins to smile widely. She closes her eyes as she goes over her secret."
+    show yuri turned happ cm ce at t11
+    pause 1.0 #"Yuri begins to smile widely. She closes her eyes as she goes over her secret."
+    show yuri turned om at f11
     y "Well thank you, [player]. It is my personally curated blend of Oolong."
     show yuri at t32
-    show sayori turned at t31
+    show sayori turned at f31
     s "So there's pork in it?"
+    show yuri 
     "Yuri is thrown off by the question."
-    "Her face is left perplexed like she doesn't even know where to start with that question."
-    y "Uhh....Why would there be-"
-    show natsuki turned at t33
-    n "No, you dummy. It's just a bunch of tea leaves."
+    pause 1.0 #"Her face is left perplexed like she doesn't even know where to start with that question."
+    show yuri om at f32
+    y "Uhh....Why would there be...I mean, I am certain there...hrrrmmmm"
+    show yuri cm at t32
+    show natsuki turned om at f33
+    n "No, silly. It's just a bunch of tea leaves."
+    show natsuki cm at t33 
+    show sayori om at t31
     s "Okay!"
     hide yuri
     hide natsuki
@@ -394,126 +414,234 @@ label act1_day4:
     hide sayori
     show monika at t11
     "As she takes a sip of her tea, her eyes meet mine."
-    show monika at t41
-    show yuri turned at t43
+    show monika at t11
+    show yuri turned at f44
     y "Oh, is the tea too hot Monika?"
+    show yuri cm at t44
+    show monika om at f11
     m "Huh?"
-    show natsuki turned at t44
+    show monika cm at t11
+    show natsuki turned om at f44
     n "Yeah, are you okay? You're looking a bit red?"
-    "Monika's face goes from a light blush to full on crimson."
+    show natsuki cm at t44  
+    show monika at t11
+    pause 0.5#"Monika's face goes from a light blush to full on crimson."
+    show monika at f11
     m "Oh, yes. It is quite hot."
+    show monika
     m "But the fragrance was so great, I couldn't wait to try it!"
+    show monika at dip 
     "She begins to blow the tea as she takes another sip and sits it back down."
     scene bg club_desktable
     with dissolve
     "As we finish the refreshments, I offer to take everyone's trash to throw away."
     "It's the least I could do for what they all did today."
     "As Yuri and Natsuki come back from taking their dishes back to the closet area, Monika addresses all of us."
-    show monika forward at t11
+    show monika forward happ om oe lpoint rhip at f11
     m "Okay, everyone!"
+    show monika at f42
+    show sayori turned at t41
+    show natsuki turned at t43
+    show yuri turned at t44 
     m "I would like to thank each and everyone of you for being here today."
     m "Without each of you, we would not have the status of an official club."
+    show monika cm at t42 
+    show sayori at dip
     "As Monika says this, Sayori pats me on the back and gives a big smile."
+    show monika om at f42
     m "And to celebrate this occasion, I propose we start a new club activity."
+    show monika cm at t42
     "My first club activity. This is kind of exciting."
+    show monika om at f42
     m "Since I do have a few ideas, I've narrowed it down to two possible for simplicity."
+    show monika at f42
     m "It will be decided democratically, but that doesn't mean the option we don't choose can't be done later."
-    show monika at t22
-    show sayori turned at t21
+    show monika cm at t42
+    show sayori turned at f41
     s "We figured we can add any future suggestions to the list and face them off tournament style down the line."
+    show sayori cm at t41
+    show monika om at f42
     m "Correct! That way, no one's opinions are ignored and everyone gets a say!"
     show monika at t42
     show sayori at t41
-    show natsuki turned at t43
+    show natsuki om turned at f43
     show yuri turned at t44
     n "So what's on the chopping block for our first round?"
+    show natsuki cm at t43
+    show monika om at f42
     m "Well, the first suggestion will be a group reading activity."
     m "Everyone will submit a reading suggestion and we go through all of them."
+    show monika cm at t42
+    show natsuki
+    show yuri
     "My eyes open a bit and my mouth drops a little."
     "Reading 5 books?"
     "How long are we gonna have?"
     "And are we reading them all at the same time?"
+    show natsuki om at f43 
     n "Woah, we're gonna be reading 5 books at the same time?"
-    "Natsuki then looks at me in a disgusted manner"
+    show natsuki #"Natsuki then looks at me in a disgusted manner"
     n "Even if they're perverted?"
+    show natsuki cm at t43
     mc "Wh-Why are you looking at me?"
+    show natsuki om at f43
     n "You know exactly why."
-    y "(wait..5 is supposed to be a lot?)"
+    show natsuki cm at t43
+    show yuri om at t44
+    y "{i}wait..5 is supposed to be a lot?{i}"
+    show yuri cm at t44
+    show monika om at f42
     m "Don't worry. I would never throw all of that on you all."
+    show monika cm ce at t42
+    show natsuki at sink
+    show yuri at sink
     "Both me and Natsuki sigh in relief while Yuri sighs in disappointment."
+    
     s "We wanna make it as fair and as interesting as possible, so I proposed some rules for us."
+    
     m "And all the suggestions were excellent."
+    
     m "Here's how it will go, We will all bring SCHOOL APPROPRIATE books."
+    
     "Monika says this while staring at Natsuki, who then slyly glares at me."
+    
     n "Sorry, [player] none of-"
+    
     mc "Don't have any. Thank you~"
+    
     "Natsuki begins to grin. (Place holder for Natsuki Sprite grinning)"
+    
     n "Sure you don't."
+    
     m "Once everyone submits their suggestion, we will rank the choices from highest to lowest and start reading that book first."
+    
     m "We will then read for the hour and discuss. After that, we can vote on whether we want to continue with that book or move on to the next."
+    
     y "So we are not bogging down the attention span of those who are not interested in the story."
+    
     m "Exactly. We don't want it to feel too much like homework."
+    
     m "Plus, nothing is keeping you from continuing on your own."
+    
     n "So are there any OTHER rules on the type of literature? Because I don't want anyone dissing manga."
+    
     n "And if Yuri is bringing in horror books, I wanna bring in Parfait Girls!"
+    
     y "I-It's not just horror!"
+    
     "Yuri takes a bit of time to compose herself."
+    
     y "I believe the descriptors you are looking for are thriller, suspense, psychological."
+    
     n "Yes, miss Thesaurus, like I said. Horror."
+    
     "Yuri looks as she's getting riled up again until she starts rubbing her forearm and begins to calm down."
+    
     "Huh. Is that some sort of coping mechanism?"
+    
     mc "I wouldn't mind either. If manga is allowed, I actually have a sort of suggestion that mixes both of them."
+    
     m "While I love the enthusiasm, we still have a different suggestion in mind."
+    
     m "While I've been writing something outside of the club, it gave me the idea of something we can all share as a form of literature."
+    
     m "We can spend a week or two writing daily poetry!"
+    
     "Sayori begins doing a little clap while bouncing in her seat, but Natsuki and Yuri look a bit more apprehensive."
+    
     "Monika notices the demeanor of the others and begins to look a bit disheartened."
+    
     m "I take it neither of you are that into the writing aspect of literature?"
+    
     "Natsuki is the first to speak up."
+    
     n "It's not that, I've written some for fun but-"
+    
     s "OOHH! That's wonderful! I would love to see some of what you got!"
+    
     n "I doubt any of you would like them and I'd rather avoid that embarrassment."
+    
     "Yuri begins to nod her head profusely."
+    
     y "I concur!"
+    
     y "The poetic artform is a reflection of one's soul. Showing that display takes quite the resolve."
+    
     y "Resolve that I don't really have..."
+    
     "Her voice shrinks during that last part."
+    
     "Sayori looks at them with a bit of a concerned look."
+    
     s "I know that putting yourself out there can seem nerve racking,"
+    
     s "Believe me, I've got a couple of poems I've written when I needed to get some things out."
+    
     s "But believe me. This is a safe space. And we don't need to start heavy. We can start from scratch, have prompts, whatever to make it fun!"
+    
     mc "Uh, to be honest, I wouldn't really put anything on any of my opinions if I read them. I can't tell Dr. Seuss from Shakespeare."
+    
     mc "But it would be cool to see what you guys come up with. Kind of an interesting way to get to know each other."
+    
     m "You took the words out of my mouth! It will be great for everyone to get a little closer. Who knows, we might find unrealized common ground."
+    
     "Yuri and Natsuki both look down and then back at each other, and swiftly away."
+    
     n "I'll think about it, but I would really wanna do the reading activity this time."
+    
     "Yuri begins nodding her head."
+    
     y "A-As would I!"
+    
     "Monika begins to look a bit sad."
+    
     m "Well, that's two for the reading. Sayori?"
     hide monika
+    
     "Sayori looks at both Yuri and Natsuki, and then at me."
+    
     s "Although I really wanna share poems with you all, It wouldn't feel right to put it on you. So I vote for the reading activity too!"
+    
     "Natsuki and Yuri sigh in relief as Sayori gives me a soft smile."
+    
     show monika forward at t42
+    
     m "Well, it's settled."
+    
     "She sighs, looking a bit disappointed, but then looks back up with a cheerful smile."
+    
     m "We will begin our reading activity!"
+    
     m "Now I don't want to rush anyone, but I do have an idea for a book I would recommend. If you all don't mind, we can start with mine to give you all a sense of the process."
+    
     n "Sure we dont wanna set the bar low and let [player] give the first recommendation?"
+    
     "While I still feel a bit bad for how I treated her before, I'm starting to get a little tired of being the verbal punching bag, so my retort slips out rather quickly."
+    
     mc "If it's not low enough, how are you gonna reach it from down there?"
+    
     "All the girls look at me with a bit of a shock and then slowly glance at Natsuki."
+    
     n "Why you-"
+    
     "Monika and Sayori rush in to defuse the situation while Yuri is seen trying to stifle her laughter."
+    
     m "Well, let's not put everything on our newest recruit? We don't want to scare him off so soon do we?"
+    
     "Natsuki just looks away and huffs while Sayori pushes me out of the danger zone."
+    
     hide sayori
+    
     s "Oh, [player]! You're such a kidder..Ha ha ha...(step away now~)"
+    
     m "Well, look at the time! With all this excitement, we are already to the end of the meeting. You're all free to head out. We'll be sure to bring in extra copies of the book tomorrow."
+    
     "With that, we all begin to gather our things."
+    
     scene bg club_day
+    
     with wipeleft
+    
     "As I grab my bag, I feel a tap on my shoulder."
     mc "Look, I'm sorry if I took it too fa-"
     show monika forward at t11
@@ -526,81 +654,166 @@ label act1_day4:
     show monika at t11
     "Natsuki retorts without looking back at me."
     "I can't tell how angry she is."
+    
     m "I'd give it a solid 4."
+    
     mc "Huh?"
+    
     m "Natsuki's hostility. On a scale of 1 to 10, that was definitely a 4."
+    
     mc "That's good I hope?"
+    
     m "Given you were probably at a 7 the other day, I would say so."
+    
     "My face loses color hearing that."
+    
     m "Other than our resident sour patch kid, how have you been enjoying your first day?"
+    
     mc "It's quite enjoyable, all things considered. I was a part of the art club, but I was a member by name only."
+    
     m "Yeah, I've heard the stories. Some students use it as an easy padding for resumes."
-    mc "Yeah, glorified study hall slash gossip factory. I think I've only seen 2 people painting? The only thing you can even call a group activity was all of us being used as a subject for sketches."
-    m "Well, I'm glad you're interested in participating with us. Just remember, if you have any suggestions, just let me or Sayori know. It's our responsibility."
+    
+    mc "Yeah, glorified study hall slash gossip factory. I think I've only seen 2 people painting?" 
+    
+    mc "The only thing you can even call a group activity was all of us being used as a subject for sketches."
+    
+    m "Well, I'm glad you're interested in participating with us." 
+    
+    m "Just remember, if you have any suggestions, just let me or Sayori know. It's our responsibility."
+    
     mc "Well if it's shared, I'd probably bring it up with Sayori then."
+    
     "Monika looks a bit sad."
+    
     m "Oh. Well that's fine..."
+    
     "As I look at her frown I realize how what I said came off."
+    
     mc "Oh, no! It's not that I don't want to talk to you. I mean, anytime I can get to talk to you puts me in a good mood."
+    
     "Monika perks up when she hears that."
+    
     mc "It's just that I know you've already got a lot of responsibilities, I'd rather do my best to ease the pressure."
-    mc "I mean, building a club from scratch other than just leading in an established club or in student council? Plus, you're at the top of the class and have been in so many other clubs."
+    
+    mc "I mean, building a club from scratch other than just leading in an established club or in student council?" 
+    
+    mc "Plus, you're at the top of the class and have been in so many other clubs."
+    
     "Monika giggles."
+    
     m "Well, I like to keep busy. I know colleges are getting quite selective so I want to be as well rounded as possible."
+    
     "She states that last line almost like it was rehearsed."
+    
     mc "So is the literature club born from your hobby?"
+    
     m "Sort of, but I've been a bit too busy to fully pursue it right now, but a slow burn will keep the flame lit."
+    
     "While she looks confident, her eyes tell a different story. The gleam of excitement isn't there as it was before when she mentioned her poems."
+    
     "I want to bring it up, but the look on her face says I shouldn't."
+    
     mc "Well, thanks for the club and everything you've done. I'm looking forward to more meetings and hope to be a productive member."
+    
     "Monika softly smiles."
+    
     m "Glad to hear it! And don't hesitate to come to me if you want. No matter what, I'll always make time for you."
+    
     "I begin to blush. As Monika notices my face, she then thinks about what she said."
-    "Monika:-A.As a club member! Of course!"
+    
+    m "-A.As a club member! Of course!"
+    
     mc "Ah. Yes. Of course..."
+    
     "..."
+    
     "The awkward silence is finally broken by Sayori."
+    
     show monika at t22
+    
     show sayori turned at t21
+    
     s "Are ya ready [player]?"
+    
     mc "Huh? Oh, yeah! I'm on my way!"
+    
     "As me and Sayori head out the door, we say our goodbyes to everyone."
+    
     scene bg street_1
+    
     "While walking home, Sayori and I make small talk here and there. "
+    
     "It's been a good change of pace walking with her and I can tell that she enjoys it too by her tale-tale bounce in her stride."
+    
     "It's been a trait of hers since we were younger and always let me know when she was really excited."
+    
     show sayori turned at t11
+    
     s "So, how are you enjoying the club so far? Don't forget as YOUR club vice-president it is my sworn duty to make your time as enjoyable as possible."
+    
     mc "Heh heh. Well, VEEP, I'd say it's quite enjoyable so far. Even with the pink ball of fury."
+    
     s "HA ha! Yeah. I think she's warming up to you."
+    
     mc "Hard to tell with all the insults."
-    s "To be fair, I don't think I've ever seen her tease like THIS before. Usually, it's either a light hearted jab or she goes for the jugular. With you, she kinda..."
+    
+    s "To be fair, I don't think I've ever seen her tease like THIS before." 
+    
+    s "Yeah, she can tease occasially, but it's either a light hearted jab or she goes for the jugular. With you, she kinda..."
+    
     mc "Uppercut to the gut? "
+    
     s "Exactly!"
-    "Huh. From what I've heard and seen, she seems like the type that won't give someone a second chance too often. Well, that's progress. I need to make sure I don't ruin it."
+    
+    "Huh. From what I've heard and seen, she seems like the type that won't give someone a second chance too often." 
+    "Well, that's progress. I need to make sure I don't ruin it."
+    
     mc "Well, that's good at least. One less thing to stress out about."
+    
     "Sayori then looks off to the side contemplating what I just said." 
+    
     "As I look over and see her bounce is gone, I realize that she is thinking about me and Elsea. I stop walking as I speak up again."
+    
     mc "Sayori. I truly appreciated everything you're doing for me. I know distractions won't help and I know I need to open up, but..."
+    
     s "It's okay. I understand. It's a sensitive issue and..."
+    
     "She gives a soft smile while tears start forming in the corner of her eyes."
+    
     s "I just want you to be happy."
+    
     "I start to tear up as well."
+    
     mc "Thank you, Sayori. When I'm ready, I promise you, you are the first one I will be able to open up to."
+    
     "Sayori reaches out and grabs my hands."
+    
     s "It's okay. Take your time. I know we haven't talked much over the last 2 years but-"
+    
     "I suddenly embrace Sayori, catching her off guard."
+    
     mc "I'm so sorry! I should have done better. I should have been there with you. We should never have gotten so distant."
+    
     "Sayori then returns the hug."
+    
     s "I know, [player]. It's okay. Things change and-"
+    
     mc "And I promise to do better this time. No excuses!"
+    
     "I pull away from her with slightly misty eyes, staring straight into hers."
+    
     mc "No. Excuses."
+    
     "Sayori silently nods to me as we release each other as we continue home."
+    
     scene bg residential_day
+    
     "As we arrive at our houses, I give Sayori a wave goodbye as she heads inside."
+    
     s "See you tomorrow [player]!"
+    
     mc "I'll be here bright and early!"
+    
     scene bg kitchen
     "As I unlock my door and walk inside, I contemplate dinner."
     mc "I really should knock out more of this homework."
