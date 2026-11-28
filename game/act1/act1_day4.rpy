@@ -517,7 +517,7 @@ label act1_day4:
     
     m "We will then read for the hour and discuss. After that, we can vote on whether we want to continue with that book or move on to the next."
     
-    y "So we are not bogging down the attention span of those who are not interested in the story."
+    y "So we are not bogging down the attention span of those who are not interested in the story?"
     
     m "Exactly. We don't want it to feel too much like homework."
     
@@ -567,9 +567,9 @@ label act1_day4:
     
     y "The poetic artform is a reflection of one's soul. Showing that display takes quite the resolve."
     
-    y "Resolve that I don't really have..."
+    y "{i}Resolve that I do not possess...{i}"
     
-    "Her voice shrinks during that last part."
+    #"Her voice shrinks during that last part."
     
     "Sayori looks at them with a bit of a concerned look."
     
@@ -632,9 +632,11 @@ label act1_day4:
     
     hide sayori
     
-    s "Oh, [player]! You're such a kidder..Ha ha ha...(step away now~)"
+    s "Oh, [player]! You're such a kidder..Ha ha ha...{i}step away now~{i}"
     
-    m "Well, look at the time! With all this excitement, we are already to the end of the meeting. You're all free to head out. We'll be sure to bring in extra copies of the book tomorrow."
+    m "Well, look at the time! With all this excitement, we are already to the end of the meeting. You're all free to head out." 
+    
+    m "We'll be sure to bring in extra copies of the book tomorrow."
     
     "With that, we all begin to gather our things."
     
