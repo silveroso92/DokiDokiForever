@@ -365,52 +365,95 @@
     "Sayori starts handing the book out to us. As she hands me the book I read the title: Deadline."
     
     "As we read the back of the book, it looks to be about a high school student learning that he has a year to live as he starts senior year and the things he wants to get done to feel he's lived life to the fullest."
-    "Yuri; I'm quite surprised by this selection for our inaugural activity. I was not expecting such a tension driven narrative."
-    m "While the tension can be quite a hook, I really resonated with the idea of living life to the fullest. I'm also hoping you all can find something out of the story as well."
+    
+    y "I am quite surprised by this selection for our inaugural activity. I was not expecting such a tension driven narrative."
+    
+    
+    m "While the tension can be quite a hook, I really resonated with the idea of living life to the fullest." 
+    
+    m "I'm also hoping you all can find something out of the story as well."
     "The more I hear about the story, the more I get interested in seeing the main character's path."
+    
     n "Hmm, doesn't seem too dull. I wouldn't mind if we end up finishing it."
+    
+    
     m "I was hoping that we can start with an easier read that can also be compelling and possibly self reflective. "
+    
     m "We can start reading and see where everyone is at in about 30 minutes to gauge reading speed. After that, we can set a stopping point."
+    
     m "And just a reminder, everyone. It's not a race. I would rather you all take your time to fully absorb the story so we can have some great conversations about it."
-    "We all nod our heads in agreement and begin to split off and begin reading. "
+    
+    "We all nod our heads in agreement and begin to split off and begin reading."
     "Yuri goes back to her space in the front row, Natsuki sits in her spot under the window, Monika goes to the teacher's desk, and me and Sayori sit next to each other near the middle."
-    "As I begin reading, I begin to take note of how the main protagonist acts upon hearing about his diagnosis of an illness that will kill him by the end of the year. "
-    "He acts brave and courageous, acting on things that most people would hesitate doing in the first place. "
-    "He tries out for football and makes moves on a popular girl in his school who he develops a relationship with. There are many other interesting characters across the story that help shape what kind of person the student becomes by the end of the book."
+    "As I begin reading, I begin to take note of how the main protagonist acts upon hearing about his diagnosis of an illness that will kill him by the end of the year."
+    "He acts brave and courageous, acting on things that most people would hesitate doing in the first place."
+    "He tries out for football and makes moves on a popular girl in his school who he develops a relationship with." 
+    "There are many other interesting characters across the story that help shape what kind of person the student becomes by the end of the book."
     "I look at the clock and see that about 25 minutes have passed. I wonder how everyone else is doing?"
+    show natsuki turned at t11
     "I look back towards Natsuki and she seems to be casually engaged in the story with her free hand resting on her chin."
+    hide natsuki
+    show sayori turned at t11
     "Sayori seems to be around the same place as I am and looks to be fully engaged, excitedly reading with every page she turns."
+    hide sayori
+    show yuri turned at t11
     "I look at Yuri and...She's about twice as far as all of us. Her demeanor while reading is still as calm and focused as always."
+    show monika forward at t11
     "I glance at Monika to see if I could gauge how far she is and..."
+    show monika
     "She quickly averts her eyes as soon as I glance over to her. "
     "Was she..."
-    "No. She couldn't have been sneaking glances at me. She's acting the same and has the same flustered look on her face she did when I thought she was staring yesterday."
-    "And if she did, it's probably because she's making sure I'm having a good time here. I mean, I am a new member. It's understandable."
+    "No. She couldn't have been sneaking glances at me."
+    show monika 
+    "She's has the same flustered look on her face she did when I thought she was staring yesterday."
+    "S..so what?" 
+    "it's probably because she's making sure I'm having a good time here." 
+    "I mean, I am a new member. It's understandable."
     "Now that I think about it, she acts differently than I was expecting."
-    "I remember whenever Elsea mentioned Monika, she seemed to paint her as a natural perfectionist who was more focused on her own accomplishments than others and craved the attention of others."
-    "But the Monika I've seen here is much more...approachable. "
-    "Yeah, she seems like she has a handle on a lot of things, but there's the slight flusters, the concerns for others, the indication that she has ambitions beyond her image. "
+    "I remember whenever Elsea mentioned Monika, she seemed to paint her as a perfectionist who was quite narcissistic, craving the attention of others."
+    "But the Monika I've seen here is much more...approachable."
+    "Yeah, she seems like she has a handle on a lot of things, but there's the slight flusters, the concerns for others, the indication that she has ambitions beyond her image."
     "Even with the Elsea elephant in the room, Monika still treated me with a sense of comradery and not her acquaintance's ex boyfriend."
-    "As I get lost in my analysis, I realize that I'm basically staring at her when she looks up towards me and our eyes meet. I swiftly avert my gaze and continue to read. "
+    "As I get lost in my analysis, I realize that I'm basically staring at her when she looks up towards me and our eyes meet." 
+    "I swiftly avert my gaze and continue to read. "
     "I glance back and notice she is back to reading, but now she has a soft smile on her face."
-    "After time was up, we stopped and discussed our thoughts on the book. During the discussion, Natsuki and Sayori both displayed interest in continuing the story, while it was obvious that Yuri had made it quite a bit farther as she had stopped herself multiple times from bringing up later plot points."
+    "After time was up, we stopped and discussed our thoughts on the book." 
+    "During the discussion, Natsuki and Sayori both displayed interest in continuing the story, while it was obvious that Yuri had made it quite a bit farther" 
+    "she had to stop herself multiple times from bringing up later plot points."
     "After a few more moments, Monika checks the time and closes her book, getting ready for her catchphrase, which I noticed she says a lot."
-    m "Okay, everyone! Looks like that's about it for now. What did you guys think so far?"
+    show monika forward happ at f11
+    m "Okay, everyone!" 
+    show monika
+    "Looks like that's about it for now. What did you guys think so far?"
     s "I'm really enjoying it. It's been a great read so far!"
+    
     n "Yeah, I totally wouldn't mind to keep reading this. Surprisingly it caught my attention."
+    
+    
     s "Yeah, same! "
+    
+    
     y "I definitely found enjoyment with this read. Especially at the part further in when-"
+    
+    
     n "SPOILERS!! Geez! Nothing past chapter 3, remember!"
+    
+    
     y "M..My Apologies!!"
+    
     "I had also brought up my interests and the connections I shared with the main character's points of view." 
     mc "This totally piqued my interest."
     mc "I kind of relate with this main protagonist. Like, he totally could just do nothing, but he chose to make the most about his situation."
     "As we all agree to continue reading together, Monika calls the club meeting to a close. As I'm closing my bag, I hear a ringtone from Monika's direction."
     "As I glance towards her, she has a bit of a distressed look on her face. When she puts her phone up, she begins to gather her things in a hurried fashion."
     "As I'm watching, I'm snapped out of my zone out by Sayori."
+    
     s "Ready to roll [player]?"
+    
     mc "Right behind you, Sayori."
-    "As we say our goodbyes, Monika flies past us while zipping up her bag. As she's pulling the zipper closed on the bigger pouch, the smaller one in front flaps open and a folder filled with papers slips out causing them to scatter in front of us."
+    "As we say our goodbyes, Monika flies past us while zipping up her bag." 
+    "As she's pulling the zipper closed on the bigger pouch, the smaller one in front flaps open and a folder filled with papers slips out causing them to scatter in front of us."
+    
     m "Oh, Son of a- Ghahhh..."
     "Me and Sayori help her pick up a few while Monika frantically gathers them from our hands."
     m "Thanks, guys. Sorry for the rush, but have a good weekend!"

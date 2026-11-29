@@ -556,8 +556,8 @@ transform malpha(a=1.00):
 
 # Define the peek position (adjust xanchor to show more or less of the sprite)
 transform peek_left:
-    xalign 0.0      # Align to the left edge of the screen
-    yalign 1.0      # Sit at the bottom of the screen
+    xalign 0.1      # Align to the left edge of the screen
+    yalign 0.5      # Sit at the bottom of the screen
     xanchor 0.6   
     zoom .75
     rotate 10  # 40% of the sprite is off-screen to the left
@@ -598,3 +598,11 @@ transform foot_tap:
     pause 0.5
     repeat
 
+transform fidget:
+    linear 0.1 yoffset -2
+    linear 0.1 yoffset 2
+    repeat 6.0
+
+transform bounce:
+    hop 
+    repeat
