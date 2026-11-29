@@ -292,7 +292,9 @@ label act1_day3:
     m "O..Oh my goodness."
     show monika forward neut b1b e1a mi n2
     m "I'm sorry [player], I was in such a hurry, I..I usually don't-{nw=2}"
-    "Wait. She knows my name?"
+    "Wait. She remembers my name?"
+    "I mean, sure. We had class together last year."
+    "But with her status, I wouldn't be surprised if she forgot some goober like me."
     "Now that I think about it, I think she and Elsea were in a few clubs together."
     show monika forward nerv oe om n2
     "A couple of memories of Elsea complaining about how Monika could never accept being wrong."

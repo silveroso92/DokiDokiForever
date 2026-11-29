@@ -156,7 +156,7 @@
     n "Yo. Dummy."
     show natsuki at t11
     mc "Huh?"
-    show natsuki at 
+    show natsuki at t11
     "The next thing I know she's sitting right across from me."
     mc "Oh. Uh, hey Natsuki. I was gonna ask you to sit, but I figured..."
     show natsuki
@@ -542,25 +542,30 @@
     
     "From the back of the book, it looks to be about a high school student learning that he has a year to live as he starts senior year." 
     "What follows are the things he wants to get done to feel he's lived life to the fullest."
-    show 
+    show yuri om at f44
     y "I am quite surprised by this selection for our inaugural activity. I was not expecting such a tension driven narrative."
-    
-    
+    show yuri cm at t44
+    show monika om at f42
     m "While the tension can be quite a hook, I really resonated with the idea of living life to the fullest." 
-    
+    show monika
     m "I'm also hoping you all can find something out of the story as well."
+    show monika cm at t11
     "The more I hear about the story, the more I get interested in seeing the main character's path."
-    
+    show natsuki om at f43
     n "Hmm, doesn't seem too dull. I wouldn't mind if we end up finishing it."
-    
-    
+    show natsuki cm at t43
+    show monika om at f42
     m "I was hoping that we can start with an easier read that can also be compelling and possibly self reflective. "
-    
+    show monika
     m "We can start reading and see where everyone is at in about 30 minutes to gauge reading speed. After that, we can set a stopping point."
-    
+    show monika
     m "And just a reminder, everyone. It's not a race. I would rather you all take your time to fully absorb the story so we can have some great conversations about it."
-    
+    show monika cm at t42
     "We all nod our heads in agreement and begin to split off and begin reading."
+    hide sayori
+    hide monika 
+    hide natsuki 
+    hide yuri
     "Yuri goes back to her space in the front row, Natsuki sits in her spot under the window," 
     "Monika goes to the teacher's desk, and me and Sayori sit next to each other near the middle."
     "As I begin reading, I begin to take note of how the main protagonist acts upon hearing about his diagnosis of an illness that will kill him by the end of the year."
@@ -593,18 +598,36 @@
     "Yeah, she seems like she has a handle on a lot of things, but there's the slight flusters, the concerns for others, the indication that she has ambitions beyond her image."
     "Even with the Elsea elephant in the room, Monika still treated me with a sense of comradery and not her acquaintance's ex boyfriend."
     "As I get lost in my analysis, I realize that I'm basically staring at her when she looks up towards me and our eyes meet." 
+    hide monika
     "I swiftly avert my gaze and continue to read. "
+    show monika forward at t11
     "I glance back and notice she is back to reading, but now she has a soft smile on her face."
+    scene bg club_day with wipeleft
     "After time was up, we stopped and discussed our thoughts on the book." 
+    show sayori turned at t31
+    show natsuki turned at t32
+    show yuri turned at t33
     "During the discussion, Natsuki and Sayori both displayed interest in continuing the story, while it was obvious that Yuri had made it quite a bit farther" 
+    show yuri
+    show natsuki
+    show sayori 
     "she had to stop herself multiple times from bringing up later plot points."
+    hide yuri 
+    hide natsuki
+    hide sayori 
     "After a few more moments, Monika checks the time and closes her book, getting ready for her catchphrase, which I noticed she says a lot."
     show monika forward happ at f11
     m "Okay, everyone!" 
-    show monika
-    "Looks like that's about it for now. What did you guys think so far?"
+    show sayori turned at t41
+    show natsuki turned at t43
+    show yuri turned at t44
+    show monika at f42
+    m "Looks like that's about it for now. What did you guys think so far?"
+    show monika cm at t42
+    show sayori om at f41
     s "I'm really enjoying it. It's been a great read so far!"
-    
+    show sayori cm at t41
+    show natsuki om at f43
     n "Yeah, I totally wouldn't mind to keep reading this. Surprisingly it caught my attention."
     
     
