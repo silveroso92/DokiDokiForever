@@ -1,25 +1,44 @@
-﻿label act1_day5:
+label act1_day5:
     "Friday"
 
     scene bg black
+    show sayori happ turned om at f11
     s "Hey [player]! Wanna hang out?"
+    show sayori cm at f11
     mc "Sure. Anytime!"
+    
+    show sayori at t21
     qu "Mind if I join?"
+    
     mc "Uh...Yeah!"
+    hide sayori
+    
     mc "Hey Sayori! Isn't this fun?"
     "..."
     mc "Sayori?"
+    
     qu "You don't need her."
+
     mc "Yeah. You're right..."
+
     qu "And I don't need you."
+
     mc "Yeah...you're right..."
+
     qu "Nobody needs you..."
+
     mc "..."
+
     e "Goodbye forever."
+
     mc "No...you're wrong..."
+
     e "I'm never wrong. I'm-"
+
     mc "No..."
+
     e "always-"
+
     mc "NO!!"
     scene bg bedroom
     mc "AAGGHHHH!!!"
@@ -28,7 +47,7 @@
     "I am drenched in sweat and as I finally begin to collect myself, I look down to my floor as I adjust myself to the side of my bed."
     "Dammit. It's been a week. How long is this gonna last?"
     "As I lay there, the events from my dream keep playing out."
-    "Nobody needs you..."
+    e "{i}Nobody needs you...{i}"
     mc "No! I am needed. And I am wanted. I..."
     "I just need to keep telling myself that."
     "As I reach for my phone I realize I woke up an hour before my alarm, but I'm too wired to even try to sleep again."
@@ -49,26 +68,42 @@
     "By the time the timer goes off, I'm already half way through."
     "Man, it's been a while since I read this thing. Kinda surreal looking at the beginning knowing what I know will happen."
     "I text Sayori to see if she's up."
-    s "Yup. Gettin dressed now."
+    #s "Yup. Gettin dressed now."
     "I put the manga back and start to head out to wait for her."
     scene bg residential_day
     "As I arrive to Sayori's house, she's running out with her mouth full of food and zipping up her bag."
+    show sayori turned at f21
+    
     s "Franks mawm! Wuv wou!"
+    show sayori at t21
+    
     "Sayori's mom: Jesus, child. Finish chewing! Your gonna choke doing all that."
+    
     "She looks at me and gives a light smile and wave."
     "I wave back uncomfortably remembering the last time we met."
+    
+    show sayori om at f11
     s "Hey [player]! I'm here and on time!"
+    show sayori at t11
     "I give Sayori a somber smile."
     mc "Yeah. I'm proud of you."
-    "Sayori beams as we begin walking."
+    show sayori
+    pause 2.0
+    #"Sayori beams as we begin walking."
     scene bg street_1
+    shoe sayori turned at t11
     "While watching Sayori walk with her enthusiastic bounce, I can't help but think about the dream I had."
     "I know I need to make it up to her and I know joining the club is a start, but it still feels like..."
     "I'm not really needed."
     "Did Elsea actually need me? She seems to be doing fine without me."
     "Hell, she looked happy when I saw her."
-    "As I drift into my melancholy thoughts, I catch Sayori glancing at me. I'm just now realizing how silent it's been. God, even now, I'm ignoring Sayori for Elsea."
+    
+    "As I drift into my melancholy thoughts, I catch Sayori glancing at me. I'm just now realizing how silent it's been."
+    
+    "God, even now, I'm ignoring Sayori for Elsea."
+    
     mc "Uh.. so.."
+    
     s "Hmm?"
     mc "Uhh...classes going okay for you?"
     "Sayori looks at me with a worried expression, but it slowly softens as she realizes what's happening."
