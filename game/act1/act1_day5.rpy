@@ -561,7 +561,8 @@
     m "And just a reminder, everyone. It's not a race. I would rather you all take your time to fully absorb the story so we can have some great conversations about it."
     
     "We all nod our heads in agreement and begin to split off and begin reading."
-    "Yuri goes back to her space in the front row, Natsuki sits in her spot under the window, Monika goes to the teacher's desk, and me and Sayori sit next to each other near the middle."
+    "Yuri goes back to her space in the front row, Natsuki sits in her spot under the window," 
+    "Monika goes to the teacher's desk, and me and Sayori sit next to each other near the middle."
     "As I begin reading, I begin to take note of how the main protagonist acts upon hearing about his diagnosis of an illness that will kill him by the end of the year."
     "He acts brave and courageous, acting on things that most people would hesitate doing in the first place."
     "He tries out for football and makes moves on a popular girl in his school who he develops a relationship with." 
