@@ -1,4 +1,4 @@
-label act1_day5:
+﻿label act1_day5:
     "Friday"
 
     scene bg black
@@ -161,77 +161,176 @@ label act1_day5:
     mc "Oh. Uh, hey Natsuki. I was gonna ask you to sit, but I figured..."
     show natsuki
     "you'd wanna sit with the group you came in with."
+    show natsuki at f11
     n "Yeah, they noticed you and..."
+    show natsuki
     n "God, they can be so annoying sometimes."
+    show natsuki at t11
     mc "What do you mean?"
-    "Natsuki starts to blush a little."
-		n "They keep talking about boys and stuff and it's so gross."
-    "And when they saw me nod, they started asking questions and..."
+    show natsuki 
+    #"Natsuki starts to blush a little."
+    pause 1.0
+    show natsuki om at f11
+    n "They keep talking about boys and stuff."
+    show natsuki 
+    n "And when they saw me nod, they started asking questions and..."
+    show natsuki
     n "Yeah. I don't wanna talk about it."
-    "I look at her curiously and glance at the group of girls she was with. I see them glancing over and giggling."
+    show natsuki cm at t11
+    "I look at her curiously and glance at the group of girls she was with."
+    show natsuki
+    "I see them glancing over and giggling."
+    show natsuki
     mc "Oh..."
     "I also begin to blush a little bit from the awkwardness of the situation."
+    show natsuki om at f11
     n "I already know they're gonna talk. At least this way I don't have to hear it."
+    show natsuki cm at t11
     mc "Um.. can I ask you something?"
-    "Natsuki raises an eyebrow at me."
+    show natsuki
+    #"Natsuki raises an eyebrow at me."
+    pause 0.5
+    show natsuki om at f11
     n "No, I don't want to go out with you."
+    show natsuki cm at t11
     mc "I was NOT gonna ask that!"
-    "Natsuki begins to giggle to herself."
+    show natsuki 
+    #"Natsuki begins to giggle to herself."
+    pause 0.5
+    show natsuki om at f11
     n "As long as that's off the table, go ahead."
+    show natsuki at t11
     mc "You sound like you don't really get along with them, so why do you hang out with them?"
-    n "It's not that we don't get along. I've known them since grade school and we typically click just fine. It's just, sometimes they don't take me seriously and I don't feel comfortable talking about manga or baking with them."
-    n "The last time I brought up Parfait Girls, they called it a kids book. Like we weren't all reading them like a few years ago. They sometimes make me feel like a kid and..."
-    n "I need a break from it, you know?"
-    "I look at how disheartened Natsuki looks."
+    show natsuki om at f11
+    n "It's not that we don't get along. I've known them since grade school and we typically click just fine." 
+    show natsuki
+    n "It's just, sometimes they don't take me seriously. Makes me uncomfortable talking about manga or baking with them."
+    show natsuki
+    n "The last time I brought up Parfait Girls, they called it a kids book." 
+    show natsuki 
+    n "Like we weren't all reading them a few years ago. They make me feel like a kid sometimes and..."
+    show natsuki
+    n "Sometimes I need a break from it. You know?"
+    show natsuki cm at t11
+    #"I look at how disheartened Natsuki looks."
+    pause 2.0
     mc "Well, they aren't real friends if they don't respect your interests. It doesn't hurt them for you to like what you like."
+    show natsuki om at f11
     n "Eh..wish it was that simple."
-    mc "Tell you what. If you need someone to talk to about stuff, I'm here for you. No matter the topic."
-    "Natsuki begins to look at me slyly."
+    show natsuki cm at t11
+    mc "Tell you what. If you need someone to talk to about stuff, I don't mind listening. No matter the topic."
+    show natsuki 
+    #"Natsuki begins to look at me slyly."
+    pause 1.0
+    show natsuki om at f11
     n "Anything?"
-    "I stop chewing and begin the stare at her. As she grows a devilish smile."
+    show natsuki cm at t11
+    "I stop chewing and begin the stare at her as her devilish smile grows."
+    
     mc "Well, anything you can't talk to with them."
-    n "Oh? What's wrong buddy? You don't wanna hear about which tampons I nee-"
-    mc "Like I said, anything that they won't here! So manga, anime, baking recipes, yeah. That stuff."
-    "Natsuki begins to giggle."
+    show natsuki om at f11
+    n "Oh? What's wrong buddy? You don't wanna hear about which tampons I nee-{nw=2}"
+    show natsuki cm at t11
+    mc "Like I said! Anything that they won't listen to you about!" 
+    mc "So like manga, anime, baking recipes, yeah. That stuff."
+    show natsuki
+    #"Natsuki begins to giggle."
+    pause 2.0
+    show natsuki
     "As I continue to eat, Natsuki is scrolling on her phone. Huh. Did she already eat?"
-    mc "So were you not hungry or did you eat already?"
-    n "Huh? Oh. I uh..I forgot my lunchbox on the way out. Plus I'm a bit short on cash for food here. Don't worry about it though. I should be good."
+    show natsuki
+    mc "So were you not hungry? Or did you eat already?"
+    show natsuki om at f11
+    n "Huh? Oh. I uh..I forgot my lunchbox on the way out." 
+    show natsuki
+    n "And, uhh..my wallet was IN my lunchbox so... two for two." 
+    show natsuki
+    n "Don't worry about it though. I should be good."
+    show natsuki cm at t11
     "She gives a weak smile as she looks back down to her phone."
+    
     "I look down at my lunch and I still have about half of it left."
+    show natsuki 
     mc "Do you want any of mine?"
-    "Natsuki looks up with wide eyes. She takes some time looking at the food and shakes her head."
-    n "N-no. I should be good. Don't worry, I do this all the time."
+    show natsuki
+    pause 2.0
+    #"Natsuki looks up with wide eyes. She takes some time looking at the food and shakes her head."
+    show natsuki om at f11
+    n "N-no. I should be good. Don't worry. It's nothing."
+    show natsuki cm at t11
     mc "Look, it's okay. I'm good. I was getting full anyway."
+    show natsuki om at f11
     n "You don't have to."
-    mc "But I want to. Please? Consider it a thank you for the cupcakes, the manga, the second chance..."
+    show natsuki cm at t11
+    mc "But I want to. Please?" 
+    show natsuki
+    pause 1.0
+    mc "Consider it a thank you for the cupcakes, the manga, the second chance..."
+    show natsuki om at f11
     n "Well, when you put it that way...I guess you do owe me."
-    "Natsuki excitedly takes the food and scarfs it down in no time. "
+    show natsuki cm at t11
+    "Natsuki excitedly takes the food and scarfs it down in no time."
+    hide natsuki
     "For the remainder of the lunch period, we chat a bit and go over some of the manga that she's been reading. I'm left with quite the wishlist once we're done with."
     scene bg class_day
-    "As the school day is coming to an end, I can't help but stay haunted by the dream I had to the point where I can barely pay attention in class. Luckily, I haven't been called on so far."
-    "Am I really needed? I want to believe so. I feel like I was some help to Natsuki earlier, so there's that. I just need to not be a burden on Sayori anymore."
+    "As the school day is coming to an end, I can't help but stay haunted by the dream I had to the point where I can barely pay attention in class." 
+    "Luckily, I haven't been called on so far."
+    "Am I really needed? I want to believe so." 
+    "I feel like I was some help to Natsuki earlier, so there's that. I just need to not be a burden on Sayori anymore."
     "I can tell she's worried about me and I know I need to open up to her, but just saying how I feel..."
-    "What would I even say? I miss her? I'm angry at her? I'm confused, sad, feel discouraged, disregarded, like an utter piece of-"
-    "***RIIINNNGG***" #[Bell Ringing Sound Bit Here]
-    "The final bell pulls me out of my mental spiral. I really need to get it together. I don't want to bring down the girls."
+    "What would I even say? I miss her? I'm angry about the breakup?" 
+    "I'm confused? Sad? Feel discouraged? Disregarded?"
+    "Like an utter piece of-{nw=2}"
+    #"***RIIINNNGG***" #[Bell Ringing Sound Bit Here]
+    "The final bell pulls me out of my mental spiral." 
+    "I really need to get it together. I don't want to bring down the girls."
     "As I get up to leave, Mr. Agawa calls for me."
+    
     a "[player], a moment, please."
+    
     "I sheepishly walk over to his desk, reaching in my bag for my backlog work."
     mc "Uh, I have a couple more assignments done."
+    
     "Mr. Agawa takes them and looks over them."
+    
     mc "I know I'm not even half way done, but I do plan to work on them over the weekend."
+    
     a "Well, I'm looking forward to your haul on Monday."
+    
     a "But I wanted to talk to you about your post school road map. Have you made any progress with it?"
+    
     mc "I..sorta forgot. But that's cus I'm trying to get all this done first!"
-    "Mr. Agawa stands up and rubs the bridge of his nose."
-    a "Look, I know you're trying, and I can see the potential. I just want you to see that in yourself. There's so many places you can be in the future, but you need to shoot for something. "
-    a "Even if you don't hit your target, you'll find out more about yourself to make your next shot better. I mean, I originally went to school for architecture."
+    
+    #"Mr. Agawa stands up and rubs the bridge of his nose."
+    pause 1.0
+    
+    a "Look, I know you're trying, and I can see the potential. I just want you to see that in yourself." 
+    
+    a" There's so many places you can be in the future, but you need to shoot for something. "
+    
+    a "Even if you don't hit your target, you'll find out more about yourself to make your next shot better." 
+    
+    a "I mean, I originally went to school for architecture."
+    
     mc "Wait, really? Then how did you end up as a teacher?"
-    a "Just taking opportunities. If I had never taken that tutor job in college just to save up for a car, I would have never found this feeling. It was the knowledge I passed, the look of accomplishment they had after working so hard, that's what I realized teaching was what I truly wanted to do."
+    
+    a "Just taking opportunities. If I had never taken that tutor job in college just to save up for a car, I would have never found this feeling." 
+    
+    a "It was the knowledge I passed, the look of accomplishment they had after working so hard, that's what I realized teaching was what I truly wanted to do."
+    
     mc "Wow. Do you ever think about getting back into architecture? Maybe as a missed opportunity?"
-    a "Of course. But I never let it hold me back. Life is like driving: you only need to glance at the rear view, but looking back too long will veer you off course."
+    
+    a "Of course. But I never let it hold me back." 
+    
+    a"Life is like driving: you only need to glance at the rear view, but looking back too long will veer you off course."
+    
     "I sigh and begin to lightly smile."
+    
     mc "Yeah. I'll  keep that in mind, thanks."
+    
+    a "Anytime. I'll see you tomorrow."
+
+    mc "Yeah. See ya"
     scene bg corridor
     "As I speed walk my way to the clubroom, I enter to see..."
     scene bg club_day
@@ -372,25 +471,36 @@ label act1_day5:
     scene bg black ##Create CG of composite of sayori on floor from original
     s "Ssssss....ahhhhh....ssssss...."
     m "Sayori? Are you alright?"
+    scene bg black
     s "...ahhhhh..."
     "I run over to her to help her up and look at her arm."
+    scene bg black
     mc "Geez, Sayori. You have to slow it down sometimes. This is how you're always getting hurt."
+    scene bg black
     s "Ach! It's not that bad, just hit my funny bone a bit."
     mc "Do you need any ice? Is it bruised anywhere?"
+    scene bg black
     "I hold Sayori's elbow up and slowly massage around it."
     mc "Does it hurt anywhere here?"
+    scene bg black
     "Sayori starts to get a little red as she sheepishly responds."
+    scene bg black
     s "N..no. It's fine. A..actually, this makes it feel better."
+    scene bg black
     "She begins to beam a smile."
     mc "Well, be careful. I don't want you getting hurt. I might not be around to..help next...time."
     "Her smile begins to fade as she sees the look on my face."
+    scene bg black
     "She places her hand on my hand that was on her elbow."
+    scene bg black
     s "It's good to know that you still care this much. It's just like before."
     mc "Of course I care about you. I know it's been a bit weird, but you're still my best friend."
+    scene bg black
+    pause 2.0
     "Sayori, smile slowly returns."
     scene bg club_day
     show sayori turned at t21
-    show monika forward at t22
+    show monika forward at t22 with moveinleft
     "Monika comes from behind me to check on Sayori."
     show monika om at f22   
     m "Do you need me to get an ice pack from the nurse's office?"
@@ -428,10 +538,11 @@ label act1_day5:
     show sayori at t11
     "{nw=0.1}"
     show sayori at t41
-    "Sayori starts handing the book out to us. As she hands me the book I read the title: Deadline."
+    "As she hands me the book I read the title: Deadline."
     
-    "As we read the back of the book, it looks to be about a high school student learning that he has a year to live as he starts senior year and the things he wants to get done to feel he's lived life to the fullest."
-    
+    "From the back of the book, it looks to be about a high school student learning that he has a year to live as he starts senior year." 
+    "What follows are the things he wants to get done to feel he's lived life to the fullest."
+    show 
     y "I am quite surprised by this selection for our inaugural activity. I was not expecting such a tension driven narrative."
     
     
