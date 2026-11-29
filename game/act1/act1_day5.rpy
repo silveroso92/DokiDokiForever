@@ -91,51 +91,82 @@ label act1_day5:
     pause 2.0
     #"Sayori beams as we begin walking."
     scene bg street_1
-    shoe sayori turned at t11
+    show sayori turned at t11
     "While watching Sayori walk with her enthusiastic bounce, I can't help but think about the dream I had."
     "I know I need to make it up to her and I know joining the club is a start, but it still feels like..."
     "I'm not really needed."
     "Did Elsea actually need me? She seems to be doing fine without me."
-    "Hell, she looked happy when I saw her."
-    
+    "Hell, she looked happy when I saw her yesterday."
+    show sayori
     "As I drift into my melancholy thoughts, I catch Sayori glancing at me. I'm just now realizing how silent it's been."
     
     "God, even now, I'm ignoring Sayori for Elsea."
-    
+    show sayori
     mc "Uh.. so.."
-    
+    show sayori
     s "Hmm?"
     mc "Uhh...classes going okay for you?"
-    "Sayori looks at me with a worried expression, but it slowly softens as she realizes what's happening."
+    show sayori
+    pause 1.0
+    #"Sayori looks at me with a worried expression, but it slowly softens as she realizes what's happening."
+    show sayori om at f11
     s "Yeah, just struggling with math, as always."
+    show sayori 
     s "Like, why do numbers get so crazy they turn into letters? And then become imaginary? And go on forever?"
+    show sayori cm at t11
     mc "Chances are there was some guy in a robe thousands of years ago asking the same question."
+    show sayori om at f11
     s "Right? That's why I like literature so much. It doesn't have to be a puzzle you solve, it can be just an experience you enjoy."
+    show sayori cm at t11
     mc "Yeah. You're right..."
+    hide sayori
     "As we continue our philosophical conversation, I notice Sayori avoiding bringing up things that may make me think about Elsea."
     "I just wish my own brain showed the same courtesy."
     scene bg school_hall_2
-    "As I walk out with my lunch, I try to find a place to go. I look out and take note of the courtyard to spot a place to sit."
-    "Looks pretty clear. As I'm heading towards the exit, I notice a group of students walking out as well. And among that group is Elsea. "
+    "As I walk out with my lunch, I try to find a place to go."
+    "I look out and take note of the courtyard to spot a place to sit."
+    "Looks pretty clear. As I'm heading towards the exit, I notice a group of students walking out as well."
+    show elsea
+    "And among that group is Elsea."
     "I freeze up and continue to walk past them down the hallway other than heading in the same direction as them."
+    hide elsea
     "I try to keep my eyes focused on the end of the hallway, but I glance over at the last second and..."
     "Our eyes meet momentarily."
+    show elsea
     "I grow pale as I continue to walk and keep myself from turning around until I hear the door close."
-    "Crap. Where do I go now? Well, I was avoiding the cafeteria because her group was always there, so hopefully I can eat there. I'll eat quickly in case they come back around."
+    hide elsea
+    "Crap. Where do I go now?"
+    "Well, I was avoiding the cafeteria because her group was always there, so hopefully it safe now."
+    "I'll eat quickly in case they come back around."
     scene bg cafeteria
-    "I was able to find an empty space, but the location is unfortunate. No surprise, right near the trash. At least it won't draw attention, so I can appreciate the slight camouflage."
-    "While I begin to unpack my lunch, I hear a group of girls walk past. My awareness shoots up just in case it's Elsea's group, but to my relief, she's not there."
-    "As they pass, I notice the familiar pink head of hair in the back of the group. As she's looking around, she notices me. She gives a shy wave and I wave back."
-    "I look back down at my lunch a bit conflicted with what I should do. Should I invite her to sit with me? I can try to ask to sit with her, but I doubt she would want me to sit with her friends. Plus, it would be kinda awkward if I were to-"
+    "I was able to find an empty space, but the location is unfortunate."
+    "No surprise, right near the trash."
+    "At least it won't draw attention, so I can appreciate the slight camouflage."
+    "While I begin to unpack my lunch, I hear a group of girls walk past."
+    "My awareness shoots up just in case it's Elsea's group, but to my relief, she's not there."
+    "As they pass, I notice the familiar pink head of hair in the back of the group."
+    show natsuki turned at t11
+    "As she's looking around, she notices me. She gives a shy nod and I nod back."
+    hide natsuki
+    "I look back down at my lunch a bit conflicted with what I should do."
+    "Should I invite her to sit with me?"
+    "I can try to ask to sit with her, but I doubt she would want me to sit with her friends."
+    "Plus, it would be kinda awkward if I were to-{nw=2}"
+    show natsuki turned at f11
     n "Yo. Dummy."
+    show natsuki at t11
     mc "Huh?"
+    show natsuki at 
     "The next thing I know she's sitting right across from me."
-    mc "Oh. Uh, hey Natsuki. I was gonna ask you to sit, but I figured you'd wanna sit with the group you came in with."
+    mc "Oh. Uh, hey Natsuki. I was gonna ask you to sit, but I figured..."
+    show natsuki
+    "you'd wanna sit with the group you came in with."
     n "Yeah, they noticed you and..."
     n "God, they can be so annoying sometimes."
     mc "What do you mean?"
     "Natsuki starts to blush a little."
-    n "They keep talking about boys and stuff and it's so gross. And when they saw me wave, they started asking questions and..."
+		n "They keep talking about boys and stuff and it's so gross."
+    "And when they saw me nod, they started asking questions and..."
     n "Yeah. I don't wanna talk about it."
     "I look at her curiously and glance at the group of girls she was with. I see them glancing over and giggling."
     mc "Oh..."
