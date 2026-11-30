@@ -1,4 +1,4 @@
-﻿label act1_day5:
+label act1_day5:
     "Friday"
 
     scene bg black
@@ -629,24 +629,29 @@
     show sayori cm at t41
     show natsuki om at f43
     n "Yeah, I totally wouldn't mind to keep reading this. Surprisingly it caught my attention."
-    
-    
+    show natsuki cm at t43
+    show sayori om at f41
     s "Yeah, same! "
-    
-    
+    show sayori cm at t41
+    show yuri om at f44
     y "I definitely found enjoyment with this read. Especially at the part further in when-"
-    
-    
+    show yuri shy om at t44
+    show natsuki om at f43
     n "SPOILERS!! Geez! Nothing past chapter 3, remember!"
-    
-    
+    show natsuki cm at t44
+    show yuri om at f44
     y "M..My Apologies!!"
-    
+    show yuri cm at t44
     "I had also brought up my interests and the connections I shared with the main character's points of view." 
     mc "This totally piqued my interest."
     mc "I kind of relate with this main protagonist. Like, he totally could just do nothing, but he chose to make the most about his situation."
-    "As we all agree to continue reading together, Monika calls the club meeting to a close. As I'm closing my bag, I hear a ringtone from Monika's direction."
+    "As we all agree to continue reading together, Monika calls the club meeting to a close."
+    scene bg club_day with wipeleft
+    "As I'm closing my bag, I hear a ringtone from Monika's direction."
+    show monika forward at t11
     "As I glance towards her, she has a bit of a distressed look on her face. When she puts her phone up, she begins to gather her things in a hurried fashion."
+    
+
     "As I'm watching, I'm snapped out of my zone out by Sayori."
     
     s "Ready to roll [player]?"
