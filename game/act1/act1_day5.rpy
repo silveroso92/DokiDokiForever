@@ -649,43 +649,66 @@ label act1_day5:
     scene bg club_day with wipeleft
     "As I'm closing my bag, I hear a ringtone from Monika's direction."
     show monika forward at t11
-    "As I glance towards her, she has a bit of a distressed look on her face. When she puts her phone up, she begins to gather her things in a hurried fashion."
-    
-
+    "As I glance towards her, she has a bit of a distressed look on her face."
+    show monika at d44
+    "When she puts her phone up, she begins to gather her things in a hurried fashion."
+    show sayori happ turned at t11
+    hide monika with moveoutright
     "As I'm watching, I'm snapped out of my zone out by Sayori."
-    
+    show sayori om at f11
     s "Ready to roll [player]?"
-    
+    show sayori cm at t11
     mc "Right behind you, Sayori."
+    show monika forward at t44 with moveinleft
+    pause 0.1
+    hide monika with moveoutleft
     "As we say our goodbyes, Monika flies past us while zipping up her bag." 
-    "As she's pulling the zipper closed on the bigger pouch, the smaller one in front flaps open and a folder filled with papers slips out causing them to scatter in front of us."
-    
+    "As she's pulling the zipper closed on the bigger pouch, the smaller one in front flaps open causing papers to scatter in front of us."
+    show monika forward at f41 with moveinright
     m "Oh, Son of a- Ghahhh..."
+    show monika at d41
+    show sayori at d11
     "Me and Sayori help her pick up a few while Monika frantically gathers them from our hands."
+    show monika om at f41
     m "Thanks, guys. Sorry for the rush, but have a good weekend!"
-    "She rushes out the door before anyone else can."
-    y "I hope that everything is alright. This is the first time that I have seen Monika depart before everyone else."
+    hide monika with moveoutleft
+    "She rushes out the door before anyone else can say a word."
+    show yuri turned om at f33
+    y "I hope everything is alright. This is the first time that I have seen Monika depart before everyone else."
+    show yuri cm at t33
+    show natsuki turned at f31
     n "I'm sure if it's important, she'll let us know."
-    "As we begin to head out, I notice a piece of paper slightly poking out from under the teacher's desk. I guess Monika dropped this as well. She's probably far gone, so I can just try to give it to her on Monday."
+    show natsuki at t31
+    pause 0.1
+    hide natsuki 
+    hide yuri
+    hide sayori
+    "As we begin to head out, I notice a piece of paper slightly poking out from under the teacher's desk."
+    "I guess Monika dropped this as well. She's probably far gone, so I can just try to give it to her on Monday."
     scene bg living_room_afternoon
     "After getting home, I plop my bag down and sit for a while and start to plan my weekend. While normally I would spend it either gaming or tagging along with Elsea, both of those are out of the question for different reasons."
     "If I'm gonna start focusing on my future, I need to get over the past. And that means..."
     "Saturday cram session."
     "No distractions. No excuses. I need to get this backlog down to nothing so I have nothing more to look back on."
-    "I set everything up for tomorrow: Set out my meals, drinks, arranged the writing utensils and laptop. I should also get to bed early so I can just smash through it in one go."
-    "As I head up and begin to get into my sleep ware, I feel the paper in my pocket. Monika's paper."
+    "I set everything up for tomorrow: Set out my meals, drinks, arranged the writing utensils and laptop."
+    "I should also get to bed early so I can just smash through it in one go."
+    "As I head up and begin to get into my sleep ware, I feel the paper in my pocket."
+    "Monika's paper."
     "Should I open it?"
     "No! That's invading her privacy!"
     "Who knows what she could have written!"
     "It could even be a..confession..."
     "I shake the thoughts from my head."
-    "Yeah, right. Like Monika would just write a confession like this. She has her pick of any guy in school. If anything, this is some guy's confession to her."
-    "Wait. What if this isn't even Monika's paper? Crap. I begin to start cringing thinking of handing her this just for her to say it's not hers."
-    "I mean I should read it just to make sure who it goes to. Like finding a wallet. "
-    "You're not getting their address from their id  for anything bad, just to know where to return it."
+    "Yeah, right. Like Monika would just write a confession like this. She has her pick of any guy in school."
+    "If anything, this is some guy's confession to her."
+    "Wait. What if this isn't even Monika's paper?"
+    "Crap. I begin to start cringing thinking of handing her this just for her to say it's not hers."
+    "I mean I should read it just to make sure who it goes to. Like finding a wallet."
+    "You're not getting their address from their id for anything bad, just to know where to return it."
     "Yeah! That's it! I'm not doing this to be nosy, but to make sure it's returned to the right person."
-    "As I open it and begin to read, it looks like a poem, but there are some musical cues written around the main writing. "
-    "Just then, I remembered that this was what Monika was working on earlier. I notice how short it is, but she did say she was still working on it."
+    "As I open it and begin to read, it looks like a poem, but there are some musical cues written around the main writing."
+    "Just then, I remembered that this was what Monika was working on earlier."
+    "I notice how short it is, but she did say she was still working on it."
 
     #On Screen Paper Animation
     "Just across the leaves"
@@ -721,9 +744,11 @@ label act1_day5:
 
     "Hmmm..."
     "I can't put my finger on it, but this seems off. "
-    "It doesn't seem bad, like I can even judge if a poem is bad or not. It just seems like..I don't know, but I feel concerned."
-    "It is like a polar opposite of what I would expect from Monika. Or maybe, is this how she feels for real? As I reread it again, It starts to resonate with me, but why?"
-    "I fold the paper away and decide that I need to step away from this for now. I've got enough on my plate already. "
+    "It doesn't seem bad, like I can even judge if a poem is bad or not. It just seems like.."
+    "I don't know...but I feel...concerned."
+    "It is like a polar opposite of what I would expect from Monika. Or maybe, is this how she feels for real?"
+    "As I reread it again, It starts to resonate with me, but why?"
+    "I fold the paper away and decide that I need to step away from this for now. I've got enough on my plate already."
     "I'll get that crap done tomorrow, and then I'll worry about Monika's song."
     "I do my nightly routine and head to bed with shaky confidence about the weekend."
     
