@@ -4,103 +4,195 @@ label act1_day6:
     scene bg bedroom
     "As I wake up, I reach for my phone to check the time."
     "11:38"
-    "Geez. Basically slept through the entire morning. "
+    "Geez. Basically slept through the entire morning."
     "No surprise, I spent all day yesterday staring at books and pages. But at least I got it all done. "
     "As I reflect on this, I start to feel like a weight is off my shoulders." 
     scene bg kitchen
     "As I go down to get something to eat, I open the fridge to..."
     "Absolutely nothing."
     "Oh yeah. I needed to get groceries."
-    "I dig through the cabinets and find a couple of granola bars that I snack on as a type of list on my phone. As I'm typing, I get a message from Sayori"
+    "I dig through the cabinets and find a couple of granola bars that I snack on as a type of list on my phone."
+    "As I'm typing, I get a message from Sayori"
     call sayori_text_day06_1
     "I chuckle to myself as I grab my reusable bags and head out."
     scene bg house
     "As I approach Sayori's house, I reach for the door knob to let myself in, but stop myself."
-    "What am I doing? I should be knocking first. "
+    mc "What am I doing? I should be knocking first. "
     "As I go to knock, I stop myself again."
-    "Wait. You never used to knock. We would always go in and out of each other's houses like we were family. I reach back for the doorknob. "
-    "I Stop myself again. "
-    "But that was before. Things are different now. We aren't that close anymore. Are we?"
-    "As I stand there frozen, the door opens, snapping me out of my trance. It opens to Sayori's mom standing in front of me."
+    mc "Wait. You never used to knock. We would always go in and out of each other's houses like we were family."
+    "I reach back for the doorknob."
+    mv "I Stop myself again."
+    "But that was before. Things are different now. We aren't that close anymore."
+    "Are we?"
+    "As I stand there frozen, the door opens, snapping me out of my trance."
+    
+    "It opens to Sayori's mom standing in front of me."
+    
     sm "Why, hello [player]. This is a pleasant surprise!"
     "I grow pale from the confrontation. I'm still embarrassed from Tuesday."
     mc "Uh, yeah. Hi. I uhh, came to take Sayori out."
-    "Sayori's mom lifts her eyebrow and grows a sly smirk on her face."
-    sm "Oh my. Did you finally come to your senses about my sweet girl or are you treating her like a rebound?"
+   
+    #"Sayori's mom lifts her eyebrow and grows a sly smirk on her face."
+    pause 1.0
+    
+    sm "Oh my. Did you finally come to your senses about my sweet girl?"
+    
+    sm "or are you treating her like a rebound?"
+    
     "W...What?"
+    
     mc "N..NO! Not like that! It's-"
+    
     sm "Oh, my little girl isn't good enough for you?"
+    
     mc "NO! I MEAN..YES!? I mean..uh-"
+    
     "Sayori's mom bursts out laughing as I stand there completely in panic"
+    
     sm "Heh heh.hoo..I'm sorry. I couldn't resist. Come on in, [player]."
+    
     "I walk in cautiously as she continues to chuckle to herself."
     scene bg sayori_livingroom
+    
     sm "SAYORI! [player] IS HERE!"
+    
     s "I'LL BE DOWN IN A FEW!!!"
-    "Sayori's mom: She'll be down in a few."
+    
+    sm "She'll be down in a few."
+
     mc "R..right..."
+
     "We both sit in the living room waiting for Sayori. "
+    
     "Sayori's mom begins to pull out her phone and start scrolling, watching video clips on her feed at full volume."
     "Geez, this is almost as awkward as Tuesday. But, she seems so relaxed with the situation. Almost like she forgot what happened. Or...she just moved on."
+   
     "I clear my throat and she looks up at me."
-    mc "I'm, uh..sorry for the other day. I was not in my right mind, I know I was being unreasonable and you were just looking out for me."
+    mc "I'm, uh..sorry for the other day. I was not in my right mind."
+    "I know I was being unreasonable and you were just looking out for me."
+    
     "She puts her phone down and walks over to me and places her hand on my head."
+    
     sm "That's what mom's are for."
+    
     "She smiles sweetly at me before popping me upside the head."
-    "Sayori's mom: And stop letting these girls run your life like this! A crush is nothing to ruin your life over. Got it?"
+    
+    sm "And stop letting these girls run your life like this!"
+    
+    sm "A crush is nothing to ruin your life over. Got it?"
+    
     mc "Yes, ma'am. Sorry, ma'am."
+    
     sm "Good. Now, what are you two planning to do today?"
+    
     mc "Well, I was going to get groceries, but I figured Sayori would like to hang out for a bit first. Probably just a walk around town for a bit."
+    
     sm "Well, it's good you two are spending time together again. She's been quite worried about you lately. She hides it well, but a mother knows."
+    
     mc "Yeah...Again. Sorry."
+    
     sm "Don't be sorry. Be better."
+    
     "I sit there for a bit and reflect on that."
+    
     sm "So, what food are you getting? You have a list or are you just winging it?"
+    
     mc "No, I have a list."
+    
     sm "Do you mind if I take a look."
+    
     mc "Uh...sure."
+   
     "I open my list and hand her my phone."
+  
     "As she scrolls through the list, she begins to look more and more disappointed."
+    
     sm "So your list is just instant food and snacks?"
+  
     "Now that I think of it, That is all I could really think of."
+    
     sm "Son, you need some real food. Do you have any meal ideas?"
+    
     mc "No, not really."
+   
     "Sayori's mom sighs as she pulls out her phone."
+    
     sm "Okay, I've got a few recipes for you. This is a special list I've been building that I call my Sayori proof list."
+ 
     "My phone rings and it's a list of links for recipes that vary from simple soups and stews to full course meals."
-    sm "Tell you what; Make sure you take your time with Sayori before going to the store. I'll go through these and type out the ingredients list for you. "
-    sm "Add these to your list. The instant stuff isn't bad in a pinch but shouldn't be your only source of food."
+    
+    sm "Tell you what. Make sure you take your time with Sayori before going to the store."
+
+    sm "I'll go through these and type out a grocery list for you. "
+    
+    sm "The instant stuff isn't bad in a pinch but shouldn't be your only source of food."
+    
     mc "Thanks. This means a lot!"
-    sm "No problem. Heck, half way returning the favor. Can't tell you how often you and yours watched out for Sayori. Plus half of these came from your mom."
+    
+    sm "No problem. Heck, half way returning the favor."
+
+    sm "Can't tell you how often you and yours watched out for Sayori. Plus half of these came from your mom."
+    
     "I hear the closing of the door and clomping down the stairs to reveal a winded looking Sayori."
+    
     show sayori turned happ lup rup or om at f22
     s "I'm here! I'm Ready!"
-    show sayori at t11
+    show sayori at t22
+   
     sm "What did you have to find?"
-    show sayori tap om at f11
+
+    show sayori tap om at f22
     s "Eh heh..my wallet..."
+    
+    show sayori at t42
     "As we head out the house, Sayori gives her mom a hug and kiss on the cheek."
+    show sayori at f22
     s "See ya Mom!"
+    show sayori at t22
+
     sm "See you later, sweetie."
+
     "Sayori's mom came to me and gave me a hug and I hug her back."
+
     sm "Bye, [player]. Take care of my baby."
+
     mc "Will do. Have a good one."
     scene bg street_2
+    show sayori turned happ at t11
     "As we walk, I look up at the scattered clouds."
     mc "It's a beautiful day for a walk, huh."
+    show sayori om at f11
     s "Hmmhm. Sure is."
-    "Geez this is awkward. "
-    "What do I even say to her? What can I say? I know she wants me to open up to her about Elsea, but doing it now feels...off. "
-    "I know she cares and she's always out to help everyone feel better, but doing that out the blue doesn't sit right. I don't want to feel like I'm only using her for that."
-    "I look at Sayori and she's wearing an awkward look on her face."
+    show sayori cm at t11
+    "Geez this is awkward."
+    "What do I even say to her?"
+    "What can I say? 
+    show sayori
+    "I know she wants me to open up to her about Elsea, but doing it now feels...off. "
+    show sayori
+    "I know she cares and she's always out to help everyone feel better, but doing that out the blue doesn't sit right."
+    "I don't want to feel like I'm only using her for that."
+    show sayoir
+    "As I glance over to her, i can feel the tension just sitting on us both."
+    show sayori
     mc "So, uhh. Is there anywhere you wanna go?"
+    show sayori worr om at f11
     s "I thought you said you were going grocery shopping?"
+    show sayori cm at t11
     mc "Well, yeah, eventually. But I also wanted to spend some time with my best friend."
+    show sayori
     "I then put on a pathetic excuse for a puppy dog pout."
     mc "If that's okay with you."
-    s "Pfft..you know, you don't need to beg like that. In fact, that makes me wanna be further away from you out of sheer creep vibes."
-    "Sayori playful widens the gap between us."
+    show sayori laug at f11
+    s "Pfft.."
+    show sayori
+    s "you know, you don't need to beg like that."
+    show sayori at f41
+    s "In fact, that makes me wanna be further away from you out of sheer creep vibes."
+    #"Sayori playful widens the gap between us."
+    show sayori cm at t11
     mc "Okay, I get it. That's your trademark."
+    show sayori happ ce om at f11
     s "Exactly! Now you owe me for copyright infringement!"
     mc "What's the damage?"
     s "Hmmm. Oh! Cinnamon buns! From Mugiho's bakery!"
