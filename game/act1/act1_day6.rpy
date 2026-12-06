@@ -144,7 +144,7 @@ label act1_day6:
     show sayori tap om at f22
     s "Eh heh..my wallet..."
     
-    show sayori at t42
+    show sayori forward at t42
     "As we head out the house, Sayori gives her mom a hug and kiss on the cheek."
     show sayori at f22
     s "See ya Mom!"
@@ -194,35 +194,65 @@ label act1_day6:
     mc "Okay, I get it. That's your trademark."
     show sayori happ ce om at f11
     s "Exactly! Now you owe me for copyright infringement!"
+    show sayori cm at f11
     mc "What's the damage?"
-    s "Hmmm. Oh! Cinnamon buns! From Mugiho's bakery!"
+    
+    s "Hmmm..."
+
+    s "Oh!"
+ 
+    s "Cinnamon buns! From Mugiho's bakery!"
+
     mc "Mugiho's, huh? It's been a while. Yeah. Let's go."
+
     "Sayori cheers as she skips along."
     scene bg park
+    show sayori turned happ
     "We decided to walk through the park on our way to the bakery. "
     "As we look around, it's filled with kids running though the field and on the playground. The atmosphere is so lively that it puts a smile on my face."
+    
     s "Wow, talk about memory lane!"
+    
     mc "Yeah. That used to be us out there."
+    
     s "Do you remember the time we tried to walk on top of those monkey bars?"
+    
     mc "Heheh. Yeah. Almost gave mom a heart attack."
+    
     s "Oh! The pond where the goose chased you down!"
+    
     mc "I was just trying to pet the baby geese."
+    
     s "Are you still afraid of them?"
+    
     mc "Terrified."
+    
     "We both laugh at each other."
+    
     mc "And look over there! Your favorite biking buddy!"
-    "Sayori looks confused as she follows the direction I pointed and then looks bemused."
+    "Sayori looks confused as she follows the direction I pointed"
+
+    #and then looks bemused. maybe a sprite of a tree
+    
     s "It's not my fault! Stupid tree came outta nowhere!"
+    
     mc "3 different times?"
+   
     s "Maybe it's hiding a Sayori magnet!"
+ 
     mc "Uh oh. I think you're right!"
     "I begin to start gently walking her towards the tree."
+
     s "Heh heh, hey! Cut it out!"
-    "???: WATCH OUT!!"
-    "I turn around to see a frisbee flying towards us. I grab Sayori and hold her in front of me as I brace myself for impact."
+
+    qu "WATCH OUT!!"
+
+    "I turn around to see a frisbee flying towards us."
+    "I grab Sayori and hold her in front of me as I brace myself for impact."
     "SMACK!!"
-    "The frisbee hits me in the back, but it's not hard enough to hurt. I pick it up and hand it to a child running up to get it back."
-    "Kid: Sorry bout that mister."
+    "The frisbee hits me in the back, but it's not hard enough to hurt."
+    "I pick it up and hand it to a child running up to get it back."
+    qu "Sorry bout that mister."
     mc "No problem"
     "I turn to Sayori, who seems a little startled."
     s "Are you alright?"
