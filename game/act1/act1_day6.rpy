@@ -194,59 +194,61 @@ label act1_day6:
     mc "Okay, I get it. That's your trademark."
     show sayori happ ce om at f11
     s "Exactly! Now you owe me for copyright infringement!"
-    show sayori cm at f11
+    show sayori cm at t11
     mc "What's the damage?"
-    
+    show sayori cm at f11
     s "Hmmm..."
-
+    show sayori om
     s "Oh!"
- 
+    show sayori happ ce lup rup 
     s "Cinnamon buns! From Mugiho's bakery!"
-
+    show sayori cm at t11
     mc "Mugiho's, huh? It's been a while. Yeah. Let's go."
-
+    show sayori
     "Sayori cheers as she skips along."
     scene bg park
-    show sayori turned happ
+    show sayori turned happ at t11
     "We decided to walk through the park on our way to the bakery. "
     "As we look around, it's filled with kids running though the field and on the playground. The atmosphere is so lively that it puts a smile on my face."
-    
+    show sayori om at f11
     s "Wow, talk about memory lane!"
-    
+    show sayori cm at t11
     mc "Yeah. That used to be us out there."
-    
+    show sayori om at f11
     s "Do you remember the time we tried to walk on top of those monkey bars?"
-    
+    show sayori cm at t11
     mc "Heheh. Yeah. Almost gave mom a heart attack."
-    
+    show sayori om at f11
     s "Oh! The pond where the goose chased you down!"
-    
+    show sayori cm at t11
     mc "I was just trying to pet the baby geese."
-    
+    show sayori om at f11
     s "Are you still afraid of them?"
-    
+    show sayori cm at t11
     mc "Terrified."
-    
+    show sayori cm at t11
     "We both laugh at each other."
-    
+    show sayori cm at t11
     mc "And look over there! Your favorite biking buddy!"
+    show sayori 
+    pause 2.0
     "Sayori looks confused as she follows the direction I pointed"
-
+    show sayori 
     #and then looks bemused. maybe a sprite of a tree
     
+    show sayori om at f11
     s "It's not my fault! Stupid tree came outta nowhere!"
-    
+    show sayori cm at t11
     mc "3 different times?"
-   
+    show sayori om at f11
     s "Maybe it's hiding a Sayori magnet!"
- 
+    show sayori cm at t11 
     mc "Uh oh. I think you're right!"
     "I begin to start gently walking her towards the tree."
-
+    show sayori om at f11
     s "Heh heh, hey! Cut it out!"
-
+    show sayori supp cm at t11
     qu "WATCH OUT!!"
-
     "I turn around to see a frisbee flying towards us."
     "I grab Sayori and hold her in front of me as I brace myself for impact."
     "SMACK!!"
@@ -255,19 +257,35 @@ label act1_day6:
     qu "Sorry bout that mister."
     mc "No problem"
     "I turn to Sayori, who seems a little startled."
+    show sayori om at f11
     s "Are you alright?"
+    show sayori cm at t11
     mc "Yeah. It was just a frisbee. Not like they attacked me with a steel chair."
     "Sayori begins to softly smile."
+    show sayori
+    pause 1.0
+    show sayori om at f11
     s "It's good to know you're still looking out for me."
+    show sayori tap at f11
     s "Mister~"
-    "She begins to giggle to herself."
+    show sayori at giggle
+    pause 2.0
+    #"She begins to giggle to herself."
     mc "Hey, if I'm a mister you're a ma'am."
+    show sayori turned om at f11
     s "As if! I'm still young"
+    show sayori cm at t11
     mc "Sure you are, grandma."
-    "Sayori squints her eyes at me."
+    show sayori 
+    #"Sayori squints her eyes at me."
+    pause 1.0
+    show sayori om at f11
     s "Oh yeah?"
+    hide sayori
     "She then runs up to a nearby tree and begins to start climbing it. "
-    "As she sits on a branch, she smiles down at me with the brightest grin I've seen on her in a while."
+    show sayori 
+    "As she reaches a sturdy branch, she hangs upsidedown to taunt me with the brightest grin I've seen on her in a while."
+
     mc "Lookin a bit winded up there."
     s "I'm sorry, I can't hear grandpa's from up here!"
     "I shake my fist at her and then proceed to try and climb the tree as well, but all my loafing around caught up with me as my legs begin to give out."
