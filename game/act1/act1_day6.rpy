@@ -283,29 +283,52 @@ label act1_day6:
     s "Oh yeah?"
     hide sayori
     "She then runs up to a nearby tree and begins to start climbing it. "
-    show sayori 
+    show sayori turned at hang
     "As she reaches a sturdy branch, she hangs upsidedown to taunt me with the brightest grin I've seen on her in a while."
-
+    show sayori turned at hang
     mc "Lookin a bit winded up there."
+    show sayori om at fhang
     s "I'm sorry, I can't hear grandpa's from up here!"
-    "I shake my fist at her and then proceed to try and climb the tree as well, but all my loafing around caught up with me as my legs begin to give out."
-    "SMACK"
-    "I land right on my ass and I give out a pathetic groan."
+    show sayori cm at hang
+    "I shake my fist at her and then proceed to try and climb the tree as well."
+    hide sayori with moveoutup
+    "but all my loafing around caught up with me as my legs begin to give out."
+    #"SMACK" sound effect and impact effect
+   
+    "I land right on my ass as I give out a pathetic groan."
+    show sayori turned worr at player_perspective
     "Sayori climbs down the tree and comes over to me to help me back up"
+    show sayori om 
     s "[player], are you okay?"
+    show sayori cm
     "I get up and rub my back."
     mc "Dag nabbit tree done did bruised my bum!"
-    "I look at Sayori and we both start laughing."
-    s "Kinda ironic if you think about it. You used to be the one climbing trees and I was the one falling on my butt."
+    show sayori 
+    pause 2.0
+    #"I look at Sayori and we both start laughing."
+    show sayori laug ce om at giggle
+    pause 1.0
+    show sayori op om at f11
+    s "Kinda ironic if you think about it."
+    show sayori
+    "You used to be the one climbing trees and I was the one falling on my butt."
+    show sayori cm at t11
     mc "Except this time, you don't have to keep me from crying when I fall."
-    "As we continue on the trail, I start thinking about opening up with her. [I feel we should exclude this line. Let it come naturally for the scene]"
-    "Man, it really does feel like nothing has changed and today just solidified that I'm still comfortable being vulnerable with her about silly stuff, so I should start up with the serious as well."
+    "As we laugh, I start to realize how I haven't felt like this in a while"
+    "Man, it really does feel like nothing has changed and today just solidified that."
+    "I'm still comfortable being vulnerable with her about silly stuff, so I should start up with the serious as well."
     mc "Speaking of me crying when I fall, I..."
     "You can do this."
-    mc "I just want to say thank you for being there for me. Even when I didn't notice. I would have been in a bad place if not for you and you've done so much to cure the loneliness I've been feeling."
-    "Sayori begins to smile softly and tear up a bit."
+    mc "I just want to say thank you for being there for me. Even when I didn't notice."
+    mc "I would have been in a bad place if not for you and you've done so much to cure the loneliness I've been feeling."
+    show sayori
+    pause 2.0
+    #"Sayori begins to smile softly and tear up a bit."
+    show sayori om f11
     s "[player]..."
-    mc "I feel horrible about the breakup in every way possible. I hate how I took it, I hate how I treated everyone else because of it-"
+    shoe sayori cm at t11
+    mc "I feel horrible about the breakup in every way possible."
+    "I hate how I took it, I hate how I treated everyone else because of it-"
     s "It's okay, [player]! Everyone makes mistakes."
     mc "That's the thing. It didn't even feel like a mistake. It just felt like..."
     "I stop walking and begin to look down. Sayori stops and turns around towards me."
