@@ -66,13 +66,14 @@ label sayori_text_day06_1:
     phone end discussion
     return
  
-label dad_text_day2:
-    phone discussion "dd2":
-        "dad" "Sayori's mom told us about Elsea. Sorry to hear about that kiddo."
-        "dad" "I understand your wounds are still fresh and this is a big change, so I was able to talk to your mother to give a bit of leniency from what happened this morning, but that doesn't excuse you from responsibilities."
-        "dad" "You're almost an adult. You won't be able to run away from your problems. Focus on your school right now so you don't ruin your future."
-        "dad" "We're here if you need to talk."
-        "dad" "Love you."
+label mom_text_day2:
+    phone discussion "md2":
+        "mom" "Sayori's mom told us about Elsea. Sorry to hear about that kiddo."
+        "mom" "I understand your wounds are still fresh and this is a big change, so I'm willing to give a bit of leniency from what happened this morning"
+        "mom" "but that doesn't excuse you from responsibilities."
+        "mom" "You're almost an adult. You won't be able to run away from your problems. Focus on your school right now so you don't ruin your future."
+        "mom" "We're here if you need to talk."
+        "mom" "Love you."
         pause
     phone end discussion
     return

@@ -281,35 +281,37 @@ label act1_day3:
     qu "Oh, no I'm.."
     qu "heh..."
     qu "Just a little embarrassed."
-    show monika forward ldown rdown lsur om ce at f11
+    show monika forward ldown rdown laug om ce at f11
     qu "No need to-"
-    show monika vsur om oe n3 at t11
+    show monika cm oe 
     "As she looks up at me, my eyes meet with hers and their familiar emerald gleam leaves me stunned"
+    show monika vsur om oe n3 at t11
     "It's Monika."
     "As I stand stunned, I'm not sure how to react."
     "I mean we're not really in the same social circle."
-    show monika om at f11
+    show monika nerv ce om at f11
     m "O..Oh my goodness."
     show monika forward neut b1b e1a mi n2
     m "I'm sorry [player], I was in such a hurry, I..I usually don't-{nw=2}"
     "Wait. She remembers my name?"
     "I mean, sure. We had class together last year."
+    show monika laug om oe rhip
     "But with her status, I wouldn't be surprised if she forgot some goober like me."
     "Now that I think about it, I think she and Elsea were in a few clubs together."
-    show monika forward nerv oe om n2
+    show monika forward nerv oe om n2 lpoint
     "A couple of memories of Elsea complaining about how Monika could never accept being wrong."
-    show monika neut om oe
+    show monika nerv om ce 
     "In Monika's defense, Elsea was complaining about this in debate club."
-    show monika forward flus om oe
+    show monika forward flus om oe ldown 
     "Wait..."
-    show monika neut cm oe at t11
+    show monika happ om oe rdown
     "Has...has Monika been talking to me this entire time?"
-    show monika n2
+    show monika cm at t11
     "And now she stopped."
     "Uhhh..."
-    show monika n1 oe cm
+    show monika pout om oe
     "She is starting to get a concerned look on her face"
-    show monika forward sad oe om at f11
+    show monika forward sad oe om rhip at f11
     m "[player], are you okay?"
     show monika oe cm at t11
     "Don't just stand there like an idiot! Say something!"
@@ -407,7 +409,7 @@ label act1_day3:
     show monika forward neut oe cm
     show sayori curi cm oe at t22
     pause 1.0
-    show sayori at f22
+    show sayori om ldown rdown at f22
     s "Wait...you two know each other?"
     show sayori worr oe cm at t22
     show monika happ oe om at f21
@@ -415,6 +417,7 @@ label act1_day3:
     show monika neut n2 mh e2b b1a
     show sayori curi cm oe
     m "You know, a, well...friend of a...friend."
+    show sayori curi cm oe
     show monika n1 md at t21
     "That look and tone Monika just took tells me she's very aware of the breakup."
     "To be honest, I'd be more surprised if she didn't."
@@ -429,7 +432,7 @@ label act1_day3:
     show sayori cm at t22
     mc "Huh? Oh!"
     mc "To be honest, I was looking for you to see if you wanted to walk home together."
-    show monika ysur oe cm 
+    show monika lsur oe cm 
     show sayori ldown lsur oe cm
     pause 1.0
     show monika rdown curi cm oe
@@ -441,40 +444,41 @@ label act1_day3:
     show monika happ cm oe at t21
     show sayori rup lup e4b b1a mo at f22
     s "THAT MEANS [player] CAN JOIN US!!"
-    show monika m ce om
-    show sayori rup lup e4b b1a mo
+    show monika ce om
+    show sayori rup lup e4b b1a mo at b22
     #"Sayori begins jumping in excitement effect
     " [player]: Wait, I-"
     "As I look at both of them and see the joy in their faces, I realize that just tagging along wouldn't be bad."
-    show monika lsur oe om
-    show sayori rdown neut cm oe
+    show monika lsur oe om at f21
+    show sayori rdown neut cm oe at t22
     m "Oh, sorry. We didn't mean to presume."
-    show monika cm
+    show monika cm at t21
     "Sayori looks at Monika and back at me."
-    show sayori om
+    show sayori om at f22
     s "Oh! Right. Uh, I didn't mean join the club, but join us during club."
-    show sayori shoc om ce
+    show sayori shoc om ce at f22
     show monika happ
     s "That's not to say you can't join if you want to. I wouldn't be doing my job if I just shooed off potential members."
-    show sayori happ cm oe
+    show sayori happ cm oe at t22
     mc "Your job?"
-    show sayori om
+    show sayori om at f22
     s "Yep! You're looking at THE vice president of the literature club!"
-    show sayori ce cm
+    show sayori ce cm at t22
     "Sayori says this with her chin up and head high, reveling in her title."
     mc "..."
     s "..."
     "I look apathetically towards Monika."
     show monika forward neut oe cm
     mc "...She was the first one to join you wasn't she."
-    show sayori rup lup vsur oe om
+    show sayori rup lup vsur oe om at f22
     s "Hey!"
-    show monika forward rdown happ om oe
+    show sayori cm at t22
+    show monika forward rdown happ om oe at f21
     m "Yeah, pretty much.."
-    show monika cm
-    show sayori ce om
+    show monika cm at t21
+    show sayori vsur e4c om at f22
     s "Monikaaa~"
-    show sayori turned pout cm ce
+    show sayori turned pout b1c cm e2a at t22
     show monika lpoint om
     m "That said, I wouldn't have it any other way. Sayori is a great second in command."
     m "Her enthusiasm and sociability are a great asset. Not to mention her attentiveness to others."
@@ -482,24 +486,23 @@ label act1_day3:
     show sayori turned neut rup lup n3 ma e4b
     mc "Now that you mention it, I can see that. "
     mc "And thinking back on it, she was always writing stories. So an interest in literature is right up her alley."
-    show sayori laug n3 om oe
+    show sayori laug n3 om oe at f22
     s "Aww, you guys..."
-    show monika ldown rdown happ om oe
-    show sayori turned rdown ldown happ cm oe
+    show monika ldown rdown happ om oe at f21
+    show sayori turned rdown ldown happ cm oe at t22
     m "Well, we should get going. Don't want to keep the others waiting."
-    show monika cm
-    show sayori om
+    show monika cm at t21
+    show sayori om b1a at f22
     s "Oh. Right! So, are you okay to join us?"
-    show sayori cm
+    show sayori cm at t22
     "I look at Sayori as she pleads with me to join them."
     "I mean, I'm not against joining them, but between the homework and the breakup I don't think I have the energy for this right now."
     "I glance at Monika and try to form the words for an excuse, but the look on her face..."
     " I can't tell if it's intimidation, infatuation, or entrancement, but just meeting her eyes makes my words fall to the wayside."
     "I sigh."
     mc "I don't see the harm in checking out the club."
-    show monika lean happ om ec
-    show sayori turned happ ec om
-    show monika oe om
+    show monika forward happ om ce at f21
+    show sayori turned happ ce mo
     m "We'll make sure you won't be disappointed!"
 
     scene bg corridor
@@ -511,10 +514,10 @@ label act1_day3:
     "What if it's Elsea?"
     "What will she think if she sees me with Monika and Sayori?"
     "What is she gonna say?"
-    "What is she gonna DO??"
-    "What would I do?"
+    "What is she gonna {i}{b}do{b}{i}??"
+    "What would {i}{b}I{b}{i} do?"
     "I tense up as I look towards the opening door to find..."
-    show wallace forward at t41
+    show wallace forward at t41 with moveinleft
     "Wallace, heading out the other way."
     hide wallace
     with moveoutleft
@@ -522,9 +525,9 @@ label act1_day3:
     "Geez, why is this happening?"
     "My hands are shaking a bit from the panic attack I gave myself."
     "Fortunately for me, the girls have been chatting away in front of me."
-    show monika forward lpoint rhip happ om oe at t11 
+    show monika forward lpoint rhip happ om oe at f11 
     m "Well, we're here!"
-    show monika cm
+    show monika cm at t11
     "Monika turns the handle of the door to what is pretty much a regular classroom."
 
     "She pulls the door open and lets Sayori and I enter first. She soon follows."
@@ -532,37 +535,34 @@ label act1_day3:
     scene bg club_day
     with wipeleft
     "As I walk in, I quickly scan the room and notice something odd"
-    show yuri turned neut mf e1d b1a at t44
+    show yuri turned neut md e1b b1a at t44
     "There's only one person."
     "A fair skinned girl with long lavender hair engrossed in a book sitting in the front row."
     "Can't say I expected more for a liturature club"
     hide yuri
     mc "So...is everyone else late as well."
-    show sayori turned curr om oe at t11
+    show sayori turned curi om oe at t11
     s "Huh?"
-    show sayori turnedhapp cm ce rup
+    show sayori turned happ cm ce rup
     "We seemed to get the attention of the girl as she peeks up from her book towards us."
     show sayori at t41
-    show yuri turned neut b1f e1d mj at t44
+    show yuri turned neut b1f e1d ma at t44
     "She shyly smiles as she puts her bookmark in place and places her book on the desk."
-    show yuri ma e1a b1b
-    hide yuri
-    hide sayori 
-    show monika forward lpoint happ om oe at t11
+    show monika forward lpoint happ om oe at t32
     m "Okay, everyone!"
     m "We have a guest joining us for today's meeting."
     show monika ldown rhip cm at t32
     show sayori happ cm oe at t31
     show yuri turned happ cm oe at t33
     "The purple haired girl gets up to introduce herself in a graceful way."
-    show yuri lsur om oe
+    show yuri happ om oe at f33
     qu "Welcome to our literature club. My name is Yuri. It is a pleasure to meet your acquaintance."
     show yuri cm at t11
     hide monika
     hide sayori
     "This girl is almost as tall as me and has such a graceful, mature demeanor. It's hard to believe she's still in high school"
     mc "Uh..Oh! Nice to meet you, Yuri. I'm-"
-    show yuri mf e2d b3c 
+    show yuri mf e2a b3c 
     qu "A BOY??!"
     hide yuri
     "An oddly familiar shriek comes from the closet, scaring the crap out of me."
@@ -581,7 +581,7 @@ label act1_day3:
     show natsuki at t43
     show sayori turned curi cm oe at t41
     "I glance over at Sayori and she has a troubled look on her face."
-    show yuri turned curi cm oe at t44
+    show yuri turned curi cm e2b at t44
     "My eyes shift to Yuri, who looks like she is trying to piece together the situation."
     show monika forward ldown rhip curi cm oe at t42
     "My eyes finally land on Monika as she steps between us."
@@ -591,24 +591,25 @@ label act1_day3:
     show natsuki cross ff neut md e1b b1d
     show natsuki cross e1a mj
     mc "I..kinda bumped into her yesterday. And again, I'm so sorry if I hurt you."
-    show natsuki cross fta
-    "???:Pfft. Whatever. *Not like you really care.*"
+    show natsuki cross anno om ce at f43
+    qu "Pfft. Whatever. {i}Not like you really care.{i}"
     show monika forward neut n2 mb e1a b1b
+    show natsuki cm at t43
     m "Heheh...looks like you're got a habit of running into club members it seems."
     show monika nerv n2 cm oe
     "Monika chuckles nervously as the tension continues to rise."
     show sayori laug cm oe
     "Sayori breaks the silence while grabbing my shoulders."
     show monika at t41
-    show natsuki at t42
+    show natsuki cm oe at t42
     show sayori rup laug om oe at t43
-    show yuri ysur cm oe
+    show yuri lsur cm oe
     s "Better watch out Yuri, you're probably next. Heehee~"
     show sayori cm 
     show yuri worr lup cm oe
     "Yuri blushes and begins to fidget as she looks at me."
     show yuri om
-    y "Oh, I don't think it was intentional. It was probably a coincidence."
+    y "Oh, I do not think it was intentional. It was probably a coincidence."
     show yuri cm
     show sayori rup lup neut mo e1a b1d
     "Sayori gets a devilish grin on her face."
@@ -618,47 +619,46 @@ label act1_day3:
     show yuri turned neut n4 mk e2b b1b
     "Yuri begins to get a panicked look as she slowly shuffles away from [player]."
     show sayori at t44
-    "Sayori begins pushing me closer to Yuri."
+    "Sayori begins pushing Yuri closer to me."
     show yuri pani n4 om oe
     y "Eeep!!"
-    show yuri neut n4 mk e2b b1b
-    "The next thing I know, Sayori is right behind me with both hands on my back, pushing me towards Yuri."
+    show yuri neut n4 mk e2b b1b at f44
     mc "Hey! What are you-"
-    show sayori turned happ om oe
+    show sayori turned happ om oe 
     s "We don't want Yuri to feel left out."
-    show sayori cm
-    show yuri sad om ce
+    show sayori cm at t33
+    show yuri sad om ce at f33
     y "It's fine! I don't really need to-"
     show sayori turned happ om oe
-    "Sayori : Come on,girls! Help me out!"
+    s "Come on,girls! Help me out!"
 
     mc "Sayori? What the hell?"
-    show sayori happ om ce
+    show sayori happ om ce at t22
+    show yuri at f22
     s "One of us! One of us!"
     show monika neut cm oe at t41
     show natsuki ff neut cm oe at t44
-    show yuri sad n4 om oe at t11
-    show sayori neut mo e4b b1a at t22
+    show yuri sad n4 om oe at player_perspective
+    show sayori neut mo e4b b1a at f11
     "Natsuki and Monika just stare at us with blank faces, unsure of what they should even do."
 
     "I look at Yuri and she looks back in a bit of panic."
     hide monika
-    hide sayori
     hide natsuki
-    show yuri sad n4 om oe
+    show yuri sad n4 om e2d
     mc "Yuri. Could you please angle your shoulder towards me?"
     show yuri turned nerv cm oe
     y "Umm...okay.."
-    show yuri neut mj e1b b1b
+    show yuri shy neut e3 n4 m4
     "She sheepishly angles her shoulder towards me and I gently walk into it."
-    show yuri neut e2a mf b1f
+    show yuri turned neut e2a mf b1f
     mc "There. I technically bumped into her. Happy now?"
     show yuri shy neut cm oe at t22
-    show sayori turned ldown rdown happ om ce at t22
-    "Sayori : Good going Yuri! It wasn't so bad, was it?"
+    show sayori turned ldown rdown happ om ce at f11
+    s "Good going Yuri! It wasn't so bad, was it?"
     show sayori cm at t41
-    show yuri at t44
-    show monika forward neut ma e1a b1b at t43
+    show yuri at t43 zorder 2
+    show monika forward neut lpoint ma e1a b1b at t44 zorder 1
     "Monika gently rubs Yuri's back as she begins to calm down."
     show yuri shy happ om oe
     "Yuri:N..no.. I..g..guess."

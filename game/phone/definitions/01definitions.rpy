@@ -46,10 +46,10 @@ init phone register:
     "e" "We cant. im sorry we couldnt make this work"
 
 init phone register:
-    define "Dad":
-        add "mc" add "dad"
+    define "Mom":
+        add "mc" add "mom"
         icon phone.asset("default_icon.png")
-        as dad_text_day2 key "dd2"
+        as mom_text_day2 key "md2"
     
 init phone register:
     define "Sayori":

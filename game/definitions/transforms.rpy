@@ -103,6 +103,10 @@ transform rhide:
     on hide:
         easeout .25 xcenter 2000
 
+transform bounce:
+    hop 
+    repeat
+
 # These transforms have the characters stand still at a given position given
 # how many characters are on screen and which character number they are.
 #     Example for Monika with 2 other girls; being in between them: t32
@@ -214,6 +218,38 @@ transform h22:
     hop(880)
 transform h11:
     hop(640)
+
+# These transforms makes the character bounce.
+transform b41:
+    h41
+    repeat
+transform b42:
+    h42
+    repeat
+transform b43:
+    h43
+    repeat
+transform b44:
+    h44
+    repeat
+transform b31:
+    h31
+    repeat
+transform b32:
+    h32
+    repeat
+transform b33:
+    h33
+    repeat
+transform b21:
+    h21
+    repeat
+transform b22:
+    h22
+    repeat
+transform b11:
+    h11
+    repeat
 
 # These transforms makes the character hop and be in focus at the same time.
 transform hf41:
@@ -603,6 +639,3 @@ transform fidget:
     linear 0.1 yoffset 2
     repeat 6.0
 
-transform bounce:
-    hop 
-    repeat

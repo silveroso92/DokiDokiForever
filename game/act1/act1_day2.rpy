@@ -191,7 +191,7 @@
     qu "Save it!"
     show natsuki cross fs neut cm b2 e4 at t11
     "She turns around and stomps off."
-    hide natsuki with moveoutright
+    hide natsuki with moveoutleft
     "Great."
     "Another eggshell to walk on."
     scene bg residential_day
@@ -241,7 +241,7 @@
     "I head upstairs and begin to work on my homework."
     "I'm able to get my current assignments done and start working on the backlog."
     "My phone notification goes off and I see new messages from Dad."
-    call dad_text_day2
+    call mom_text_day2
     "Ruin my future..."
     "I look at my exit survey assignment realizing I have to come to grips that my future won't have her in it."
     "Without her, do I even have a future?"
