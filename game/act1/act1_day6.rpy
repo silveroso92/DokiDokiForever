@@ -326,19 +326,19 @@ label act1_day6:
     #"Sayori begins to smile softly and tear up a bit."
     show sayori om f11
     s "[player]..."
-    shoe sayori cm at t11
+    show sayori cm at t11
     mc "I feel horrible about the breakup in every way possible."
-    "I hate how I took it, I hate how I treated everyone else because of it-"
+    mc "I hate how I took it, I hate how I treated everyone else because of it-"
     s "It's okay, [player]! Everyone makes mistakes."
     mc "That's the thing. It didn't even feel like a mistake. It just felt like..."
-    "I stop walking and begin to look down. Sayori stops and turns around towards me."
+    hide sayori
+    "I begin to look away from her. Its hard enough admitting this. just looking at her..."
     mc "I look back on it and feel like I was just a drain on Elsea. Like a leech."
     mc "I had no plans, no ideas, I was just a blank slate for her."
     mc "Hell, chances are, she only went out with me because I was convenient."
-    show sayori
     mc "And I went out with her because she asked. I mean, what guy wouldn't, right?"
     mc "Just the right place at the right time I guess."
-    show sayori at dip
+    show sayori turned lup at dip
     "I start tearing up as Sayori begins to place her hand on my shoulder."
     mc "The more I think about it, the more I realize I was in the wrong."
     show sayori
@@ -355,7 +355,8 @@ label act1_day6:
     #"Sayori pulls back to look me in the eyes."
     show sayori om at f11
     s "You haven't stopped trying! Not with your homework, not with Natsuki, and..."
-    "She buries her face into my shoulder."
+    #"She buries her face into my shoulder."
+    show sayori at player_perspective
     s "And you haven't stopped trying with me. I know you're sorry and feel horrible for your mistakes, but you're taking responsibility. You're not ignoring it. You're...being better."
     "Her words seem to melt my heart as the tears flow and I fully embrace Sayori as well."
     "We stand there for a while until I notice how many people are watching. Way to have an emotional breakdown in public."
