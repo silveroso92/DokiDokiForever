@@ -348,6 +348,7 @@ label act1_day6:
     show sayori at player_perstecive
     s "Stop it! You are NOT a waste of space!"
     "I can feel her tears soaking through my shirt."
+    show sayori
     s "You made mistakes. But you are NOT a leech! You are NOT a blank slate!"
     mc "I've been nothing but a passenger in my own life, dragging down those around me."
     mc "I mean, look at you! You're the vice president of a club now!"
@@ -359,52 +360,97 @@ label act1_day6:
     show sayori at player_perspective
     s "And you haven't stopped trying with me. I know you're sorry and feel horrible for your mistakes, but you're taking responsibility. You're not ignoring it. You're...being better."
     "Her words seem to melt my heart as the tears flow and I fully embrace Sayori as well."
-    "We stand there for a while until I notice how many people are watching. Way to have an emotional breakdown in public."
+    "We stand there for a while until I notice how many people are watching."
+    "Way to have an emotional breakdown in public."
+    show sayori turned at t11
     "I pull away from Sayori and look her in the eyes."
     mc "Thank you. For listening, for being here, for understanding, for being...you."
-    "Sayori smiles through her tears."
+    #"Sayori smiles through her tears."
+    show sayori om at f11
     s "What are best friends for? It's my job to make sure you're happy."
+    show sayori cm at t11
     mc "Heh, yeah. I guess I've been slacking on my end haven't I? I should try more to make you happy as well."
+    show sayori
     "Sayori gives a sad smile for a moment as we both wipe our eyes dry."
+    show sayori om at f11
     s "Don't try to change the subject. We're focusing on your happiness today. You don't need to worry about me, silly."
+    show sayori cm at t11
     mc "So we can just skip Mugiho's and head straight to the store?"
-    "Sayori perks up."
-    s "Well...maybe we can focus on my tummy's happiness. Plus, you buying me treats is your favorite pastime!"
+    #"Sayori perks up."
+    show sayori 
+    pause 1.0
+    show sayori om at f11
+    s "Well...maybe we can focus on my tummy's happiness."
+    show sayori
+    s "Plus, you buying me treats is your favorite pastime!"
+    show sayori cm at f11
     mc "I wouldn't say favorite, but as long as I can put that smile back on your face, it's worth every cent."
+    show sayori happ lup rup om ce at f11
     s "Yay! Let's go! Mu-gi-ho's! Cinn-a-mon Rolls! Mu-gi-ho's! Cinn-a-mon Rolls!"
-    "She continued the chant until we made it out of the park."
+    "She continues the chant until we made it out of the park."
     scene bg cafe
+    show sayori turned at t11
     "As we walk into the bakery, we are hit face first in nostalgia. "
-    "The sweet smells of baked goods, the same tables that they would eat at as kids, even the same menus, with the only difference of them being slightly more faded then memory."
+    "The sweet smells of baked goods, the same tables that they would eat at as kids..."
+    "Even the same menus, with the only difference of them being slightly more faded then memory."
+    show sayori
     "Sayori is entranced by the sight of all the fresh baked desserts. She is nearly pressing her face to the glass drooling."
     "A cashier comes to the front, staring at Sayori in confusion."
     mc "Sorry about her."
     c "It's no problem. Just make sure she cleans any drool."
+    show sayori at dip
     "Sayori overhears and nervously wipes her mouth with her sleeve as she pulls out her phone to start taking pictures."
+    hide sayori
     mc "Uh, can we get 2 cinnamon buns and an Apple fritter?"
     "I pay for the food and grab the tray. As I'm walking to a table, I get Sayori's attention to sit down."
+    show sayori turned at t11
     "As she comes to the table, she looks at the tray in a bit of a confused state as I place both of the cinnamon buns on her side"
+    show sayori om at f11
     s "Wait, two?"
+    show sayori cm ay t11
     mc "I remember you would always ask for a second as a kid, so I figured I'd nip the trying to steal mine in the bud by giving you two off the bat."
+
     "Sayori begins to pout, but then begins to laugh."
+
     s "I couldn't help it. They were always so good and you were so slow when eating."
+
     mc "I didn't realize chewing was a handicap. Guess I need to train my jaw to unhinge or develop some mouth acid."
+
     s "Hey, whatever it takes to get more buns in your tums, hun!"
+
     "As we're eating, I get a notification on my phone. I look and see that Sayori's mom texted me a decent sized list, organized by the meal recipes."
+
     mc "Are you ready to head to the store now?"
+
     "Sayori nods her head as she finishes chewing her last bite"
+
     s "*gulp* yup! Fueled up and ready to rock!"
+
     mc "Alrightly. Let's head out."
+
     scene bg store
-    "As we get into the store and get a cart, we begin to go through the isles, deciding what all I can carry on my way home. While we talk, the Literature Club comes up."
+    "As we get into the store and get a cart, we begin to go through the isles, deciding what all I can carry on my way home."
+    "While we talk, the Literature Club comes up."
+
     s "So, how are you feeling about the club so far?"
+
     mc "Are you asking as my best friend or as the vice president?"
+
     s "Hmm...little from column A, little from column B. Hee hee-"
-    mc "Heh. Well, it hasn't even been a week, but great so far. I mean, the worst thing about it was Natsuki, but that doesn't even count since the drama was before I was even a member. "
+
+    mc "Heh. Well, it hasn't even been a week, but great so far."
+    mc "I mean, the worst thing about it was Natsuki, but that doesn't even count since the drama was before I was even a member. "
+
     mc "And I'm really interested in the discussions for the reading activity. It's kinda cool to see other people's perspectives."
+
     s "Well in that case, I can't wait to try the poetry activity. "
-    s "Not only do we get others' viewpoints, but their inner self as well. How they write, what they write about, it can be so revealing. "
+
+    s "Not only do we get others' viewpoints, but their inner self as well."
+
+    s "How they write, what they write about, it can be so revealing. "
+
     s "Although I guess that was the reason why the others didn't want to do it."
+
     "I begin to remember Monika's writing that I found. It did seem quite personal and showed a side to Monika I never expected. Sayori may be on to something about that."
     mc "I mean, I don't mind trying it, it's just my lack of experience with writing. I don't wanna bore you all with some bland writing."
     s "You shouldn't worry about that. You're with friends. At worst, you'll get constructive criticism. Well, maybe Natsuki will call you a noob, but will at least give some pointers."
