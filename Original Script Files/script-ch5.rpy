@@ -102,12 +102,9 @@ label ch5_main:
 
     scene bg club_day with wipeleft_scene
     show monika 5 zorder 2 at t11
-show monika om at
-    m[player]!"
-show monika om at
-    mYou're the first one here."
-show monika om at
-    mThanks for being early!"
+    m "[player]!"
+    m "You're the first one here."
+    m "Thanks for being early!"
     mc "That's funny, I thought at least Yuri would be here by now."
     "Monika is placing little booklets on each of the desks in the classroom."
     "They must be the ones she prepared that have all the poems we're performing."
@@ -124,16 +121,13 @@ show monika om at
     "Maybe I should have gone to wake her up after all?"
     m 1k "Ahaha."
     m 4b "You should take a little responsibility for her, [player]!"
-show monika om at
-    mI mean, especially after your exchange with her yesterday..."
-show monika om at
-    mYou kind of left her hanging this morning, you know?"
+    m "I mean, especially after your exchange with her yesterday..."
+    m "You kind of left her hanging this morning, you know?"
     show monika 4a
     mc "Exchange...?"
     mc "Monika-- You know about that??"
     m 2a "Of course I do."
-show monika om at
-    mI'm the club president, after all."
+    m "I'm the club president, after all."
     mc "But--!"
     "I stammer, embarrassed."
     "Did Sayori really tell her about it that quickly?"
@@ -147,19 +141,16 @@ show monika om at
     mc "Jeez..."
     mc "You don't know the full story at all, so..."
     m 2j "Don't worry."
-show monika om at
-    mI probably know a lot more than you think."
+    m "I probably know a lot more than you think."
     mc "Eh...?"
     "Monika is being as friendly as usual, but for some reason I felt a chill down my spine after hearing that."
     m 5 "Hey, do you want to check out the pamphlets?"
-show monika om at
-    mThey came out really nice!"
+    m "They came out really nice!"
     mc "Yeah, sure."
     "I grab one of the pamphlets laid out on the desks."
     mc "Oh yeah, they really did."
     mc "Something like this will definitely help people take the club more seriously."
-show monika om at
-    mYeah, I thought so too!"
+    m "Yeah, I thought so too!"
     show monika zorder 1 at thide
     hide monika
     "I flip through the pages."
@@ -174,24 +165,19 @@ show monika om at
     "What is this...?"
     "Reading the poem, I get a pit in my stomach."
     show monika 1d zorder 2 at t11
-show monika om at
-    m[player]?"
-show monika om at
-    mWhat's wrong?"
+    m "[player]?"
+    m "What's wrong?"
     mc "Ah, nothing..."
     "This poem feels completely different from everything else Sayori's written."
     "But more than that..."
     mc "I-I changed my mind!"
     mc "I'm going to go get Sayori, so..."
-show monika om at
-    mAh--"
+    m "Ah--"
     m 1b "Well, alright!"
-show monika om at
-    mTry not to take too long, okay?"
+    m "Try not to take too long, okay?"
     scene bg corridor with wipeleft
     "I quickly leave the classroom."
-show monika om at
-    mDon't strain yourself~"
+    m "Don't strain yourself~"
     "Monika calls that out after me."
     "I quicken my pace."
 

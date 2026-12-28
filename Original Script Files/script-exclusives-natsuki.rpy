@@ -223,11 +223,9 @@ label natsuki_exclusive_1:
     "And being able to provide that to Natsuki, for whom it's a rare experience..."
     "The thought makes me smile a little to myself."
     show monika 4b zorder 3 at f21
-show monika om at
-    mOkay, everyone!"
+    m "Okay, everyone!"
     mc "Eh?"
-show monika om at
-    mAre you all ready with today's poems?"
+    m "Are you all ready with today's poems?"
     mc "..."
     show monika zorder 2 at t21
     show natsuki 4w zorder 3 at f22
@@ -236,10 +234,8 @@ show monika om at
     show natsuki zorder 2 at t22
     show monika zorder 3 at f21
     m 5 "Sorry~!"
-show monika om at
-    mI just need to make sure we have enough time."
-show monika om at
-    mThough you do look pretty cozy over there. Ahaha!"
+    m "I just need to make sure we have enough time."
+    m "Though you do look pretty cozy over there. Ahaha!"
     show monika zorder 2 at t21
     show natsuki zorder 3 at f22
     n 4o "Eh...?"
@@ -318,12 +314,9 @@ label natsuki_exclusive_2_ch3:
     "All of Natsuki's books are lined up on the top shelf."
     n "Did you move my manga again?!"
     show monika 3l at l31
-show monika om at
-    mAh, sorry, sorry!"
-show monika om at
-    mThe teacher got mad at me for taking up so much space in her closet..."
-show monika om at
-    mSo I had to move some stuff around and clean up a little bit."
+    m "Ah, sorry, sorry!"
+    m "The teacher got mad at me for taking up so much space in her closet..."
+    m "So I had to move some stuff around and clean up a little bit."
     m 3b "It's all still there, I just had to organize it a bit!"
     show monika zorder 1 at thide
     hide monika
@@ -507,10 +500,8 @@ show monika om at
     n "What were you thinking?!"
     n "You sicko!"
     show monika 1d zorder 3 at f31
-show monika om at
-    mEverything okay over there...?"
-show monika om at
-    mI heard a loud noise..."
+    m "Everything okay over there...?"
+    m "I heard a loud noise..."
     "Monika suddenly peers in."
     show monika zorder 2 at t31
     show natsuki zorder 3 at f11
@@ -521,8 +512,7 @@ show monika om at
     show natsuki zorder 2 at t11
     show monika zorder 3 at f31
     m 5 "S-Sorry, sorry!"
-show monika om at
-    mAhaha..."
+    m "Ahaha..."
     show monika zorder 2 at t31
     show natsuki zorder 3 at f11
     n 5r "Oh, and one more thing."

@@ -204,15 +204,12 @@ label yuri_exclusive_1:
     y "What are you saying all of a sudden...?"
     y "I...!"
     show monika 4 at l31
-show monika om at
-    mOkay, everyone!"
+    m "Okay, everyone!"
     show yuri 3n at h11
     y "...!"
     show monika zorder 3 at f31
-show monika om at
-    mI think it's about time we share today's poems with each other."
-show monika om at
-    mWe might not have enough time if we wait too long."
+    m "I think it's about time we share today's poems with each other."
+    m "We might not have enough time if we wait too long."
     show monika zorder 2 at t31
     show yuri zorder 3 at f11
     y 3w "Ah..."
@@ -220,10 +217,8 @@ show monika om at
     show yuri zorder 2 at t11
     show monika zorder 3 at f31
     m 1 "Is that alright, Yuri?"
-show monika om at
-    mYou look kind of down..."
-show monika om at
-    mI'm sorry if you haven't been looking forward to this..."
+    m "You look kind of down..."
+    m "I'm sorry if you haven't been looking forward to this..."
     show monika zorder 2 at t31
     show yuri zorder 3 at f11
     y 3v "Ah, it's not..."
@@ -296,19 +291,16 @@ label yuri_exclusive_2_ch3:
     y "Shall we go, then?"
     mc "Yeah..."
     show monika 2a at l31
-show monika om at
-    mHm? Where are you two off to?"
+    m "Hm? Where are you two off to?"
     show yuri 2e
     mc "Eh?"
     mc "We're just...Yuri was going to make some tea, so..."
     "I suddenly realize how weird it sounds to explain this to Monika."
     mc "We're just filling the water pitcher..."
     show monika zorder 3 at f31
-show monika om at
-    mAh, okay!"
+    m "Ah, okay!"
     m 4j "Sorry, I was just a bit curious..."
-show monika om at
-    mThat's kind of a one-person job, isn't it?"
+    m "That's kind of a one-person job, isn't it?"
     show monika 4a zorder 2 at t31
     mc "That's--"
     show yuri zorder 3 at f11
@@ -322,8 +314,7 @@ show monika om at
     "My mouth gapes."
     show monika zorder 3 at f31
     m 5a "I..."
-show monika om at
-    mI suppose there's nothing wrong with that..."
+    m "I suppose there's nothing wrong with that..."
     show monika zorder 2 at t31
     show yuri zorder 3 at f11
     y 2l "Hmph..."
@@ -561,8 +552,7 @@ show monika om at
     window show(None)
     window auto
     show monika 4b zorder 2 at l31
-show monika om at
-    mOkay, everyone!"
+    m "Okay, everyone!"
     mc "Uwa--"
     show yuri 3p zorder 2 at t11
     y "A-Ah!"
@@ -570,15 +560,12 @@ show monika om at
     "Yuri jolts back."
     show yuri 3n
     show monika zorder 3 at f31
-show monika om at
-    mIt's time to share poems!"
-show monika om at
-    m[player], you can help Yuri put away the tea stuff, right?"
+    m "It's time to share poems!"
+    m "[player], you can help Yuri put away the tea stuff, right?"
     show monika zorder 2 at t31
     mc "Y-Yeah...of course."
     show monika zorder 3 at f31
-show monika om at
-    mOkay, thanks!"
+    m "Okay, thanks!"
     show monika zorder 1 at thide
     hide monika
     "The spell is abruptly broken."

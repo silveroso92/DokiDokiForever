@@ -491,11 +491,9 @@ label after_load:
         $ m_name = "Monika"
         show monika 1 at t11
         if persistent.playername == "":
-        show monika om at
-    mYou're so funny."
+            m "You're so funny."
         else:
-        show monika om at
-    mYou're so funny, [persistent.playername]."
+            m "You're so funny, [persistent.playername]."
         $ renpy.utter_restart()
     else:
         # Show a hint about the skip button if it's the player's first playthrough.

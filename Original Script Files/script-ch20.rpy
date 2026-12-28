@@ -31,8 +31,7 @@ label ch20_main2:
 
     $ m_name = "???"
 
-show monika om at
-    m...[player]?"
+    m "...[player]?"
     window hide(None)
     show monika g2 zorder 2 at t11
     $ pause(0.75)
@@ -57,25 +56,19 @@ show monika om at
     mc "What did you come in here for, anyway?"
     m 1a "Oh, I've just been looking for some supplies to use for my club."
     m 1d "Do you know if there's any construction paper in here?"
-show monika om at
-    mOr markers?"
+    m "Or markers?"
     mc "I guess you could check the closet."
     mc "...You're in the debate club, right?"
     m 5 "Ahaha, about that..."
-show monika om at
-    mI actually quit the debate club."
+    m "I actually quit the debate club."
     mc "Really? You quit?"
-show monika om at
-    mYeah..."
+    m "Yeah..."
     m 2e "To be honest, I can't stand all of the politics around the major clubs."
-show monika om at
-    mIt feels like nothing but arguing about the budget and publicity and how to prepare for events..."
-show monika om at
-    mI'd much rather take something I personally enjoy and make something special out of it."
+    m "It feels like nothing but arguing about the budget and publicity and how to prepare for events..."
+    m "I'd much rather take something I personally enjoy and make something special out of it."
     mc "In that case, what club did you decide to join?"
     m 1b "Actually, I'm starting a new one!"
-show monika om at
-    mA literature club!{nw}"
+    m "A literature club!{nw}"
     show screen tear(20, 0.1, 0.1, 0, 40)
     window hide(None)
     play sound "sfx/s_kill_glitch1.ogg"
@@ -83,47 +76,35 @@ show monika om at
     stop sound
     hide screen tear
     window show(None)
-show monika om at
-    mA literature club!{fast}"
+    m "A literature club!{fast}"
     window auto
     mc "Literature...?"
     "That sounds kind of...dull?"
     mc "How many members do you have so far?"
     m 5 "Um..."
-show monika om at
-    mAhaha..."
-show monika om at
-    mIt's kind of embarrassing, but there are only three of us so far."
-show monika om at
-    mIt's really hard to find new members for something that sounds so boring..."
+    m "Ahaha..."
+    m "It's kind of embarrassing, but there are only three of us so far."
+    m "It's really hard to find new members for something that sounds so boring..."
     mc "Well, I can see that..."
     m 3d "But it's really not boring at all, you know!"
-show monika om at
-    mLiterature can be anything. Reading, writing, poetry..."
+    m "Literature can be anything. Reading, writing, poetry..."
     m 3e "I mean, one of my members even keeps her manga collection in the clubroom..."
     mc "Wait...really?"
     m 2k "Yeah, it's funny, right?"
     m 2e "She always insists that manga is literature, too."
-show monika om at
-    mI mean, she's not wrong, I guess..."
-show monika om at
-    mAnd besides, a member's a member, right?"
+    m "I mean, she's not wrong, I guess..."
+    m "And besides, a member's a member, right?"
     "...Did Monika say \"she\"?"
     "Hmm..."
     m 1a "Hey, [player]..."
-show monika om at
-    mBy any chance...are you still looking for a club to join?"
+    m "By any chance...are you still looking for a club to join?"
     mc "Ah--"
     mc "I mean, I guess so, but..."
-show monika om at
-    mIn that case..."
+    m "In that case..."
     m 5 "Is there any chance you could do me a big favor?"
-show monika om at
-    mI won't ask you to join, but..."
-show monika om at
-    mIf you could at the very least visit my club, it would make me really happy."
-show monika om at
-    mPlease?"
+    m "I won't ask you to join, but..."
+    m "If you could at the very least visit my club, it would make me really happy."
+    m "Please?"
     mc "Um..."
     "Well, I guess I have no reason to refuse..."
     "Besides, how could I ever refuse someone like Monika?"
@@ -132,8 +113,7 @@ show monika om at
     m 1b "You're really sweet, [player], you know that?"
     mc "I-It's nothing, really..."
     m 1a "Shall we go, then?"
-show monika om at
-    mI'll look for the materials another time - you're more important."
+    m "I'll look for the materials another time - you're more important."
 
     stop music fadeout 2.0
 
@@ -152,10 +132,8 @@ show monika om at
         show monika g1 at l31
     else:
         show monika 3b at l31
-show monika om at
-    mI'm back~!"
-show monika om at
-    mAnd I brought a guest with me!"
+    m "I'm back~!"
+    m "And I brought a guest with me!"
     show yuri 2t zorder 2 at t33
     if not config.skipping:
         show screen invert(0.15, 0.3)
@@ -165,8 +143,7 @@ show monika om at
     n "Seriously? You brought a boy?"
     n "Way to kill the atmosphere."
     show monika 3m zorder 3 at f31
-show monika om at
-    mDon't be mean, Natsuki..."
+    m "Don't be mean, Natsuki..."
     m 3b "...But anyway, welcome to the club, [player]!"
     show monika 3a zorder 2 at t31
     mc "..."
@@ -199,8 +176,7 @@ show monika om at
     mc "Yeah... It's nice to meet both of you."
     show monika zorder 3 at f31
     m 1a "So, I ran into [player] in a classroom, and he decided to come check out the club."
-show monika om at
-    mIsn't that great?"
+    m "Isn't that great?"
     show monika zorder 2 at t31
     show natsuki zorder 3 at f32
     n 4e "Wait! Monika!"
@@ -209,16 +185,14 @@ show monika om at
     show natsuki zorder 2 at t32
     show monika zorder 3 at f31
     m 1e "Sorry, sorry!"
-show monika om at
-    mI didn't forget that, but I just happened to run into him."
+    m "I didn't forget that, but I just happened to run into him."
     show monika zorder 2 at t31
     show yuri zorder 3 at f33
     y 1a "In that case, I should at least make some tea, right?"
     show yuri zorder 2 at t33
     show monika zorder 3 at f31
     m 1b "Yeah, that would be great!"
-show monika om at
-    mWhy don't you come sit down, [player]?"
+    m "Why don't you come sit down, [player]?"
     hide monika
     hide natsuki
     hide yuri
@@ -228,25 +202,18 @@ show monika om at
     "Meanwhile, Monika and Natsuki sit across from each other."
     "Still feeling awkward, I take a seat next to Monika."
     show monika 1a zorder 2 at t11
-show monika om at
-    mSo, I know you didn't really plan on coming here..."
-show monika om at
-    mBut we'll make sure you feel right at home, okay?"
+    m "So, I know you didn't really plan on coming here..."
+    m "But we'll make sure you feel right at home, okay?"
     m 1j "As president of the Literature Club, it's my duty to make the club fun and exciting for everyone!"
     mc "I'm surprised there aren't more people in the club yet."
     mc "It must be hard to start a new club."
     m 3b "You could put it that way."
-show monika om at
-    mNot many people are very interested in putting out all the effort to start something brand new..."
-show monika om at
-    mEspecially when it's something that doesn't grab your attention, like literature."
-show monika om at
-    mYou have to work hard to convince people that you're both fun and worthwhile."
-show monika om at
-    mBut it makes school events, like the festival, that much more important."
+    m "Not many people are very interested in putting out all the effort to start something brand new..."
+    m "Especially when it's something that doesn't grab your attention, like literature."
+    m "You have to work hard to convince people that you're both fun and worthwhile."
+    m "But it makes school events, like the festival, that much more important."
     m 2k "I'm confident that we can all really grow this club before we graduate!"
-show monika om at
-    mRight, Natsuki?"
+    m "Right, Natsuki?"
     show monika zorder 2 at t22
     show natsuki 4q zorder 2 at t21
     n "Well..."
@@ -266,8 +233,7 @@ show monika om at
     y "After all, doesn't a hot cup of tea help you enjoy a good book?"
     mc "Ah... I-I guess..."
     show monika 4a zorder 3 at f22
-show monika om at
-    mEhehe, don't let yourself get intimidated, Yuri's just trying to impress you."
+    m "Ehehe, don't let yourself get intimidated, Yuri's just trying to impress you."
     show monika zorder 2 at t22
     show yuri at hf21
     y 3n "Eh?! T-That's not..."
@@ -313,8 +279,7 @@ show monika om at
     "I desperately grasp something I can relate to at the minimal level."
     "At this rate, Yuri might as well be having a conversation with a rock."
     show monika 1j zorder 3 at f33
-show monika om at
-    mAhaha. I'd expect that from you, Yuri."
+    m "Ahaha. I'd expect that from you, Yuri."
     m 1a "It suits your personality."
     show monika zorder 2 at t33
     show yuri zorder 3 at f32
@@ -342,8 +307,7 @@ show monika om at
     show natsuki zorder 2 at t31
     show monika zorder 3 at f33
     m 3b "You left a piece of scrap paper behind last club meeting."
-show monika om at
-    mIt looked like you were working on a poem called--"
+    m "It looked like you were working on a poem called--"
     show monika zorder 2 at t33
     show natsuki 1p zorder 3 at f31
     n "Don't say it out loud!!"
@@ -372,18 +336,15 @@ show monika om at
     y "You must be willing to open up to your readers, exposing your vulnerabilities and showing even the deepest reaches of your heart."
     show yuri zorder 2 at t32
     show monika 2a zorder 3 at f33
-show monika om at
-    mDo you have writing experience too, Yuri?"
-show monika om at
-    mMaybe if you share some of your work, you can set an example and help Natsuki feel comfortable enough to share hers."
+    m "Do you have writing experience too, Yuri?"
+    m "Maybe if you share some of your work, you can set an example and help Natsuki feel comfortable enough to share hers."
     show yuri at s32
     y 3o "..."
     mc "I guess it's the same for Yuri..."
     "We all sit in silence for a moment."
     show monika zorder 3 at f33
     m 5a "Hey, I just got an idea!"
-show monika om at
-    mHow about this?"
+    m "How about this?"
     show monika zorder 2 at t33
     show natsuki 2k zorder 3 at f31
     show yuri 3e zorder 3 at f32
@@ -393,10 +354,8 @@ show monika om at
     show yuri zorder 2 at t32
     show monika zorder 3 at f33
     m 2b "Let's all go home and write a poem of our own!"
-show monika om at
-    mThen, next time we meet, we'll all share them with each other."
-show monika om at
-    mThat way, everyone is even!"
+    m "Then, next time we meet, we'll all share them with each other."
+    m "That way, everyone is even!"
     show monika 2a zorder 2 at t33
     show natsuki zorder 3 at f31
     n 5q "U-Um..."
@@ -405,10 +364,8 @@ show monika om at
     y "..."
     show yuri zorder 2 at t32
     show monika 2m zorder 3 at f33
-show monika om at
-    mAh..."
-show monika om at
-    mI mean, I thought it was a good idea..."
+    m "Ah..."
+    m "I mean, I thought it was a good idea..."
     show monika zorder 2 at t33
     show yuri zorder 3 at f32
     y 2l "Well..."
@@ -443,15 +400,11 @@ show monika om at
     "The girls exchange glances before Monika turns back to me."
     show monika zorder 3 at f33
     m 1m "I...guess I need to tell you the truth, [player]."
-show monika om at
-    mThe thing is..."
+    m "The thing is..."
     m 1p "...We don't have enough members yet to form an official club."
-show monika om at
-    mWe need four..."
-show monika om at
-    mAnd I've been trying really, really hard to find new members."
-show monika om at
-    mAnd if we don't find one more before the festival..."
+    m "We need four..."
+    m "And I've been trying really, really hard to find new members."
+    m "And if we don't find one more before the festival..."
     show monika zorder 2 at t33
     mc "..."
     "I...I'm defenseless against these girls."
@@ -467,10 +420,8 @@ show monika om at
     show natsuki 1k zorder 2 at t31
     "One by one, the girls' eyes light up."
     show monika zorder 3 at f33
-show monika om at
-    mOh my goodness, really?"
-show monika om at
-    mDo you really mean that, [player]?"
+    m "Oh my goodness, really?"
+    m "Do you really mean that, [player]?"
     show monika zorder 2 at t33
     mc "Yeah..."
     mc "It could be fun, right?"
@@ -481,12 +432,10 @@ show monika om at
     n 5q "I mean, if you really just left after all this, I would be super pissed."
     show natsuki zorder 2 at t31
     show monika zorder 3 at f33
-show monika om at
-    m[player], I'm so happy..."
+    m "[player], I'm so happy..."
     m 1k "We can become an official club now!"
     m 1e "Thank you so much for this. You're really amazing."
-show monika om at
-    mI'll do everything I can to give you a great time, okay?"
+    m "I'll do everything I can to give you a great time, okay?"
     show monika zorder 2 at t33
     mc "Ah...thanks, I guess."
     show yuri zorder 1 at thide
@@ -495,17 +444,13 @@ show monika om at
     hide yuri
     hide natsuki
     m 3b "Okay, everyone!"
-show monika om at
-    mI think with that, we can officially end today's meeting on a good note."
-show monika om at
-    mEveryone remember tonight's assignment:"
-show monika om at
-    mWrite a poem to bring to the next meeting, so we can all share!"
+    m "I think with that, we can officially end today's meeting on a good note."
+    m "Everyone remember tonight's assignment:"
+    m "Write a poem to bring to the next meeting, so we can all share!"
     "Monika looks over at me once more."
     m 1a "[player], I look forward to seeing how you express yourself."
     show monika 5 at hop
-show monika om at
-    mEhehe~"
+    m "Ehehe~"
     mc "Y-Yeah..."
     show monika zorder 1 at thide
     hide monika
@@ -514,12 +459,9 @@ show monika om at
     "Meanwhile, the girls continue to chit-chat as Yuri cleans up the tea set."
     mc "I guess I'll be on my way, then..."
     show monika 5a zorder 2 at t11
-show monika om at
-    mOkay!"
-show monika om at
-    mI'll see you tomorrow, then."
-show monika om at
-    mI can't wait!"
+    m "Okay!"
+    m "I'll see you tomorrow, then."
+    m "I can't wait!"
 
     scene bg residential_day
     with wipeleft_scene

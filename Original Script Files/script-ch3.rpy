@@ -3,18 +3,15 @@ label ch3_main:
     with dissolve_scene_half
     play music t3
     show monika 1g at l31
-show monika om at
-    mAw, man..."
-show monika om at
-    mI'm the last one here again!"
+    m "Aw, man..."
+    m "I'm the last one here again!"
     mc "Don't worry, I just walked in too."
     show yuri 1f zorder 3 at f32
     y "Were you practicing piano again?"
     show yuri zorder 2 at t32
     show monika zorder 3 at f31
     m 1l "Yeah..."
-show monika om at
-    mAhaha..."
+    m "Ahaha..."
     show monika zorder 2 at t31
     show yuri zorder 3 at f32
     y 1m "You must have a lot of determination."
@@ -22,10 +19,8 @@ show monika om at
     show yuri 1a zorder 2 at t32
     show monika zorder 3 at f31
     m 1a "Well, maybe not determination..."
-show monika om at
-    mBut I guess passion."
-show monika om at
-    mRemember that the club wouldn't be here if it wasn't for all of you."
+    m "But I guess passion."
+    m "Remember that the club wouldn't be here if it wasn't for all of you."
     m 1b "And I'm super happy that you're all willing to help out for the festival, too!"
     show natsuki 1z zorder 3 at f33
     show monika zorder 2 at t31
@@ -34,8 +29,7 @@ show monika om at
     show natsuki zorder 2 at t33
     show monika zorder 3 at f31
     m 1d "Eh?"
-show monika om at
-    mWeren't you complaining about it just yesterday, Natsuki?"
+    m "Weren't you complaining about it just yesterday, Natsuki?"
     show monika zorder 2 at t31
     show natsuki 2a zorder 3 at f33
     n "Well, yeah."
@@ -47,10 +41,8 @@ show monika om at
     n 4a "Monika! Do they usually have fried squid?"
     show natsuki zorder 2 at t33
     show monika 2a zorder 3 at f31
-show monika om at
-    mSquid...?"
-show monika om at
-    mThat's a pretty specific thing to look forward to..."
+    m "Squid...?"
+    m "That's a pretty specific thing to look forward to..."
     show monika zorder 2 at t31
     show natsuki 2k zorder 3 at f33
     n "Oh, come on."
@@ -58,10 +50,8 @@ show monika om at
     n "You, of all people?"
     show natsuki zorder 2 at t33
     show monika 1d zorder 3 at f31
-show monika om at
-    mEh? I didn't say I don't like it."
-show monika om at
-    mBesides, what do you mean by 'you of all people'?"
+    m "Eh? I didn't say I don't like it."
+    m "Besides, what do you mean by 'you of all people'?"
     show monika zorder 2 at t31
     show natsuki 1d zorder 3 at f33
     n "Because!"
@@ -69,21 +59,16 @@ show monika om at
     n 4z "Mon-ika!"
     show natsuki zorder 2 at t33
     show monika 5b zorder 3 at f31
-show monika om at
-    mEh?!"
-show monika om at
-    mThat's not how you say my name at all!"
-show monika om at
-    mAlso, that joke makes no sense in translation!"
+    m "Eh?!"
+    m "That's not how you say my name at all!"
+    m "Also, that joke makes no sense in translation!"
     show monika zorder 2 at t31
     show natsuki zorder 3 at f33
     n 4m "...?"
     show natsuki zorder 2 at t33
     show monika 4l zorder 3 at f31
-show monika om at
-    mAh...never mind!"
-show monika om at
-    mLet's just focus on our own event for now, okay?"
+    m "Ah...never mind!"
+    m "Let's just focus on our own event for now, okay?"
     show monika zorder 2 at t31
     show natsuki 2a zorder 3 at f33
     n "Ehehe."
@@ -131,75 +116,57 @@ show monika om at
     "Since they've been preparing for the festival, they must be spending a lot of time together."
     "I timidly approach Monika, who is shuffling through some papers at her desk."
     show monika 2b zorder 2 at t11
-show monika om at
-    m[player]! What's up?"
+    m "[player]! What's up?"
     mc "Hey, this might sound a little strange, but..."
     mc "Have you noticed anything up with Sayori recently?"
     m 1d "Anything up with her...?"
-show monika om at
-    mIn what way do you mean?"
+    m "In what way do you mean?"
     mc "Maybe I'm reading into it a little too much, but she seems a bit downcast today..."
-show monika om at
-    mOh? You think so?"
-show monika om at
-    mI can't say I've noticed anything about her..."
+    m "Oh? You think so?"
+    m "I can't say I've noticed anything about her..."
     "Monika peers across the room at Sayori, who is idly dragging a rubber eraser up and down her desk."
-show monika om at
-    mMaybe there is something on her mind..."
+    m "Maybe there is something on her mind..."
     m 2a "But I'm surprised I'm not the one asking you, [player]."
-show monika om at
-    mYou certainly know her a lot better than I do."
+    m "You certainly know her a lot better than I do."
     mc "Yeah, but she's never really like this..."
     mc "She's always talked to me about things that bothered her."
     mc "But this time, when I asked her, she was really dismissive."
     mc "...Sorry, I know it's not your problem!"
     mc "I just wanted to ask if you knew anything, so I'll drop it now..."
     m 1g "No, no..."
-show monika om at
-    mIt's important to me, too."
+    m "It's important to me, too."
     m 1e "I mean, I'm also friends with her..."
-show monika om at
-    mAnd I also care about the well-being of my club members, you know?"
+    m "And I also care about the well-being of my club members, you know?"
     m 1i "Maybe I'll try talking to her myself..."
     mc "Eh? Are you sure about that...?"
     mc "She seemed like she wanted to be left alone..."
-show monika om at
-    mAre you sure?"
-show monika om at
-    mMaybe she just has a hard time bringing it up with the person of interest..."
+    m "Are you sure?"
+    m "Maybe she just has a hard time bringing it up with the person of interest..."
     mc "Person of interest...?"
     mc "What do you mean by that?"
     m 2e "I'm saying that maybe the thing on her mind is you, [player]."
     mc "Me...?"
     mc "How on Earth would you come to that conclusion?"
     m 1j "Well..."
-show monika om at
-    mI probably shouldn't say too much, but..."
+    m "I probably shouldn't say too much, but..."
     m 1a "Sayori talks about you more than anything else, you know?"
     mc "Eh...?"
-show monika om at
-    mShe's been so much happier ever since you've joined the club."
-show monika om at
-    mIt's like an extra light was turned on inside of her."
+    m "She's been so much happier ever since you've joined the club."
+    m "It's like an extra light was turned on inside of her."
     mc "What?"
     mc "No way..."
     mc "Sayori...is always like that."
     mc "She's always been full of sunshine."
     mc "It's not any different now than it always has been."
     m 5 "Ehehe."
-show monika om at
-    mYou're so funny, [player]."
-show monika om at
-    mHave you thought that maybe you've always seen her as so cheerful..."
-show monika om at
-    m...because that's just how she is when she's around you?"
+    m "You're so funny, [player]."
+    m "Have you thought that maybe you've always seen her as so cheerful..."
+    m "...because that's just how she is when she's around you?"
     mc "..."
     m 1n "Ah...I said too much."
-show monika om at
-    mI'm sorry...what do I know, anyway?"
+    m "I'm sorry...what do I know, anyway?"
     m 1a "I didn't mean to jump to conclusions, so you should just forget about what I said."
-show monika om at
-    mI'll try to talk to her, so try not to think about it for now."
+    m "I'll try to talk to her, so try not to think about it for now."
     mc "Ah..."
     mc "Alright..."
     "Monika smiles meaningfully."
@@ -415,11 +382,9 @@ label ch3_start_none:
     if not renpy.music.get_playing(channel='music') == audio.t3:
         play music t3
     show monika 4b zorder 2 at t11
-show monika om at
-    mOkay, everyone!"
+    m "Okay, everyone!"
     "After some time passes, Monika calls out to the clubroom."
-show monika om at
-    mWhy don't we share our poems now?"
+    m "Why don't we share our poems now?"
     show monika zorder 1 at thide
     hide monika
     "Before I know it, everything is back to normal."
@@ -435,12 +400,9 @@ label ch3_end:
     show monika 4b zorder 2 at t32
     with wipeleft_scene
     play music t3
-show monika om at
-    m...Okay, you three!"
-show monika om at
-    mWe're all done sharing poems, right?"
-show monika om at
-    mWhy don't we start figuring out--"
+    m "...Okay, you three!"
+    m "We're all done sharing poems, right?"
+    m "Why don't we start figuring out--"
     show natsuki 3c zorder 3 at f31
     n "Hold on a second!"
     n "Is it just me, or did you say something strange just now?"
@@ -454,10 +416,8 @@ show monika om at
     y 1f "You deviated from your usual catchphrase when addressing the club."
     show yuri zorder 2 at t33
     show monika 1n zorder 3 at f32
-show monika om at
-    mC-Catchphrase?"
-show monika om at
-    mI don't have a catchphrase..."
+    m "C-Catchphrase?"
+    m "I don't have a catchphrase..."
     show monika zorder 2 at t32
     show natsuki 4q zorder 3 at f31
     n "Jeez..."
@@ -475,11 +435,9 @@ show monika om at
     y "...It seems you're right."
     show yuri zorder 2 at t33
     show monika 2r zorder 3 at f32
-show monika om at
-    mSigh..."
+    m "Sigh..."
     m 2d "Sayori always helps lighten the mood a little bit, doesn't she?"
-show monika om at
-    mIt's almost like everyone's balance is thrown off a little when she's not around..."
+    m "It's almost like everyone's balance is thrown off a little when she's not around..."
     show monika zorder 2 at t32
     show natsuki 3k zorder 3 at f31
     n "Where the heck did she run off to, anyway?"
@@ -510,66 +468,51 @@ show monika om at
     show yuri zorder 2 at t33
     mc "{i}That curious expression coming from Yuri, of all people??{/i}"
     show monika 1r zorder 3 at f32
-show monika om at
-    mCalm down, guys...!"
+    m "Calm down, guys...!"
     m 1d "I talked to her earlier, and everything is fine."
     show monika zorder 2 at t32
     mc "What did she say...?"
     show monika zorder 3 at f32
     show yuri 1e
     m 1a "Anyway, we need to figure out the rest of the festival preparations, so..."
-show monika om at
-    mLet's decide what everyone will be doing this weekend."
+    m "Let's decide what everyone will be doing this weekend."
     show monika zorder 2 at t32
     show natsuki 4l zorder 3 at f31
     n "I already know what {i}I'm{/i} doing!"
     show natsuki zorder 2 at t31
     show monika 2b zorder 3 at f32
-show monika om at
-    mThat's right."
-show monika om at
-    mNatsuki will be making cupcakes."
-show monika om at
-    mBut we might need a lot of them, and different flavors..."
-show monika om at
-    mCan you handle that all by yourself, Natsuki?"
+    m "That's right."
+    m "Natsuki will be making cupcakes."
+    m "But we might need a lot of them, and different flavors..."
+    m "Can you handle that all by yourself, Natsuki?"
     show monika zorder 2 at t32
     show natsuki zorder 3 at f31
     n 4z "Challenge accepted!"
     show natsuki 4a zorder 2 at t31
     show monika zorder 3 at f32
     m 1a "And as for myself..."
-show monika om at
-    mI'm going to be printing and assembling all the poetry pamphlets."
-show monika om at
-    mSayori will be helping me design them."
-show monika om at
-    mAnd as for Yuri..."
+    m "I'm going to be printing and assembling all the poetry pamphlets."
+    m "Sayori will be helping me design them."
+    m "And as for Yuri..."
     m 1d "..."
     m 3n "Yuri, you can..."
-show monika om at
-    mAh... Um..."
+    m "Ah... Um..."
     show monika zorder 2 at t32
     show natsuki 3c zorder 3 at f31
     n "...?"
     show natsuki zorder 2 at t31
     show monika 5 zorder 3 at f32
-show monika om at
-    mGuys..."
-show monika om at
-    mCan you help me come up with something for Yuri...?"
+    m "Guys..."
+    m "Can you help me come up with something for Yuri...?"
     show monika zorder 2 at t32
     show yuri 4c zorder 3 at f33
     y "I..."
     y "I'm useless..."
     show yuri zorder 2 at t33
     show monika 1g zorder 3 at f32
-show monika om at
-    mN-No!"
-show monika om at
-    mThat's not it at all!"
-show monika om at
-    mYou're the most talented person here, you know!"
+    m "N-No!"
+    m "That's not it at all!"
+    m "You're the most talented person here, you know!"
     show monika zorder 2 at t32
     show natsuki 5g zorder 3 at f31
     n "..."
@@ -580,15 +523,12 @@ show monika om at
     mc "Jeez, even I can tell now..."
     mc "I guess I never gave Sayori enough credit, but I can tell things are even harder on you when she's not around."
     show monika zorder 3 at f32
-show monika om at
-    mAh..."
-show monika om at
-    mThat may be the case..."
+    m "Ah..."
+    m "That may be the case..."
     m 1i "But if I can't also be a leader on my own, then I won't grow as a person."
     m 2i "So, Yuri...!"
     m 2a "You have beautiful handwriting, you know?"
-show monika om at
-    mSo you should make some banners and decorations to help set the atmosphere."
+    m "So you should make some banners and decorations to help set the atmosphere."
     show monika zorder 2 at t32
     show yuri 4a zorder 3 at f33
     y "Atmosphere...?"
@@ -600,23 +540,17 @@ show monika om at
     show yuri zorder 2 at t33
     mc "Your mind is already racing, I see..."
     show monika 2b zorder 3 at f32
-show monika om at
-    mThat's great!"
-show monika om at
-    mYou'll be a wonderful help, Yuri."
+    m "That's great!"
+    m "You'll be a wonderful help, Yuri."
     m 2a "But anyway..."
-show monika om at
-    mThat just leaves you, [player]."
+    m "That just leaves you, [player]."
     show monika zorder 2 at t32
     mc "The one who is truly useless."
     show monika 1k zorder 3 at f32
-show monika om at
-    mAhaha! Don't say that."
+    m "Ahaha! Don't say that."
     m 1b "In fact..."
-show monika om at
-    mBoth Natsuki and Yuri have some pretty heavy tasks to handle."
-show monika om at
-    mIt would probably go a long way to give one of them a hand."
+    m "Both Natsuki and Yuri have some pretty heavy tasks to handle."
+    m "It would probably go a long way to give one of them a hand."
     m 1m "You could always help me out, as well..."
     m 1a "I would be really appreciative of that."
     show monika zorder 2 at t32
@@ -655,16 +589,12 @@ show monika om at
     n "Just what do you think--"
     show natsuki zorder 2 at t31
     show monika 2g zorder 3 at f32
-show monika om at
-    mGuys, guys!"
-show monika om at
-    mLet's settle down for a moment..."
+    m "Guys, guys!"
+    m "Let's settle down for a moment..."
     m 2d "In the end, I think it's up to [player] to decide how he'd like to contribute."
-show monika om at
-    mBesides..."
+    m "Besides..."
     m 5 "He hasn't really gotten the chance to spend any time with me yet, you know?"
-show monika om at
-    mSo I'm sure he's interested in--"
+    m "So I'm sure he's interested in--"
     show monika zorder 2 at t32
     show natsuki zorder 3 at f31
     n 4f "You {i}literally{/i} just said--"
@@ -673,20 +603,16 @@ show monika om at
     y "I-I'm surprised as well!"
     show yuri zorder 2 at t33
     show monika 1l zorder 3 at f32
-show monika om at
-    mSorry, sorry!"
-show monika om at
-    mI was just saying, though..."
+    m "Sorry, sorry!"
+    m "I was just saying, though..."
     show monika zorder 2 at t32
     show natsuki 4x zorder 3 at f31
     n "Jeez..."
     n "Can we just settle this already?"
     show natsuki zorder 2 at t31
     show monika 1e zorder 3 at f32
-show monika om at
-    mYeah..."
-show monika om at
-    m[player], you're okay with this, right?"
+    m "Yeah..."
+    m "[player], you're okay with this, right?"
     m 1a "In the end, it's up to you."
     show monika zorder 2 at t32
     mc "Ah..."
@@ -698,8 +624,7 @@ show monika om at
     y "Very well..."
     show yuri zorder 2 at t33
     show monika 1a zorder 3 at f32
-show monika om at
-    mIn that case..."
+    m "In that case..."
     show monika zorder 2 at t32
     "Everyone looks straight at me."
     menu:
@@ -756,12 +681,10 @@ label ch3_end_sayori:
     show natsuki zorder 2 at t31
     mc "N-No!"
     show monika 1e zorder 3 at f32
-show monika om at
-    mSorry, I didn't mean for this to be difficult..."
+    m "Sorry, I didn't mean for this to be difficult..."
     show monika zorder 2 at t32
     menu:
-    show monika om at
-    mJust think of the club, okay?"
+        m "Just think of the club, okay?"
         "Natsuki.":
             call ch3_end_natsuki
         "Yuri.":
@@ -775,8 +698,7 @@ label ch3_end_monika:
     $ help_monika = True
     mc "Well, I guess I should probably be helping Monika..."
     show monika 5 zorder 3 at f32
-show monika om at
-    mYay, you picked me!"
+    m "Yay, you picked me!"
     show monika zorder 2 at t32
     show natsuki 3e zorder 3 at f31
     stop music fadeout 1.0
@@ -790,8 +712,7 @@ show monika om at
     n "Monika, you're the one who needs the least help out of all of us!"
     show natsuki zorder 2 at t31
     show monika 1d zorder 3 at f32
-show monika om at
-    mEh? But..."
+    m "Eh? But..."
     show monika zorder 2 at t32
     show yuri 1h zorder 3 at f33
     y "I agree with Natsuki."
@@ -800,8 +721,7 @@ show monika om at
     show yuri zorder 2 at t33
     show monika zorder 3 at f32
     m 1p "But [player] was the one who..."
-show monika om at
-    mAh..."
+    m "Ah..."
     show monika zorder 2 at t32
     show natsuki 3c zorder 3 at f31
     n "That doesn't matter."
@@ -813,19 +733,15 @@ show monika om at
     y "Monika, you shouldn't let any ulterior motives interfere with this decision."
     show yuri zorder 2 at t33
     show monika 2i zorder 3 at f32
-show monika om at
-    mUlterior motives?"
-show monika om at
-    mW-What are you saying, Yuri?"
-show monika om at
-    mIn fact, it sounds like you guys are the ones with ulterior motives!"
+    m "Ulterior motives?"
+    m "W-What are you saying, Yuri?"
+    m "In fact, it sounds like you guys are the ones with ulterior motives!"
     show monika zorder 2 at t32
     show natsuki 1x zorder 3 at f31
     n "{i}Excuse{/i} me?"
     show natsuki zorder 2 at t31
     show monika zorder 3 at f32
-show monika om at
-    mOtherwise...this wouldn't have been made into such a big deal in the first place!"
+    m "Otherwise...this wouldn't have been made into such a big deal in the first place!"
     show monika zorder 2 at t32
     show yuri 3r zorder 3 at f33
     y "That's...completely false, Monika!"
@@ -836,40 +752,33 @@ show monika om at
     n "We won't do as good of a job if you make us work alone."
     show natsuki zorder 2 at t31
     show monika 1p zorder 3 at f32
-show monika om at
-    mAh...maybe...that's true..."
+    m "Ah...maybe...that's true..."
     show monika zorder 2 at t32
     show yuri 2l zorder 3 at f33
     y "Think of the club, Monika..."
     y "If we want our event to succeed, then we need to appropriately distribute our resources."
     show yuri zorder 2 at t33
     show monika 3n zorder 3 at f32
-show monika om at
-    mUm..."
-show monika om at
-    mAh..."
+    m "Um..."
+    m "Ah..."
     show monika zorder 2 at t32
     show natsuki 4x zorder 3 at f31
     n "So are you going to do the right thing, {i}President{/i}?"
     show natsuki zorder 2 at t31
     show monika 1p zorder 3 at f32
-show monika om at
-    mOkay, okay!"
-show monika om at
-    mI get it!"
+    m "Okay, okay!"
+    m "I get it!"
     stop music fadeout 1.0
     show natsuki 4g
     show yuri 2g
     m 1r "Sigh..."
     m 1g "It's...technically most logical for [player] to help one of you two."
-show monika om at
-    mSo..."
+    m "So..."
     m 1c "I guess...that's what we'll do."
     show monika zorder 2 at t32
     play music t3
     menu:
-    show monika om at
-    mDo you have a preference, [player]?"
+        m "Do you have a preference, [player]?"
         "Natsuki.":
             call ch3_end_natsuki
         "Yuri.":
@@ -888,10 +797,8 @@ label ch3_end_natsuki:
     n "You'll definitely agree!"
     show natsuki zorder 2 at t31
     show monika 1d zorder 3 at f32
-show monika om at
-    mEh?"
-show monika om at
-    mJust a minute ago you were saying that--"
+    m "Eh?"
+    m "Just a minute ago you were saying that--"
     show monika zorder 2 at t32
     show natsuki 1q zorder 3 at f31
     n "Th-That's because--!"
@@ -899,18 +806,15 @@ show monika om at
     n "...Never mind, okay?"
     show natsuki zorder 2 at t31
     show monika 2a zorder 3 at f32
-show monika om at
-    mWell, anyway..."
-show monika om at
-    mYou'll be fine by yourself, right, Yuri?"
+    m "Well, anyway..."
+    m "You'll be fine by yourself, right, Yuri?"
     show monika zorder 2 at t32
     show yuri 1j zorder 3 at f33
     y "Of course."
     y "I'm used to it, after all..."
     show yuri 1g zorder 2 at t33
     show monika 1e zorder 3 at f32
-show monika om at
-    m..."
+    m "..."
     show monika zorder 2 at t32
     mc "..."
     show monika zorder 3 at f32
@@ -922,10 +826,8 @@ show monika om at
     n "Anything else we need to talk about?"
     show natsuki zorder 2 at t31
     show monika 1a zorder 3 at f32
-show monika om at
-    mNo, I think that's it..."
-show monika om at
-    mAre you guys excited?"
+    m "No, I think that's it..."
+    m "Are you guys excited?"
     show monika zorder 2 at t32
     show natsuki 1z zorder 3 at f31
     n "Yes!"
@@ -933,16 +835,13 @@ show monika om at
     show natsuki 1a zorder 2 at t31
     mc "I don't think that really counts..."
     show monika zorder 3 at f32
-show monika om at
-    mWhat about you, [player]?"
+    m "What about you, [player]?"
     show monika zorder 2 at t32
     mc "Me?"
     mc "Ah, I guess you could say I'm interested to see how it'll turn out..."
     show monika 2b zorder 3 at f32
-show monika om at
-    mThat's good enough for me!"
-show monika om at
-    mWhat about you, Yuri?"
+    m "That's good enough for me!"
+    m "What about you, Yuri?"
     m 2d "...Yuri?"
     show monika zorder 2 at t32
     show natsuki 3c zorder 3 at f31
@@ -1006,23 +905,18 @@ show monika om at
     n 5j "Yeah."
     show natsuki zorder 2 at t31
     show monika 2k zorder 3 at f32
-show monika om at
-    mYeah!"
+    m "Yeah!"
     m 2b "I hope to see everyone do their best."
-show monika om at
-    mBut with that..."
-show monika om at
-    mThere's nothing more for today."
-show monika om at
-    mSo I guess it's time for us to head out."
+    m "But with that..."
+    m "There's nothing more for today."
+    m "So I guess it's time for us to head out."
     show monika zorder 2 at t32
     show natsuki 3k zorder 3 at f31
     n "Okay, but I'm staying here a bit longer."
     n "I barely got to do any reading today, so..."
     show natsuki zorder 2 at t31
     show monika 2a zorder 3 at f32
-show monika om at
-    mFair enough, there's nothing wrong with that."
+    m "Fair enough, there's nothing wrong with that."
     hide natsuki
     hide monika
     hide yuri
@@ -1098,8 +992,7 @@ label ch3_end_yuri:
     show natsuki zorder 2 at t31
     show monika zorder 3 at f32
     m 1i "Natsuki."
-show monika om at
-    mI can already tell you're about to say something mean."
+    m "I can already tell you're about to say something mean."
     show monika zorder 2 at t32
     show natsuki zorder 3 at f31
     n 5r "N-No..."
@@ -1117,10 +1010,8 @@ show monika om at
     y "So I think your assistance will be very useful."
     show yuri zorder 2 at t33
     show monika zorder 3 at f32
-show monika om at
-    mThat's great to hear."
-show monika om at
-    mNatsuki, will you be able to handle the baking yourself?"
+    m "That's great to hear."
+    m "Natsuki, will you be able to handle the baking yourself?"
     show monika zorder 2 at t32
     show natsuki zorder 3 at f31
     n 3w "I mean, yeah."
@@ -1140,8 +1031,7 @@ show monika om at
     y "But I suppose I'm looking forward to it a little bit."
     show yuri zorder 2 at t33
     show monika zorder 3 at f32
-show monika om at
-    mDo you feel the same way, [player]?"
+    m "Do you feel the same way, [player]?"
     show monika zorder 2 at t32
     mc "Me?"
     mc "Ah, I guess you could say I'm interested to see how it'll turn out..."
@@ -1215,14 +1105,10 @@ show monika om at
     show yuri zorder 2 at t33
     show monika zorder 3 at f32
     m 2b "Yeah!"
-show monika om at
-    mI hope to see everyone do their best."
-show monika om at
-    mBut with that..."
-show monika om at
-    mThere's nothing more for today."
-show monika om at
-    mSo I guess it's time for us to head out."
+    m "I hope to see everyone do their best."
+    m "But with that..."
+    m "There's nothing more for today."
+    m "So I guess it's time for us to head out."
     show monika zorder 2 at t32
     show natsuki zorder 3 at f31
     n "Alright, let's get out of here, then."

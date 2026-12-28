@@ -6,10 +6,8 @@ label ch1_main:
     play music t2
     show monika 5 zorder 2 at t11
 
-show monika om at
-    mHi again, [player]!"
-show monika om at
-    mGlad to see you didn't run away on us. Hahaha!"
+    m "Hi again, [player]!"
+    m "Glad to see you didn't run away on us. Hahaha!"
     mc "Nah, don't worry."
     mc "This might be a little strange for me, but I at least keep my word."
     show monika zorder 1 at thide
@@ -27,8 +25,7 @@ show monika om at
     n 4c "I don't know if you plan to just come here and hang out, or what..."
     n "But if you don't take us seriously, then you won't see the end of it."
     show monika 2b at l41
-show monika om at
-    mNatsuki, you certainly have a big mouth for someone who keeps her manga collection in the clubroom."
+    m "Natsuki, you certainly have a big mouth for someone who keeps her manga collection in the clubroom."
     n 4o "M-M-M...!!"
     show monika at lhide
     hide monika
@@ -139,14 +136,12 @@ show monika om at
     hide sayori
     hide natsuki
     hide yuri
-show monika om at
-    mBy the way, did you remember to write a poem last night?"
+    m "By the way, did you remember to write a poem last night?"
     mc "Y-Yeah..."
     "My relaxation ends."
     "I can't believe I agreed to do something so embarrassing."
     "I couldn't really find much inspiration, since I've never really done this before."
-show monika om at
-    mWell, now that everyone's ready, why don't you find someone to share with?"
+    m "Well, now that everyone's ready, why don't you find someone to share with?"
     show sayori 4q zorder 2 at t22
     s "I can't wait~!"
     show sayori zorder 1 at thide
@@ -286,8 +281,7 @@ label ch1_end:
     show natsuki zorder 2 at t33
     y "N-Natsuki!!"
     show monika 3l behind yuri, natsuki at l41
-show monika om at
-    mUm, Natsuki, that's a little--"
+    m "Um, Natsuki, that's a little--"
     show monika at h41
     show yuri 3p zorder 3 at f32
     show natsuki 1e zorder 3 at f33
@@ -345,12 +339,9 @@ show monika om at
     scene bg club_day
     show monika 4b zorder 2 at t11
     with wipeleft_scene
-show monika om at
-    mOkay, everyone!"
-show monika om at
-    mIt's just about time for us to leave."
-show monika om at
-    mHow did you all feel about sharing poems?"
+    m "Okay, everyone!"
+    m "It's just about time for us to leave."
+    m "How did you all feel about sharing poems?"
     show monika 4a
     show sayori 4x zorder 2 at t31
     s "It was a lot of fun!"
@@ -369,8 +360,7 @@ show monika om at
     mc "It was a neat thing to talk about with everyone."
     m 1j "Awesome!"
     m 1a "In that case, we'll do the same thing tomorrow."
-show monika om at
-    mAnd maybe you learned something from your friends, too."
+    m "And maybe you learned something from your friends, too."
     m 3b "So your poems will turn out even better!"
     mc "..."
     show monika zorder 1 at thide
@@ -527,27 +517,19 @@ label ch1_end_natsuki:
     show monika 4m zorder 2 at t11
     hide sayori
     hide natsuki
-show monika om at
-    mWell, now that we're past that..."
+    m "Well, now that we're past that..."
     m 4b "Everyone's read each other's poems, right?"
-show monika om at
-    mI hope that it was worthwhile for everyone!"
+    m "I hope that it was worthwhile for everyone!"
     m 5 "Especially you, [player]!"
-show monika om at
-    mAnd to be honest..."
-show monika om at
-    mIt's a nice change of pace from the lazing around we got a little too used to."
-show monika om at
-    mAhahaha!"
+    m "And to be honest..."
+    m "It's a nice change of pace from the lazing around we got a little too used to."
+    m "Ahahaha!"
     mc "Ah, so my joining the club was responsible for ruining the atmosphere..."
     m 1d "No, not at all, not at all!"
-show monika om at
-    mThere's still time before we go home."
+    m "There's still time before we go home."
     m 1a "So we'll all relax for a bit."
-show monika om at
-    mOf course, besides chatting, we do literature-related things in the clubroom..."
-show monika om at
-    mSo maybe you can take the chance to pick up a book, or do some writing."
+    m "Of course, besides chatting, we do literature-related things in the clubroom..."
+    m "So maybe you can take the chance to pick up a book, or do some writing."
     m 1b "After all, that's what the club is for!"
     show sayori 2j zorder 3 at f31
     s "I disagree, Monika!"
@@ -625,12 +607,9 @@ label ch1_end_yuri:
     n "It was {i}her{/i} that--"
     show natsuki zorder 2 at t22
     show monika 2i zorder 3 at f21
-show monika om at
-    mNatsuki, I think that's enough."
-show monika om at
-    mYou both said some things that you didn't mean."
-show monika om at
-    mYuri apologized. Don't you think you should, too?"
+    m "Natsuki, I think that's enough."
+    m "You both said some things that you didn't mean."
+    m "Yuri apologized. Don't you think you should, too?"
     show monika zorder 2 at t21
     show natsuki zorder 3 at f22
     n 1x "Nnn...!"
@@ -799,26 +778,21 @@ label ch1_end_sayori:
     "I whisper to Monika."
     "She nods in return."
     m 1d "To be honest..."
-show monika om at
-    mI might come off as a good leader, and I can organize things..."
+    m "I might come off as a good leader, and I can organize things..."
     m 3e "But I'm not very good with people..."
-show monika om at
-    mI couldn't even bring myself to interject."
+    m "I couldn't even bring myself to interject."
     m 1m "As President, that's kind of embarrassing of me."
     m 1l "Ahaha..."
     mc "Nah..."
     mc "It's not like I can blame you."
     mc "I wasn't able to say anything, either."
-show monika om at
-    mWell..."
+    m "Well..."
     m 2a "I guess that just means Sayori is amazing in her own ways, isn't she?"
     mc "You could say that."
     mc "She might be an airhead, but sometimes it's weirdly suspicious that she knows exactly what she's doing."
     m 5 "I see~"
-show monika om at
-    mTake good care of her, okay?"
-show monika om at
-    mI would hate to see her get herself hurt."
+    m "Take good care of her, okay?"
+    m "I would hate to see her get herself hurt."
     mc "That makes two of us..."
     mc "You can count on me."
     "Monika smiles sweetly at me, causing my stomach to knot."

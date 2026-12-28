@@ -208,28 +208,21 @@ label ch22_m_end:
     hide screen tear
     play music t5c
     m 5 "Sorry, I know it's kind of abstract."
-show monika om at
-    mI'm just trying to...um..."
+    m "I'm just trying to...um..."
     m 1r "Well, never mind."
-show monika om at
-    mThere's no point in explaining."
+    m "There's no point in explaining."
     m 1i "Anyway..."
     m 3b "Here's Monika's Writing Tip of the Day!"
-show monika om at
-    mSometimes you'll find yourself facing a difficult decision..."
-show monika om at
-    mWhen that happens, don't forget to save your game!"
+    m "Sometimes you'll find yourself facing a difficult decision..."
+    m "When that happens, don't forget to save your game!"
     m 3k "You never know when...um..."
     m 3i "...Who am I talking to?"
-show monika om at
-    mCan you hear me?"
+    m "Can you hear me?"
     m 3g "Tell me you can hear me."
-show monika om at
-    mAnything."
+    m "Anything."
     $ renpy.call_screen("dialog", "Please help me.", ok_action=Return())
     m 3k "...That's my advice for today!"
-show monika om at
-    mThanks for listening~"
+    m "Thanks for listening~"
     return
 label ch23_m_end:
     $ quick_menu = False
@@ -248,17 +241,13 @@ label ch23_m_end:
     show monika 1d zorder 11 at i11
     $ quick_menu = True
     $ mouse_visible = True
-show monika om at
-    mJeez! That really startled me!{fast}"
+    m "Jeez! That really startled me!{fast}"
     window auto
-show monika om at
-    mUm..."
+    m "Um..."
     m 1m "Well, I guess I kinda messed up at, uh... 'writing' this poem."
-show monika om at
-    mI was just trying to..."
+    m "I was just trying to..."
     m 1i "...Never mind."
-show monika om at
-    mLet's just move on..."
+    m "Let's just move on..."
     stop music
     return
 
@@ -584,31 +573,24 @@ label ch23_y_good:
 
 label ch21_m_start:
     m 1b "Hi, [player]!"
-show monika om at
-    mHaving a good time so far?"
+    m "Having a good time so far?"
     mc "Ah...yeah."
     m 1k "Good! Glad to hear it!"
     m 4a "By the way, since you're new and everything..."
-show monika om at
-    mIf you ever have any suggestions for the club, like new activities, or things we can do better..."
+    m "If you ever have any suggestions for the club, like new activities, or things we can do better..."
     m 4b "I'm always listening!"
-show monika om at
-    mDon't be afraid to bring things up, okay?"
+    m "Don't be afraid to bring things up, okay?"
     show monika 4a
     mc "Alright...I'll keep that in mind."
     "Of course I'll be afraid to bring things up."
     "I'm much better off just going with the flow until I'm more settled in."
     m 1a "Anyway..."
-show monika om at
-    mWant to share your poem with me?"
+    m "Want to share your poem with me?"
     mc "It's kind of embarrassing, but I guess I have to."
     m 5a "Ahahaha!"
-show monika om at
-    mDon't worry, [player]!"
-show monika om at
-    mWe're all a little embarrassed today, you know?"
-show monika om at
-    mBut it's that sort of barrier that we'll all learn to get past soon."
+    m "Don't worry, [player]!"
+    m "We're all a little embarrassed today, you know?"
+    m "But it's that sort of barrier that we'll all learn to get past soon."
     mc "Yeah, that's true."
     "I hand Monika my poem."
     m 2a "...Mhm!"
@@ -627,32 +609,25 @@ show monika om at
 label ch22_m_start:
     if get_appeal("yuri") < 2:
         m 1b "Hi again, [player]!"
-    show monika om at
-    mHow's the writing going?"
+        m "How's the writing going?"
         mc "Alright, I guess..."
         m 2k "I'll take that."
         m 2b "As long as it's not going bad!"
         m 2a "I'm happy that you're applying yourself."
-    show monika om at
-    mMaybe soon you'll come up with a masterpiece!"
+        m "Maybe soon you'll come up with a masterpiece!"
         mc "Ahaha, I wouldn't count on that..."
         m 2a "You never know!"
-    show monika om at
-    mWant to share what you wrote for today?"
+        m "Want to share what you wrote for today?"
         mc "Sure... Here you go."
         "I give my poem to Monika."
-    show monika om at
-    m..."
-    show monika om at
-    m...Alright!"
+        m "..."
+        m "...Alright!"
     $ nextscene = f"m2_yuri_{get_appeal("yuri")}"
     call expression nextscene
 
     m 1a "But anyway..."
-show monika om at
-    mYou want to read my poem now?"
-show monika om at
-    mI like the way this one turned out, so I hope you do too~"
+    m "You want to read my poem now?"
+    m "I like the way this one turned out, so I hope you do too~"
     return
 
 label ch23_m_start:
@@ -662,15 +637,12 @@ label ch23_m_start:
         m 1a "Anyway..."
         if y_gave:
             m 1m "I guess we won't worry about your poem..."
-        show monika om at
-    mYuri should have at least had the courtesy of letting you finish sharing it before taking it."
+            m "Yuri should have at least had the courtesy of letting you finish sharing it before taking it."
             m 1r "...Well, whatever."
-        show monika om at
-    mIf it makes her happy, I won't stop her."
+            m "If it makes her happy, I won't stop her."
             m 1a "As for mine..."
         m 1e "I worked really...really hard on this poem, so..."
-    show monika om at
-    mI hope that it's, uh, effective."
+        m "I hope that it's, uh, effective."
         m 1r "Here goes..."
         $ persistent.seen_colors_poem = True
     return
@@ -684,24 +656,18 @@ label m2_natsuki_1:
     m 2k "Ahahaha!"
     mc "Oh jeez..."
     m 1b "No, no!"
-show monika om at
-    mIt kind of makes me think of something Natsuki would write."
-show monika om at
-    mAnd she's a good writer, too."
+    m "It kind of makes me think of something Natsuki would write."
+    m "And she's a good writer, too."
     m 5a "So take that as a compliment!"
     mc "Ahaha..."
     mc "If you say so."
-show monika om at
-    mYep!"
+    m "Yep!"
     m 3b "If you're interested in Natsuki, then always keep a snack on you."
-show monika om at
-    mShe'll cling to you like a puppy."
+    m "She'll cling to you like a puppy."
     m 3k "Ahaha!"
     m 1a "Natsuki's dad doesn't give her lunch money or leave her any food in the house, so she's in a fussy mood pretty often..."
-show monika om at
-    mBut sometimes she just loses all of her strength and shuts down."
-show monika om at
-    mLike earlier."
+    m "But sometimes she just loses all of her strength and shuts down."
+    m "Like earlier."
     m 2d "This is just a guess, but I think she's so small because her malnutrition is interfering with her adolescent growth..."
     m 2b "...But hey, some guys are into petite girls too, you know?"
     m 5a "Sorry...just trying to look at the bright side!"
@@ -710,32 +676,25 @@ show monika om at
 
 label m2_yuri_1:
     m 1a "Great job, [player]!"
-show monika om at
-    mI was going 'Ooh' in my head while reading it."
+    m "I was going 'Ooh' in my head while reading it."
     m 1j "It's really metaphorical!"
     m 1a "I'm not sure why, but I didn't expect you to go for something so deep."
     m 3b "I guess I underestimated you!"
     mc "It's easiest for me to keep everyone's expectations low."
     mc "That way, it always counts when I put in some effort."
     m 5a "Ahaha! That's not very fair!"
-show monika om at
-    mWell, I guess it worked, anyway."
+    m "Well, I guess it worked, anyway."
     m 2a "You know that Yuri likes this kind of writing, right?"
-show monika om at
-    mWriting that's full of imagery and symbolism."
+    m "Writing that's full of imagery and symbolism."
     m 2d "Sometimes I feel like Yuri's mind is just totally detached from reality."
-show monika om at
-    mI don't mean that like it's a bad thing, though."
+    m "I don't mean that like it's a bad thing, though."
     m 2a "But sometimes I get the impression that she's just totally given up on people."
-show monika om at
-    mShe spends so much time in her own head that it's probably a much more interesting place for her..."
+    m "She spends so much time in her own head that it's probably a much more interesting place for her..."
     m 2b "But that's why she gets so happy when you treat her with a lot of kindness."
-show monika om at
-    mI don't think she's used to being indulged like that."
+    m "I don't think she's used to being indulged like that."
     m 2j "She must be really starved for social interaction, so don't blame her for coming on a little strongly."
     m 2d "Like earlier..."
-show monika om at
-    mI think if she gets too stimulated, she ends up withdrawing and looking for alone time."
+    m "I think if she gets too stimulated, she ends up withdrawing and looking for alone time."
     "Suddenly, the door opens."
     m 2b "Yuri!"
     show monika 2a
@@ -745,8 +704,7 @@ show monika om at
     show yuri zorder 2 at t31
     show monika zorder 3 at f32
     m 2a "Not really..."
-show monika om at
-    mWell, we all started sharing our poems with each other."
+    m "Well, we all started sharing our poems with each other."
     show monika zorder 2 at t32
     show yuri zorder 3 at f31
     y 2t "Eh?"
@@ -768,28 +726,22 @@ show monika om at
 
 label m2_yuri_2:
     m 1i "[player], I think you saw something earlier that you weren't supposed to see."
-show monika om at
-    mI didn't want to have to tell you this, but I don't think I have a choice."
+    m "I didn't want to have to tell you this, but I don't think I have a choice."
     m 1r "It's getting kind of dangerous for you to spend so much time with Yuri."
     m 1i "I don't know why, but she seems pretty easily excitable when she's around you..."
     m 3d "Which shouldn't be a problem in itself."
-show monika om at
-    mBut when Yuri gets too excited, she finds a place to hide and starts cutting herself with a pocket knife."
+    m "But when Yuri gets too excited, she finds a place to hide and starts cutting herself with a pocket knife."
     m 2e "Isn't that kind of messed up?"
-show monika om at
-    mShe even brings a different one to school every day, like she has a collection or something..."
+    m "She even brings a different one to school every day, like she has a collection or something..."
     m 2d "I mean, it's definitely not because she's depressed or anything like that!"
-show monika om at
-    mI think she just gets some kind of high from it."
+    m "I think she just gets some kind of high from it."
     m 2m "It might even be, like, a sexual thing..."
     m 1i "But the point is, you've kind of been enabling her."
     m 1d "I'm not saying it's your fault, though!"
     m 1a "But I guess that's why I had to explain it all to you..."
-show monika om at
-    mSo I think if you keep your distance, that would probably be best for her."
+    m "So I think if you keep your distance, that would probably be best for her."
     m 5 "While you're at it, don't be shy to spend a little more time with me..."
-show monika om at
-    mTo put it lightly, I at least have it together in the head...and I know how to treat my club members."
+    m "To put it lightly, I at least have it together in the head...and I know how to treat my club members."
     return
 
 label m2_yuri_3:

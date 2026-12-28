@@ -234,10 +234,8 @@ label yuri_exclusive2_1_ch22:
     "Yuri stands up and practically rushes out of the classroom."
     mc "What on Earth was that about...?"
     show monika 1d zorder 2 at t11
-show monika om at
-    m[player]?"
-show monika om at
-    mDid something happen just now?"
+    m "[player]?"
+    m "Did something happen just now?"
     mc "Eh?"
     mc "I have no idea..."
     mc "Yuri was acting a little strange, I guess..."
@@ -245,19 +243,16 @@ show monika om at
     mc "Sorry, I can't say I do."
     mc "Are you worried about her?"
     m 1a "Oh...no, not really."
-show monika om at
-    mI was just making sure that you didn't do anything to her."
+    m "I was just making sure that you didn't do anything to her."
     mc "N-No, nothing!"
     m 5 "Ahaha, don't worry...I believe you, silly."
-show monika om at
-    mYuri just does this sometimes, so it's nothing alarming."
+    m "Yuri just does this sometimes, so it's nothing alarming."
     mc "Alright...if you say so."
     m 2b "Anyway, why don't we start with sharing our poems with each other?"
     mc "Eh?"
     mc "Shouldn't we wait for Yuri?"
     m 2a "Well, she might be a while, so I just figured we'd get started without her."
-show monika om at
-    mIs that okay?"
+    m "Is that okay?"
     mc "Yeah, I was just asking..."
     "I stand up."
     "I make a mental note of where I left off in the book, then slip it back into my bag."
@@ -314,15 +309,12 @@ label yuri_exclusive2_2_ch22:
     hide yuri
     "Pitcher in hand, Yuri hurries out of the classroom."
     show monika 2i zorder 2 at t11
-show monika om at
-    mAh..."
-show monika om at
-    mDid Yuri leave you again?"
+    m "Ah..."
+    m "Did Yuri leave you again?"
     mc "No, it's not like that this time."
     mc "She's just filling up the water pitcher to make tea."
     m 5 "Oh, okay!"
-show monika om at
-    mSorry for misunderstanding~"
+    m "Sorry for misunderstanding~"
 
     scene bg club_day
     with wipeleft_scene
@@ -592,10 +584,8 @@ show monika om at
     hide dark
     show monika 3l zorder 3 at f31
     with wipeleft
-show monika om at
-    mU-Um..."
-show monika om at
-    mIt's...time to share poems..."
+    m "U-Um..."
+    m "It's...time to share poems..."
 
 
 
