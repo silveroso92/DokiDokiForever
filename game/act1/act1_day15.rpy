@@ -99,7 +99,8 @@ label act1_day15:
     show agawa at t32
     mc "Wait, what's going on? Is there something I did wrong?"
     show monika forward om at f33 
-    m "Don't worry [player], this is a good thing."
+show monika om at
+    mDon't worry [player], this is a good thing."
     show monkia cm at t33
     show agawa at f32
     a "Well, let me introduce myself. My name is Mr. Agawa, and I will be your faculty advisor."
@@ -114,7 +115,8 @@ label act1_day15:
     a "I'll basically be a silent partner. Only here if you need special permission for events."
     show agawa at t32
     show monika om at f33
-    m "Thank you again, Mr. Agawa. I can't thank you enough."
+show monika om at
+    mThank you again, Mr. Agawa. I can't thank you enough."
     show monika cm at t33
     show agawa at f32
     a "It's my pleasure. Well, now that that's all handled, [player]?"
@@ -128,12 +130,14 @@ label act1_day15:
     "What the hell was that about?"
     n " So it's cool we got a faculty...whatever, but was that really necessary to keep us out of the club room?"
     "Monika then begins clicking away on her computer."
-    m "Actually, I wanted to save this little surprise for you all. I got a sneak peak of the school social media posts, and take a look at what's going to be up tomorrow."
+show monika om at
+    mActually, I wanted to save this little surprise for you all. I got a sneak peak of the school social media posts, and take a look at what's going to be up tomorrow."
     "She turns her laptop around to us and it's a ranking of the festival events based on size. At the top of the 10 numbers and under list, the Literature club is number 1."
     y "Why that is fantastic!"
     n " I guess the students here know talent when they see it."
     s "I'm so proud of us all!!!"
-    m "I am too, Sayori. And none of this would have been possible without all of you."
+show monika om at
+    mI am too, Sayori. And none of this would have been possible without all of you."
     "Monika stares at me when saying that as Sayori begins to nudge me on my side. In this moment, I can't help but smile and sigh in relief."
     "For the rest of the club, we were left for a bit of free time to do whatever. "
     "We all kinda floated along towards each other. "
@@ -141,16 +145,21 @@ label act1_day15:
     "I ask Yuri about her current reads and give her my thoughts on Portrait of Markov. "
     "But throughout all those activities, I find myself constantly glancing back at Monika. "
     "And as she glances back, the usual eye shift is replaced with a warm smile."
-    m "Okay, everyone! It's time to pack up. I've got a couple ideas for our next activity, but I want your suggestions first. You all can think it over and we can discuss tomorrow."
+show monika om at
+    mOkay, everyone! It's time to pack up. I've got a couple ideas for our next activity, but I want your suggestions first. You all can think it over and we can discuss tomorrow."
     #"[Time Skip to End of Club]"
     "As we leave, I take a detour to the front to talk to Monika."
     mc "Hey."
-    m "Hey."
+show monika om at
+    mHey."
     mc "So, uhh...Mr. Agawa?"
-    m "Yeah. I ran into him while helping the student council yesterday. "
-    m "He recognized me from when I was with you. You seemed to put quite an impression on him."
+show monika om at
+    mYeah. I ran into him while helping the student council yesterday. "
+show monika om at
+    mHe recognized me from when I was with you. You seemed to put quite an impression on him."
     mc "I...hope it wasn't a negative one."
-    m "Heehee, no. It's the same one I've always seen from you: Great potential, just a little bit caught up in your head to realize it."
+show monika om at
+    mHeehee, no. It's the same one I've always seen from you: Great potential, just a little bit caught up in your head to realize it."
     mc "Well, thanks for that. And Thank you for everything you've done for me. I was on a self-destructive path, but...you saved me. "
     mc "From my sorrow, from my aimlessness, from..."
     mc "myself."
@@ -161,7 +170,8 @@ label act1_day15:
     "I am then bombarded with a large weight on my back, only to find Sayori wrapping her arms around my neck."
     s "You've got friends for life here. Thick or thin, you can count on us."
     "My hands are then grabbed by Monika."
-    m "Always. And forever."
+show monika om at
+    mAlways. And forever."
     "As I think back over all that I've gone through, everything they've helped me with, I can't help but feel joy in knowing that I have friends like these."
     "I hope we can stay like this for as long as possible."
     "END OF ACT 1"

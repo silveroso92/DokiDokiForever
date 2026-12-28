@@ -250,10 +250,13 @@ label ch2_main:
     with wipeleft
     "Suddenly, the door swings open."
     show monika 1g at l41
-    m "Sorry! I'm super sorry!"
+show monika om at
+    mSorry! I'm super sorry!"
     mc "Ah, there you are..."
-    m "I didn't mean to be late..."
-    m "I hope you guys weren't worried or anything!"
+show monika om at
+    mI didn't mean to be late..."
+show monika om at
+    mI hope you guys weren't worried or anything!"
     show sayori 4n zorder 3 at f42
     s "Eh??"
     s "Monika chose the club over her boyfriend after all!"
@@ -261,16 +264,20 @@ label ch2_main:
     show sayori zorder 2 at t42
     show monika zorder 3 at f41
     m 1l "B-Boyfriend...?"
-    m "What on Earth are you talking about?"
+show monika om at
+    mWhat on Earth are you talking about?"
     "Monika quizzically glances at me."
     show monika zorder 2 at t41
     mc "Ah, never mind that..."
     mc "What held you up, anyway?"
     show monika zorder 3 at f41
     m 1e "Ah..."
-    m "Well, my last period today was study hall."
-    m "To be honest, I kind of just lost track of time..."
-    m "Ahaha..."
+show monika om at
+    mWell, my last period today was study hall."
+show monika om at
+    mTo be honest, I kind of just lost track of time..."
+show monika om at
+    mAhaha..."
     show monika zorder 2 at t41
     show natsuki 2c zorder 3 at f43
     n "That makes no sense, though."
@@ -285,7 +292,8 @@ label ch2_main:
     show yuri zorder 2 at t44
     show monika zorder 3 at f41
     m 1l "Ah, I don't, really...!"
-    m "I kind of just started recently."
+show monika om at
+    mI kind of just started recently."
     m 1m "I've always wanted to learn piano."
     show monika zorder 2 at t41
     show sayori 4x zorder 3 at f42
@@ -293,7 +301,8 @@ label ch2_main:
     s "You should play something for us, Monika!"
     show sayori zorder 2 at t42
     show monika zorder 3 at f41
-    m "That's..."
+show monika om at
+    mThat's..."
     "Monika looks at me."
     m 1a "Maybe once I get a little bit better, I will."
     show monika zorder 2 at t41
@@ -304,8 +313,10 @@ label ch2_main:
     mc "I'd also look forward to it."
     show monika zorder 3 at f41
     m 1b "Is that so?"
-    m "In that case..."
-    m "I won't let you down, [player]."
+show monika om at
+    mIn that case..."
+show monika om at
+    mI won't let you down, [player]."
     show sayori zorder 1 at thide
     show natsuki zorder 1 at thide
     show yuri zorder 1 at thide
@@ -317,8 +328,10 @@ label ch2_main:
     mc "Ah..."
     mc "I didn't mean any pressure or anything like that!"
     m 1a "Ahaha, don't worry."
-    m "I've been practicing a whole lot recently."
-    m "And I'd really love the chance to share once I'm ready."
+show monika om at
+    mI've been practicing a whole lot recently."
+show monika om at
+    mAnd I'd really love the chance to share once I'm ready."
     mc "I see..."
     mc "In that case, best of luck."
     m 1j "Thanks~!"
@@ -348,14 +361,18 @@ label ch2_end:
     show monika 4b zorder 2 at t32
     with wipeleft_scene
     play music t3
-    m "Okay, everyone!"
-    m "We're all done reading each other's poems, right?"
-    m "I have something extra planned today, so if everyone could come sit at the front of the room..."
+show monika om at
+    mOkay, everyone!"
+show monika om at
+    mWe're all done reading each other's poems, right?"
+show monika om at
+    mI have something extra planned today, so if everyone could come sit at the front of the room..."
     show natsuki 3c zorder 3 at f31
     n "Is this about the festival?"
     show natsuki zorder 2 at t31
     show monika 1j zorder 3 at f32
-    m "Well, sort of~"
+show monika om at
+    mWell, sort of~"
     show monika 1a zorder 2 at t32
     show natsuki 1m zorder 3 at f31
     n "Ugh. Do we really have to do something for the festival?"
@@ -368,9 +385,11 @@ label ch2_end:
     show yuri zorder 2 at t33
     show monika zorder 3 at f32
     m 1b "Don't worry so much!"
-    m "We're going to keep it simple, okay?"
+show monika om at
+    mWe're going to keep it simple, okay?"
     m 1a "We won't need much more than a few decorations."
-    m "Sayori has been working on posters, and I've designed some pamphlets we can give out during the event."
+show monika om at
+    mSayori has been working on posters, and I've designed some pamphlets we can give out during the event."
     show monika zorder 2 at t32
     show natsuki 3c zorder 3 at f31
     n "Okay, that's great and all..."
@@ -390,7 +409,8 @@ label ch2_end:
     show monika zorder 3 at f32
     m 1k "Yeah! We're going to be having a poetry performance."
     m 1b "Each of us are going to choose a poem to recite during the event."
-    m "But the cool part is, we're also going to let anyone else come up and recite poems too!"
+show monika om at
+    mBut the cool part is, we're also going to let anyone else come up and recite poems too!"
     m 1a "Sayori's putting it on all the posters in case anyone wants to prepare ahead of time."
     show yuri zorder 2 at t44
     show monika zorder 2 at t43
@@ -404,7 +424,8 @@ label ch2_end:
     show natsuki zorder 2 at t42
     show monika zorder 3 at f43
     m 1d "Eh? Well, I did..."
-    m "Do you really think it's that bad of an idea...?"
+show monika om at
+    mDo you really think it's that bad of an idea...?"
     show monika zorder 2 at t43
     show natsuki 1s zorder 3 at f42
     n "Well, no."
@@ -422,22 +443,29 @@ label ch2_end:
     show sayori zorder 2 at t41
     show monika zorder 3 at f43
     m 1g "No, Sayori..."
-    m "I understand where they're coming from."
-    m "Remember that Natsuki and Yuri have never shared their poems with anyone until just a couple days ago..."
-    m "It's a lot to ask for them to recite their poems out loud to a whole room full of people."
+show monika om at
+    mI understand where they're coming from."
+show monika om at
+    mRemember that Natsuki and Yuri have never shared their poems with anyone until just a couple days ago..."
+show monika om at
+    mIt's a lot to ask for them to recite their poems out loud to a whole room full of people."
     m 1r "I guess I kind of overlooked that."
-    m "So, I'm sorry."
+show monika om at
+    mSo, I'm sorry."
     show monika zorder 2 at t43
     show natsuki 5g zorder 3 at f42
     n "..."
     show natsuki zorder 2 at t42
     show monika zorder 3 at f43
     m 1i "...But!"
-    m "I still think we should give it our best!"
+show monika om at
+    mI still think we should give it our best!"
     m 1d "We're the only ones responsible for the fate of this club."
-    m "If we start the event and each put on a good performance..."
+show monika om at
+    mIf we start the event and each put on a good performance..."
     m 3a "Then it will inspire others to do the same!"
-    m "And the more people who perform, the better we'll be able to show everyone what literature is all about!"
+show monika om at
+    mAnd the more people who perform, the better we'll be able to show everyone what literature is all about!"
     show monika zorder 2 at t43
     show sayori 1r zorder 3 at f41
     s "Yeah!"
@@ -448,13 +476,17 @@ label ch2_end:
     show sayori zorder 2 at t41
     show monika zorder 3 at f43
     m 4b "That's right!"
-    m "And it's those reasons that we're all in this club today."
+show monika om at
+    mAnd it's those reasons that we're all in this club today."
     m 4e "Don't you want to share that with others?"
-    m "To inspire them to find the same feelings that brought you here in the first place?"
+show monika om at
+    mTo inspire them to find the same feelings that brought you here in the first place?"
     m 1e "I know you do."
-    m "I know we all do."
+show monika om at
+    mI know we all do."
     m 1b "And if all it takes is standing in front of the room for two minutes and reciting a poem..."
-    m "...Then I know you can do it!"
+show monika om at
+    m...Then I know you can do it!"
     show monika 1a zorder 2 at t43
     show natsuki 5s zorder 3 at f42
     n "..."
@@ -483,8 +515,10 @@ label ch2_end:
     show sayori 4a zorder 2 at t41
     show monika zorder 3 at f43
     m 1e "Phew..."
-    m "Thanks, Natsuki."
-    m "What about you, Yuri...?"
+show monika om at
+    mThanks, Natsuki."
+show monika om at
+    mWhat about you, Yuri...?"
     show monika zorder 2 at t43
     show yuri zorder 3 at f44
     y "..."
@@ -502,10 +536,13 @@ label ch2_end:
     show monika zorder 3 at f43
     m 1l "Oh gosh..."
     m 1n "You'll be fine, Yuri."
-    m "But anyway..."
+show monika om at
+    mBut anyway..."
     m 1b "Let's move onto the main event!"
-    m "I want each of you to choose a poem of yours."
-    m "We're going to practice reciting them in front of each other."
+show monika om at
+    mI want each of you to choose a poem of yours."
+show monika om at
+    mWe're going to practice reciting them in front of each other."
     show monika 1a zorder 2 at t43
     show natsuki zorder 3 at f42
     n 1p "N-N-No way!!"
@@ -523,13 +560,15 @@ label ch2_end:
     show yuri zorder 2 at t44
     show monika zorder 3 at f43
     m 2a "Don't worry."
-    m "I'll start off to help everyone feel a little more comfortable."
+show monika om at
+    mI'll start off to help everyone feel a little more comfortable."
     show monika zorder 2 at t43
     show sayori 1r zorder 3 at f41
     s "Can I go next??"
     show sayori zorder 2 at t41
     show monika zorder 3 at f43
-    m "Ahaha. Of course."
+show monika om at
+    mAhaha. Of course."
     m 2d "Now, let's see..."
     "Monika flips through her notebook to the specific poem she has in mind for herself."
     "She then stands behind the podium."
@@ -563,7 +602,8 @@ label ch2_end:
     show monika zorder 3 at f32
     m 1j "Ahaha, thank you very much."
     m 1a "I was just hoping to set a good example."
-    m "Are you ready to go next, Sayori?"
+show monika om at
+    mAre you ready to go next, Sayori?"
     show monika zorder 2 at t32
     show yuri 2r at l31
     y "I...I'll go next!!"
@@ -603,8 +643,10 @@ label ch2_end:
     show yuri at lhide
     hide yuri
     show monika 1a zorder 2 at t11
-    m "Yuri, that was really good."
-    m "Thank you for sharing."
+show monika om at
+    mYuri, that was really good."
+show monika om at
+    mThank you for sharing."
     y "..."
     "Looks like Yuri is down for the count..."
     show sayori 1q zorder 2 at t31
@@ -624,10 +666,14 @@ label ch2_end:
     s "How did you guys do it so easily?"
     show monika 3a zorder 2 at t31
     show sayori 1b
-    m "Ah..."
-    m "Try not to think of it like you're reciting to other people."
-    m "Imagine you're reciting it to yourself, like in front of a mirror, or in your own head."
-    m "It's your poem, so it'll come out the best that way."
+show monika om at
+    mAh..."
+show monika om at
+    mTry not to think of it like you're reciting to other people."
+show monika om at
+    mImagine you're reciting it to yourself, like in front of a mirror, or in your own head."
+show monika om at
+    mIt's your poem, so it'll come out the best that way."
     show sayori 1i
     s "I see, I see..."
     s "Okay, then..."
@@ -649,16 +695,20 @@ label ch2_end:
     s "I guess that's a good sign~"
     mc "What does that even mean...?"
     show monika 2b zorder 3 at f31
-    m "It came out nicely, Sayori."
-    m "The atmosphere of the poem fits you really nicely."
-    m "But it might be that other poems wouldn't work quite as well with that kind of delivery..."
+show monika om at
+    mIt came out nicely, Sayori."
+show monika om at
+    mThe atmosphere of the poem fits you really nicely."
+show monika om at
+    mBut it might be that other poems wouldn't work quite as well with that kind of delivery..."
     show monika zorder 2 at t31
     show sayori zorder 3 at f32
     s 1g "Eh? I don't really understand..."
     show sayori zorder 2 at t32
     show monika zorder 3 at f31
     m 1a "In other words, I've seen poems of yours where that sort of gentle delivery wouldn't work as well."
-    m "They might need a little more force behind them, depending on what you're reading..."
+show monika om at
+    mThey might need a little more force behind them, depending on what you're reading..."
     show monika zorder 2 at t31
     show sayori zorder 3 at f32
     s 1x "Oh, I know what you mean!"
@@ -668,14 +718,16 @@ label ch2_end:
     show sayori zorder 2 at t32
     show monika zorder 3 at f31
     m 4a "Then next time, I'm going to make you pick a poem that challenges you a little more."
-    m "We don't have much time before the festival, you know?"
+show monika om at
+    mWe don't have much time before the festival, you know?"
     show monika zorder 2 at t31
     show sayori zorder 3 at f32
     s 1q "Okaaaaay."
     show sayori zorder 2 at t32
     show monika zorder 3 at f31
     m 1a "Now, who's next...?"
-    m "Natsuki?"
+show monika om at
+    mNatsuki?"
     show natsuki 5s zorder 3 at f33
     show monika zorder 2 at t31
     n "Hmph."
@@ -702,8 +754,10 @@ label ch2_end:
     mc "Sorry I'm not really as good as everyone else..."
     show monika zorder 3 at f42
     m 1a "Don't worry about it so much."
-    m "I think it's less about your abilities, and more about your lack of confidence in your writing."
-    m "That's something that'll improve over time, though."
+show monika om at
+    mI think it's less about your abilities, and more about your lack of confidence in your writing."
+show monika om at
+    mThat's something that'll improve over time, though."
     show monika zorder 2 at t42
     mc "Yeah... Maybe."
     show monika zorder 3 at f42
@@ -724,7 +778,8 @@ label ch2_end:
     n 2c "The poem is called..."
     n 2q "It's called..."
     n 1x "W-Why are you all looking at me?!"
-    m "Because you're presenting..."
+show monika om at
+    mBecause you're presenting..."
     n 2x "Hmph..."
     n 2h "Anyway...the poem is called {i}Jump{/i}."
     "Natsuki takes a breath."
@@ -737,15 +792,18 @@ label ch2_end:
     "Natsuki finishes, and everyone applauds."
     "She huffs back to her seat."
     show monika 2a zorder 3 at f31
-    m "That wasn't so bad, was it?"
+show monika om at
+    mThat wasn't so bad, was it?"
     show monika zorder 2 at t31
     show natsuki 5w zorder 3 at f32
     n "Easy for you to say..."
     n "You'd better not make me do that again."
     show natsuki zorder 2 at t32
     show monika 1d zorder 3 at f31
-    m "Ah, well..."
-    m "Do you at least feel prepared enough to recite a poem in front of other people?"
+show monika om at
+    mAh, well..."
+show monika om at
+    mDo you at least feel prepared enough to recite a poem in front of other people?"
     show monika zorder 2 at t31
     show natsuki 2c zorder 3 at f32
     n "I mean, doing it in front of other people will be way easier!"
@@ -762,18 +820,22 @@ label ch2_end:
     show natsuki zorder 2 at t32
     show monika zorder 3 at f31
     m 1a "Well, I guess in that case..."
-    m "You won't have much to worry about for the festival."
+show monika om at
+    mYou won't have much to worry about for the festival."
     m 2b "That said, I want to thank everyone for coming through."
-    m "It might be hard, but I hope that you all have an idea of what it's like now."
+show monika om at
+    mIt might be hard, but I hope that you all have an idea of what it's like now."
     m 4b "Make sure you pick a poem and get enough practice before the festival, okay?"
-    m "I'll be making pamphlets, so let me know ahead of time what you'll be reciting."
+show monika om at
+    mI'll be making pamphlets, so let me know ahead of time what you'll be reciting."
     show monika zorder 2 at t31
     mc "Jeez..."
     mc "I should probably find some other poem to recite instead."
     show monika zorder 3 at f31
     m 1j "That's fine, too!"
     m 1a "It doesn't have to be your own."
-    m "I'm already pleasantly surprised that you're putting in all this effort for the club."
+show monika om at
+    mI'm already pleasantly surprised that you're putting in all this effort for the club."
     m 5 "It makes me really happy."
     show monika zorder 2 at t31
     mc "Ah... Yeah, no problem..."
@@ -784,11 +846,16 @@ label ch2_end:
     hide sayori
     hide natsuki
     m 4b "Okay, everyone!"
-    m "I think that's about it for today."
-    m "I know the festival is coming up, but let's try to write poems for tomorrow, as well."
-    m "It's been working out really nicely so far, so I'd like to continue that."
-    m "As for the festival, we'll finish planning tomorrow, and then we'll have the weekend to prepare."
-    m "Monday's the big day!"
+show monika om at
+    mI think that's about it for today."
+show monika om at
+    mI know the festival is coming up, but let's try to write poems for tomorrow, as well."
+show monika om at
+    mIt's been working out really nicely so far, so I'd like to continue that."
+show monika om at
+    mAs for the festival, we'll finish planning tomorrow, and then we'll have the weekend to prepare."
+show monika om at
+    mMonday's the big day!"
     show sayori 4r zorder 2 at t31
     s "I can't wait~!"
     show yuri 4b zorder 2 at t33
@@ -811,7 +878,8 @@ label ch2_end:
     n "Look at you two, always going home together like that."
     show monika 5 zorder 3 at f31
     show natsuki zorder 2 at t33
-    m "It's kind of adorable, isn't it?"
+show monika om at
+    mIt's kind of adorable, isn't it?"
     show monika zorder 2 at t31
     show sayori zorder 3 at f32
     s 1q "Ehehe~"

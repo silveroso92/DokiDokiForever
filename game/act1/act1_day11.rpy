@@ -14,13 +14,15 @@
 
     "As I stand in the hallway, my mental wandering is pleasantly interrupted."
 
-    m "For someone so down to earth, you sure do like to keep your head in the clouds, huh?"
+show monika om at
+    mFor someone so down to earth, you sure do like to keep your head in the clouds, huh?"
 
     mc "Oh! Hey Monika. I was just trying to figure out where to eat. "
 
     mc "The current winning option is back in the classroom. Can't be late if I'm already there."
 
-    m "Quite the efficient decision. I was just about to head up-"
+show monika om at
+    mQuite the efficient decision. I was just about to head up-"
 
     "Just then I grab Monika by the shoulders and pull her to the side, just before a pair of students carrying an elaborate set piece almost run into her. "
 
@@ -35,38 +37,45 @@
 
     "Monika looks down to the floor as she answers."
 
-    m "Uhh huh.."
+show monika om at
+    mUhh huh.."
 
     "Her face slowly goes from pale to red as I realize I'm still holding her."
 
     mc "S-sorry. Didn't mean to throw you around like that."
 
-    m "It's alright. You did save me after all."
+show monika om at
+    mIt's alright. You did save me after all."
 
     "As she looks up to me, I can't help but think of how this looks. "
 
     "I release her shoulders and pick my lunchbox off the floor."
 
-    m "Umm, as I was saying, I was about to head up to the roof to eat. Would you like to join me?"
+show monika om at
+    mUmm, as I was saying, I was about to head up to the roof to eat. Would you like to join me?"
 
     mc "Eh, I don't know. I don't want to be the weird guy in your friend group."
 
-    m "Well first off, too late."
+show monika om at
+    mWell first off, too late."
 
     mc "ha ha. I see Natsuki's gotten to you too."
 
-    m "Heehee, I couldn't resist. But I was actually going alone. Get a bit of a break from the crowds."
+show monika om at
+    mHeehee, I couldn't resist. But I was actually going alone. Get a bit of a break from the crowds."
 
     "I raise an eyebrow out of confusion."
 
     mc "Uhh, wouldn't inviting me ruin your alone time?"
-    m "I just needed a break from crowds, not from company. You know what they say, two's a company..."
+show monika om at
+    mI just needed a break from crowds, not from company. You know what they say, two's a company..."
 
     "I begin to offer a rebuttal, but I blank out on any reason why I shouldn't join her."
 
     mc "Okay, sure. I'll be happy to join you."
 
-    m "Wonderful! Let's go before anything else comes flying out at us."
+show monika om at
+    mWonderful! Let's go before anything else comes flying out at us."
 
     "As Monika leads the way, I shortly follow."
 
@@ -94,7 +103,8 @@
     " I..I can't. "
     "I doubt she cares, but I don't want others seeing her like that. I especially don't want this getting back to-"
 
-    m "Hey, you okay?"
+show monika om at
+    mHey, you okay?"
 
     "I look back at her and I can see the concern on her face. "
 
@@ -102,7 +112,8 @@
 
     mc "Yeah. I'm fine. Just got lost in thought again."
 
-    m "Yeah, it's kinda noisy in here. Good thing we'll be away from all that shortly."
+show monika om at
+    mYeah, it's kinda noisy in here. Good thing we'll be away from all that shortly."
 
     mc "Yeah."
 
@@ -120,7 +131,8 @@
 
     mc "Wow, it's so..quiet here. Kinda surprised that more people don't take advantage of it."
 
-    m "Well if they did, that would defeat the purpose of us being here, wouldn't it?"
+show monika om at
+    mWell if they did, that would defeat the purpose of us being here, wouldn't it?"
 
     "I nod my head in agreement until I fall onto the implications. "
 
@@ -136,7 +148,8 @@
 
     mc "Hey, what kinda meat is that?"
 
-    m "Oh, this is actually tofu. They're quite good when seasoned and roasted like this."
+show monika om at
+    mOh, this is actually tofu. They're quite good when seasoned and roasted like this."
 
     mc "Really? I've never tried tofu before."
 
@@ -148,7 +161,8 @@
 
     mc "Mmm..that's better than I was expecting. I might need to try this at home."
 
-    m "I made it myself, so I can send you the recipe, if you want."
+show monika om at
+    mI made it myself, so I can send you the recipe, if you want."
 
     mc "Definitely!"
 
@@ -156,39 +170,48 @@
 
     mc "Hmmm. That's crazy."
 
-    m "Hmm? Is something wrong with your food?"
+show monika om at
+    mHmm? Is something wrong with your food?"
 
     mc "Quite the opposite. I think I used some of the same seasonings on my chicken that you did with the tofu. Their flavor isn't one to one, but quite close."
 
-    m "I guess we have the same tastes in seasonings."
+show monika om at
+    mI guess we have the same tastes in seasonings."
 
     mc "Here. Try a bit and tell me what you think."
 
     "I use my knife as a skewer and hold the piece of chicken towards her."
 
-    m "It's sweet to offer, but I'll pass."
+show monika om at
+    mIt's sweet to offer, but I'll pass."
 
     mc "...Oh. Okay."
 
-    m "And it's not that I think it's not good. It's just that I'm a vegetarian."
+show monika om at
+    mAnd it's not that I think it's not good. It's just that I'm a vegetarian."
 
     mc "Oh...looking at your lunch, that makes sense. So is it some diet you're on or something?"
 
-    m "Not really. I just choose to be vegetarian. After learning of the process of meat production, I literally couldn't stomach it anymore."
+show monika om at
+    mNot really. I just choose to be vegetarian. After learning of the process of meat production, I literally couldn't stomach it anymore."
 
     mc "Oh, sorry. I guess I shouldn't have-"
 
-    m "No no no! I'm not mad or upset at all. Maybe a few years ago I would have been. "
+show monika om at
+    mNo no no! I'm not mad or upset at all. Maybe a few years ago I would have been. "
 
-    m "I was...huh...quite insufferable starting out. But, over time, I understood more about other's outlooks and accepted others eating meat. "
+show monika om at
+    mI was...huh...quite insufferable starting out. But, over time, I understood more about other's outlooks and accepted others eating meat. "
 
-    m "I just chose not to take part in it anymore. I'm sure that probably makes me sound pretentious, doesn't it."
+show monika om at
+    mI just chose not to take part in it anymore. I'm sure that probably makes me sound pretentious, doesn't it."
 
     mc "Not at all. If anything, it makes you sound understanding, yet firm to your convictions. Sounds cool to me."
 
     "Monika stares blankly in shock. After a while she starts to smile lightly."
 
-    m "You know, potatoes and onions are vegetarian. And yours smell quite good."
+show monika om at
+    mYou know, potatoes and onions are vegetarian. And yours smell quite good."
 
     "I hold my container over to her, making sure the side not touching the chicken was closest to her."
 
@@ -198,11 +221,13 @@
 
     "As she bites into it, her eyes widen."
 
-    m "[player]! This is delicious!"
+show monika om at
+    m[player]! This is delicious!"
 
     mc "Ah, it's nothing."
 
-    m "Let's see, poet, chef, are there any other talents you're hiding from me?"
+show monika om at
+    mLet's see, poet, chef, are there any other talents you're hiding from me?"
 
     "I begin to blush from the compliments as I turn my head to look away from Monika. "
 
@@ -215,7 +240,8 @@
 
     "As I turn back to her with the offer, I see a slight disappointment on her face, but it's quickly replaced with her somber smile."
 
-    m "That would be good. Thank you."
+show monika om at
+    mThat would be good. Thank you."
 
     "We then continue to eat our food in silence."
 
@@ -231,7 +257,8 @@
 
     "She's probably done this with the others as well. Just because it's a guy and a girl alone, doesn't mean anything will-"
 
-    m "So, are you feeling ready for the festival?"
+show monika om at
+    mSo, are you feeling ready for the festival?"
 
     mc "AHH-  *COUGH COUGH COUGH*"
 
@@ -239,15 +266,18 @@
 
     " As she reaches to pat me on the back, I grab my drink and take a quick guzzle, clearing the food from my throat."
 
-    m "Oh my God, are you okay?!"
+show monika om at
+    mOh my God, are you okay?!"
 
     mc "Yea, just..food went down before I was done chewing. I'm good now."
 
-    m "That's a relief . You scared me there."
+show monika om at
+    mThat's a relief . You scared me there."
 
     mc "Yeah, death by chicken is not a good way to go. I guess I should probably consider vegetarianism as well."
 
-    m "Well, that is an advantage. I hope that wasn't your response to my question, though."
+show monika om at
+    mWell, that is an advantage. I hope that wasn't your response to my question, though."
 
     mc "To be honest, I really don't know how I'll perform. I've never really done anything public like that, so my nerves are kinda shaking at the thought."
 
@@ -255,35 +285,44 @@
 
     mc "That's not to say I'm gonna back out of it. I'll give it a try. Just...don't hold too much hope for me. Best leave your expectations low."
 
-    m "No."
+show monika om at
+    mNo."
 
     mc "Wha-"
 
-    m "No. I will not lower my expectations of you. "
+show monika om at
+    mNo. I will not lower my expectations of you. "
 
-    m "You have talent. You are capable of so much more than you give yourself credit for."
+show monika om at
+    mYou have talent. You are capable of so much more than you give yourself credit for."
 
     mc "But...uh...I-"
 
     "Monika grabs my hand as she turns towards me and looks me in the eyes with a stern look on her face."
 
-    m "I get how you feel, [player]. Despite my reputation, I can get quite nervous myself. But if I let those feelings take over, I would just let others down. "
+show monika om at
+    mI get how you feel, [player]. Despite my reputation, I can get quite nervous myself. But if I let those feelings take over, I would just let others down. "
 
-    m "So that's why I always do my best no matter what."
+show monika om at
+    mSo that's why I always do my best no matter what."
 
     "I stare blankly back, unable to respond. "
 
     "What can I even say at this point?"
 
-    m "I wouldn't ask you this if I didn't have faith in you. "
+show monika om at
+    mI wouldn't ask you this if I didn't have faith in you. "
 
-    m "And I've noticed how much this club has helped you. I just want to try and help others in the same way. "
+show monika om at
+    mAnd I've noticed how much this club has helped you. I just want to try and help others in the same way. "
 
-    m "Showing your growth in such a short period of time to others will be a great help for any students considering joining the club as a whole, and..well...me..."
+show monika om at
+    mShowing your growth in such a short period of time to others will be a great help for any students considering joining the club as a whole, and..well...me..."
 
     "She slowly lets go of my hand and looks away."
 
-    m "S-sorry. I got a little-"
+show monika om at
+    mS-sorry. I got a little-"
 
     "I grab her hand back as if I'm giving her a handshake."
 
@@ -291,7 +330,8 @@
 
     "Monika's face lights up."
 
-    m "Thank you, [player]. I have no doubt that your performance will have an impact."
+show monika om at
+    mThank you, [player]. I have no doubt that your performance will have an impact."
 
     "Whether that impact is positive or not remains to be seen, but I'll keep that bit of pessimism to myself for now."
 
@@ -301,9 +341,11 @@
     mc "N-not to say that it won't happen! If anything we may get too many members! "
     mc "Just, hypothetically. Did you have, like, any target number?"
 
-    m "Honestly, I would like our numbers to double with underclassmen. "
+show monika om at
+    mHonestly, I would like our numbers to double with underclassmen. "
 
-    m "I mean, a newly formed club made of only seniors seems so one and done, and I want better for the literature club."
+show monika om at
+    mI mean, a newly formed club made of only seniors seems so one and done, and I want better for the literature club."
 
     mc "Ahh. Passing it on to others. I can see that. "
 
@@ -313,26 +355,31 @@
 
     mc "The experiences we share will stay with us long after the fact."
 
-    m "Yeah. It's quite the bittersweet consolation."
+show monika om at
+    mYeah. It's quite the bittersweet consolation."
 
     "Monika sits and stares at the few bites left of her food. Her stone face slowly warms as a smile curls."
 
-    m "As long as we have fun and give it our all, the results don't matter. Even if no one joins, we still fall nothing less than perfect in my eyes."
+show monika om at
+    mAs long as we have fun and give it our all, the results don't matter. Even if no one joins, we still fall nothing less than perfect in my eyes."
 
     "Yeah. While it was a bit rocky at first, the chemistry in the club is really comfortable as is. New members or not, we still have something special here."
 
     mc "Monika?"
 
-    m "Hmm?"
+show monika om at
+    mHmm?"
 
     mc "Thank you. For everything you've done. "
 
     mc "For forming this club, inviting me, supporting us all, and pushing us to become our best selves. I know you know about..."
     "My lips begin to quiver a bit. Even trying to say her name is doing this still?"
 
-    m "It's okay. I know it's still a sore spot despite the growth you've shown. That's expected. Healing takes time. "
+show monika om at
+    mIt's okay. I know it's still a sore spot despite the growth you've shown. That's expected. Healing takes time. "
 
-    m "I am here to support you as much as I can. It's what friends do."
+show monika om at
+    mI am here to support you as much as I can. It's what friends do."
 
     "I can feel my eyes getting watery from her words. I blink them away as I wipe my eyes."
 
@@ -340,15 +387,18 @@
 
     "Monika begins to blush and look away smiling."
 
-    m "I'm glad to have a friend who returns that kindness. I can't tell you how rare that is."
+show monika om at
+    mI'm glad to have a friend who returns that kindness. I can't tell you how rare that is."
 
     "We finish our lunch just as the warning bell goes off. We both pack our stuff and head to the door."
 
-    m "Thank you for joining me, [player]. Your company was a refreshing change of pace for me."
+show monika om at
+    mThank you for joining me, [player]. Your company was a refreshing change of pace for me."
 
     mc "Same. And thanks for the invite. It's nice to spend time outside of club."
 
-    m "We should do it again sometime."
+show monika om at
+    mWe should do it again sometime."
 
 
     mc "You bet."
@@ -607,20 +657,25 @@
 
     "Monika walks in and sees me shielding myself from Sayori as she still has her hand floating in a hitting position."
 
-    m "...Do I want to know?"
+show monika om at
+    m...Do I want to know?"
 
 
     n "Only if you're okay with not knowing about the crap your boyfriend is doing to Yuri."
 
-    m "My boyfriend? What are you-"
+show monika om at
+    mMy boyfriend? What are you-"
 
-    m "...Oh. Oh God."
+show monika om at
+    m...Oh. Oh God."
 
     "Monika places her face in her palm as she mumbles to herself."
 
-    m "As if I didn't hear enough of this in class..."
+show monika om at
+    mAs if I didn't hear enough of this in class..."
 
-    m "Yuri? What happened?"
+show monika om at
+    mYuri? What happened?"
 
     n "She didn't deny it..."
 
@@ -628,13 +683,16 @@
 
     n "I'm just doing my civic duty and making sure he doesn't step out of line."
 
-    m "Thank you for your service, but it shouldn't be at the expense of [player]'s integrity."
+show monika om at
+    mThank you for your service, but it shouldn't be at the expense of [player]'s integrity."
 
     n "I mean, I doubt there's any there, but then again, he probably showed you his integrity on the roof, so I'll take your word."
 
-    m "I-hrmm..."
+show monika om at
+    mI-hrmm..."
     
-    m "Inuendo aside, yes. He actually did. Which is why I know that he's not that kind of guy."
+show monika om at
+    mInuendo aside, yes. He actually did. Which is why I know that he's not that kind of guy."
 
     n "A guy's a guy. 's all I'm sayin."
 
@@ -646,13 +704,17 @@
 
     "I turn about to retort, but realize it's a losing battle."
 
-    m "Well, now that the trial of [player] v. Literature Club is over, time to get to the subject at hand; The festival. "
+show monika om at
+    mWell, now that the trial of [player] v. Literature Club is over, time to get to the subject at hand; The festival. "
 
-    m "There are a few more things I need to hammer out first, so for the time being, you all have some free time. "
+show monika om at
+    mThere are a few more things I need to hammer out first, so for the time being, you all have some free time. "
 
-    m "I encourage you to go over your poems and make sure you are proud of what you have. I will be printing them on pamphlets over the weekend, so I would like your written versions before we are dismissed. "
+show monika om at
+    mI encourage you to go over your poems and make sure you are proud of what you have. I will be printing them on pamphlets over the weekend, so I would like your written versions before we are dismissed. "
 
-    m "We will also go over what we need over the weekend for Monday."
+show monika om at
+    mWe will also go over what we need over the weekend for Monday."
 
     "Everyone nods and heads over to their regular areas. "
 
@@ -662,11 +724,13 @@
 
     "I hear her phone go off and she looks at it, and then back at me, before standing up and walking over."
 
-    m "Hey."
+show monika om at
+    mHey."
 
     mc "H-hey."
 
-    m "So, are you sure you want to do this one?"
+show monika om at
+    mSo, are you sure you want to do this one?"
 
     mc "Was it that ba-"
 
@@ -674,12 +738,14 @@
 
     mc "Sorry. Force of habit. Yeah. I chose that one."
 
-    m "I just want to be sure. The one you did yesterday was good too. It also feels like it's...how do I put this..."
+show monika om at
+    mI just want to be sure. The one you did yesterday was good too. It also feels like it's...how do I put this..."
 
     mc "Less bleak?"
 
 
-    m "In...a way."
+show monika om at
+    mIn...a way."
 
     mc "Hmm. I think that's why. I was thinking about what you said and, if I'm gonna give it my all, I need to do exactly that. "
 
@@ -687,21 +753,25 @@
 
     mc "I just wanna see if it can help anyone else. I mean, that's how you triggered it out of me."
 
-    m "I..what?"
+show monika om at
+    mI..what?"
 
     mc "The...song lyrics. I know it was just a mistake, but that was honestly a great motivation for me to actually self reflect. So, thank you."
 
     "Monika begins to turn red as she looks away smiling."
 
-    m "Glad I was able to help. I just wanted to make sure you were going to be comfortable."
+show monika om at
+    mGlad I was able to help. I just wanted to make sure you were going to be comfortable."
 
-    m "I've spread the word myself, so I'm expecting somewhat of a crowd."
+show monika om at
+    mI've spread the word myself, so I'm expecting somewhat of a crowd."
 
     mc "Sounds like a higher chance for potential members. Can't wait."
 
     "I smile at her and she lightly giggles back."
 
-    m "Okay, I'll hold you to that."
+show monika om at
+    mOkay, I'll hold you to that."
 
     "Monika walks back to the teacher's desk. As I look around, I see Yuri and Natsuki are back where they usually are. "
 
@@ -783,7 +853,8 @@
 
     s "Right...Look, [player]-"
 
-    m "Okay, everyone! It's about time to go over what we need to prepare for the festival over the weekend."
+show monika om at
+    mOkay, everyone! It's about time to go over what we need to prepare for the festival over the weekend."
 
     "Sayori turns back to me."
 
@@ -793,29 +864,37 @@
 
     "We all approach the front of the room with Monika."
 
-    m "So, I've been going over what we would need with Sayori for the last few weeks, and we decided the main three things will be decorations, snacks, and pamphlets and other reading material."
+show monika om at
+    mSo, I've been going over what we would need with Sayori for the last few weeks, and we decided the main three things will be decorations, snacks, and pamphlets and other reading material."
 
-    m "I already have a mark up for the pamphlets and a small booklet with some reading suggestions. "
+show monika om at
+    mI already have a mark up for the pamphlets and a small booklet with some reading suggestions. "
 
-    m "I've been taking note of the titles you all have brought up and figured we can share the knowledge."
+show monika om at
+    mI've been taking note of the titles you all have brought up and figured we can share the knowledge."
 
 
     n "Manga included?"
 
 
-    m "Yes, Natsuki. Manga included. "
+show monika om at
+    mYes, Natsuki. Manga included. "
 
-    m "I just need to add your poems to the pamphlet and put them all together. "
+show monika om at
+    mI just need to add your poems to the pamphlet and put them all together. "
 
-    m "Since I'm gonna be busy all day Saturday, "
+show monika om at
+    mSince I'm gonna be busy all day Saturday, "
 
-    m "I'll be at the library all day Sunday getting these knocked out. I only have a black and white printer."
+show monika om at
+    mI'll be at the library all day Sunday getting these knocked out. I only have a black and white printer."
 
     y "Hmmm...color copies may get pricey. Are you sure they require color? "
 
     y "Monochrome might suffice for at least the recommended reading material."
 
-    m "It would take way too long to try and reorganize based on that. It'll be fine."
+show monika om at
+    mIt would take way too long to try and reorganize based on that. It'll be fine."
 
     mc "If you want, I have a color printer. You can come over to my house and use mine."
 
@@ -823,13 +902,16 @@
 
     "Monka: Oh my God, [player]. That would be a massive help! "
 
-    m "Are you sure it's okay to do so? Do you know if you have enough ink?"
+show monika om at
+    mAre you sure it's okay to do so? Do you know if you have enough ink?"
 
     mc "Oh yeah. My dad ended up overstocking on them a while ago. If anything, I should make sure they aren't expired."
 
-    m "Well, in that case, let me know when you get home today. "
+show monika om at
+    mWell, in that case, let me know when you get home today. "
 
-    m "If they're good, I can be over late Sunday morning, if that works for you."
+show monika om at
+    mIf they're good, I can be over late Sunday morning, if that works for you."
 
     mc "Yeah, works for me!"
 
@@ -841,11 +923,13 @@
 
     n "Make sure you wear your helmet when aiming for a home run. Don't want to get new members in THAT way."
 
-    m "Was there something you wanted to add, Natsuki?"
+show monika om at
+    mWas there something you wanted to add, Natsuki?"
 
     n "Oh, nothing. Just reminding [player] to keep his integrity intact."
 
-    m "...Right. Well, for the rest of the items we need to figure out who will do-"
+show monika om at
+    m...Right. Well, for the rest of the items we need to figure out who will do-"
 
     s "I volunteer Natsuki for snack duty! Executive decision!"
 
@@ -860,11 +944,13 @@
 
     n "I should have known. Monika? Cupcakes okay?"
 
-    m "If they're from you, Absolutely! How many were you thinking?"
+show monika om at
+    mIf they're from you, Absolutely! How many were you thinking?"
 
     n "Hmm, probably a hundred or so? We may need something more than that though."
 
-    m "Would you need any help with that?"
+show monika om at
+    mWould you need any help with that?"
 
     n "I never NEED help, but an extra pair of hands would make it faster and easier."
 
@@ -902,7 +988,8 @@
 
     n "Eh, it's better than nothing. Saturday's okay with me."
 
-    m "Great! The last thing now is decorations. Sayori, I know this is right up your alley."
+show monika om at
+    mGreat! The last thing now is decorations. Sayori, I know this is right up your alley."
 
     s "I already have some of the posters sketched out! We just need to add color."
 
@@ -914,7 +1001,8 @@
 
     s "Oooo! That sounds cute! And banners would be great!"
 
-    m "Well, it sounds like we have our decor team."
+show monika om at
+    mWell, it sounds like we have our decor team."
 
     y "I am free all weekend, so any time is best."
 
@@ -922,7 +1010,8 @@
 
     y "Sounds good to me!"
 
-    m "Alright! So on the weekend, we have decorations handled by Sayori and Yuri on Saturday and if necessary Sunday, [player] and Natsuki handling the snacks on Saturday, and [player] and I getting the pamphlets and booklets Sunday."
+show monika om at
+    mAlright! So on the weekend, we have decorations handled by Sayori and Yuri on Saturday and if necessary Sunday, [player] and Natsuki handling the snacks on Saturday, and [player] and I getting the pamphlets and booklets Sunday."
 
     n "Sounds good to me."
 
@@ -930,9 +1019,11 @@
 
     s "We've got this!"
 
-    m "Now since this will be a crunch time setup, make sure you guys are here early on Monday to help setup. "
+show monika om at
+    mNow since this will be a crunch time setup, make sure you guys are here early on Monday to help setup. "
 
-    m "Sayori and Yuri will be in charge of that since they're doing the decorating."
+show monika om at
+    mSayori and Yuri will be in charge of that since they're doing the decorating."
 
     s "Y-yeah..."
 
@@ -940,13 +1031,16 @@
 
     s "Hehe-"
 
-    m "I honestly can't thank you all enough for your cooperation and enthusiasm. I'm certain that we can get this done without a hitch!"
+show monika om at
+    mI honestly can't thank you all enough for your cooperation and enthusiasm. I'm certain that we can get this done without a hitch!"
 
     "We all murmur in agreement and excitement."
 
-    m "Well, it's just about time to be dismissed. We all have each other's numbers, so make sure your partners know if anything changes. "
+show monika om at
+    mWell, it's just about time to be dismissed. We all have each other's numbers, so make sure your partners know if anything changes. "
 
-    m "And let the group know if there's any last minute needs."
+show monika om at
+    mAnd let the group know if there's any last minute needs."
 
     "As we disperse to gather our things, I head over to Natsuki to go over the prep for tomorrow."
 
@@ -1039,47 +1133,59 @@
 
     "Oh no."
 
-    m "Of course, Sayori. What's up?"
+show monika om at
+    mOf course, Sayori. What's up?"
 
     "I look around the room and realize [player] isn't around."
 
-    m "Did [player] leave already? I would have thought he would wait for you."
+show monika om at
+    mDid [player] leave already? I would have thought he would wait for you."
 
     s "I...told him to head home without me."
 
-    m "Oh. Are you, okay?"
+show monika om at
+    mOh. Are you, okay?"
 
     "Sayori forces a light smile as she nods her head."
 
     s "I'm fine. It's just...[player]..."
 
-    m "Did something happen between you two?"
+show monika om at
+    mDid something happen between you two?"
 
     s "It's not what happened between me and him. But him and...you."
 
     "I'm stunned by the question and begin having trouble articulating a response."
 
-    m "W-w-ww-ith me? Ummm...hmm...did...did he say something?"
+show monika om at
+    mW-w-ww-ith me? Ummm...hmm...did...did he say something?"
 
     s "Neither of you had to say anything. It's written on your faces."
 
-    m "Wait, are you..."
+show monika om at
+    mWait, are you..."
 
-    m "Hahaha...oh my... The rumors just won't stop will they. "
+show monika om at
+    mHahaha...oh my... The rumors just won't stop will they. "
 
-    m "Look. All me and [player] did was have lunch. "
+show monika om at
+    mLook. All me and [player] did was have lunch. "
 
-    m "I needed a quiet place to sit, he was a bit lost for a location due to how hectic everything's been, so I offered him to join me. That's it."
+show monika om at
+    mI needed a quiet place to sit, he was a bit lost for a location due to how hectic everything's been, so I offered him to join me. That's it."
 
     "Sayori stares at me as if she is trying to pick apart every word I said."
 
-    m "Plus, Natsuki is definitely blowing things out of proportion."
+show monika om at
+    mPlus, Natsuki is definitely blowing things out of proportion."
 
-    m "I know it's just to tease [player], but it's not fun being the collateral damage."
+show monika om at
+    mI know it's just to tease [player], but it's not fun being the collateral damage."
 
     s "Do you like him?"
 
-    m "Of...of course I do. He's a club member. I like you all."
+show monika om at
+    mOf...of course I do. He's a club member. I like you all."
 
     "Sayori steps a little closer and begins to lean in, staring deep into my eyes with a worried look."
 
@@ -1093,13 +1199,16 @@
 
     "She saw first hand how he was with the last relationship. I can understand her not wanting to lose her friend again."
 
-    m "I-if anything, [player] needs some time to heal. I know how serious he was with Elsea and that's not a situation someone just gets over like its nothing."
+show monika om at
+    mI-if anything, [player] needs some time to heal. I know how serious he was with Elsea and that's not a situation someone just gets over like its nothing."
 
-    m "It hasn't even been a month and...I don't want to interfere with his healing process."
+show monika om at
+    mIt hasn't even been a month and...I don't want to interfere with his healing process."
 
     s "Yeah. He did take that breakup hard."
 
-    m "Exactly."
+show monika om at
+    mExactly."
 
     s "But since he's been around you, he's...been getting better. You may be...what he...needs."
 
@@ -1125,11 +1234,14 @@
 
     "I've got to get these pamphlets finished, pick out my clothes for the interviews, go over my materials FOR the interviews, not to mention entrance exams, regular classes, AP classes, and-"
 
-    m "There's nothing to even worry about. I'm way too busy to even think about dating anyone. "
+show monika om at
+    mThere's nothing to even worry about. I'm way too busy to even think about dating anyone. "
 
-    m "I barely have enough time for myself. How can I make time for someone else? "
+show monika om at
+    mI barely have enough time for myself. How can I make time for someone else? "
 
-    m "It...just wouldn't be fair to him."
+show monika om at
+    mIt...just wouldn't be fair to him."
 
     s "You always do this. You pile on so much to do things for everyone else, you never make time for yourself."
 
@@ -1137,15 +1249,18 @@
 
     s "I know you let this opportunity slip before. Don't let it happen again."
 
-    m "I-I..."
+show monika om at
+    mI-I..."
 
     "I pull my hand from Sayori and grab my laptop and begin packing it."
 
-    m "I almost forgot I have to meet my parents soon. We have to focus on the festival and make sure everything gets done. Are you able to lock up?"
+show monika om at
+    mI almost forgot I have to meet my parents soon. We have to focus on the festival and make sure everything gets done. Are you able to lock up?"
 
     s "Yeah..."
 
-    m "Thanks, I'll see you Monday. Good luck with Yuri."
+show monika om at
+    mThanks, I'll see you Monday. Good luck with Yuri."
 
     "As I finish packing, I speed walk to the door."
 
@@ -1153,11 +1268,13 @@
 
     "I stop in my tracks. I can hear the pain in her voice. I take a deep breath, put on a smile, and face her."
 
-    m "Yes?"
+show monika om at
+    mYes?"
 
     s "Once the festival is done, you need to be honest with him. Not only him, but yourself."
 
-    m "Once the festival is over, I will consider it."
+show monika om at
+    mOnce the festival is over, I will consider it."
 
     s "Please do. One of us needs to be happy."
 
@@ -1165,14 +1282,20 @@
 
     "My shock is only broken by my phone going off in my pocket." #buzzing sound effect
 
-    m "S-sorry, Sayori. I have to go, bye!"
+show monika om at
+    mS-sorry, Sayori. I have to go, bye!"
     scene bg corridor
     "I rush out the door while answering my phone."
-    m "Hello? Yes, mom. I'm on my way now-"
-    m "I'm sure I have clothes that will-"
-    m "But, its not like-"
-    m "Yes. Yes ma'am. I'll be at the front gate then. "
-    m "Mmm hmmm. Yes. See you soon. Love you too."
+show monika om at
+    mHello? Yes, mom. I'm on my way now-"
+show monika om at
+    mI'm sure I have clothes that will-"
+show monika om at
+    mBut, its not like-"
+show monika om at
+    mYes. Yes ma'am. I'll be at the front gate then. "
+show monika om at
+    mMmm hmmm. Yes. See you soon. Love you too."
     "Sigh. Of course what I have isn't good enough. Story of my life."
     "--------[player] POV------------"
     scene bg store

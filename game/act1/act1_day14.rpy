@@ -9,7 +9,8 @@ label act1_day14:
     mc "Wait, I didn't bring them?"
     y "Do you have your poem?"
     mc "Wait..it's..somewhere..."
-    m "You're going to ruin this for the club!"
+show monika om at
+    mYou're going to ruin this for the club!"
     mc "I'm trying my best!"
     dokis "Don't let us down!"
     dokis "Don't let us down!"
@@ -64,7 +65,8 @@ label act1_day14:
     "Natsuki and Monika are placing table covers and battery operated candles on each of the desks while Yuri is adding some streamers on a blackboard near the front."
     n "Geez! Even when you're early you're late!"
     s "Sorry! I was so excited for today that I couldn't sleep! Then I uhh...didn't wanna wake up...heh heh."
-    m "Don't let Natsuki get at you, Sayori. She only showed up 5 minutes ago."
+show monika om at
+    mDon't let Natsuki get at you, Sayori. She only showed up 5 minutes ago."
     mc "And here I thought you were waiting for hours."
     n "I was just worried about the cupcakes! Speaking of which, bring them over here."
     "Natsuki guides us to a folding table draped with a cloth to place the cupcakes. She then opens each box inspecting the cupcakes."
@@ -86,20 +88,27 @@ label act1_day14:
     scene bg club_festival
     with wipeleft
     "As we are finishing the decorations, Monika calls us over."
-    m "Okay, everyone! Well, today's the day. It's been a challenge , but you all have worked so hard to make this event come together. "
-    m "The place looks great and I have absolute faith in your performances. We're scheduled to start in about half an hour, so for now, Sayori and I will be passing out handouts to promote the event more. "
-    m "We will want to be as friendly as possible, so don't be afraid to answer any questions anyone may have or strike up a conversation with anyone who comes in. "
-    m "Alright, are we all ready for this?"
+show monika om at
+    mOkay, everyone! Well, today's the day. It's been a challenge , but you all have worked so hard to make this event come together. "
+show monika om at
+    mThe place looks great and I have absolute faith in your performances. We're scheduled to start in about half an hour, so for now, Sayori and I will be passing out handouts to promote the event more. "
+show monika om at
+    mWe will want to be as friendly as possible, so don't be afraid to answer any questions anyone may have or strike up a conversation with anyone who comes in. "
+show monika om at
+    mAlright, are we all ready for this?"
     s "You can count on me!"
     y "I will do my best to be an exemplary representative of our club. As long as..."
     y "Uuuuuu...."
     n "As long as they're not a jerk, then we're good."
-    m "Geez, you two...how about you [player]?"
+show monika om at
+    mGeez, you two...how about you [player]?"
     mc "Back up Yuri, Muzzle Natsuki. Got it."
     n "You'll do what to Natsuki?"
-    m "Please be civil. I'm hoping I can trust you all without a chaperone."
+show monika om at
+    mPlease be civil. I'm hoping I can trust you all without a chaperone."
     n "We're fine! Just go. Get some butts in seats."
-    m "Alright, see you all soon."
+show monika om at
+    mAlright, see you all soon."
     s "This is so exciting, I can't wait!"
     "They both leave the clubroom as the rest of us look over our poems. "
     "As I'm rereading mine, I must have been mouthing it out loud because Natsuki chimes in."
@@ -128,12 +137,15 @@ label act1_day14:
     " I guess the crowd is getting to her already. Wait...is she even breathing?"
     "...."
     "...."
-    m "Okay, everyone!"
+show monika om at
+    mOkay, everyone!"
     y "*Exhale*."
     "Oh thank God!"
-    m "As many of you know, My name is Monika and-"
+show monika om at
+    mAs many of you know, My name is Monika and-"
     "The crowd roars with applause with a few guys whistling at her. She smiles at the applause while signaling them to wrap it up."
-    m "And I am the president of the Literature Club! "
+show monika om at
+    mAnd I am the president of the Literature Club! "
     "With me are my vice president Sayori, and our esteemed members: Yuri, Natsuki, and [player]. "
     "Here we engage in different forms of literary expression. "
     "To represent what we are all about, we will be performing poetry for you all. "
@@ -144,7 +156,8 @@ label act1_day14:
     "As always, her performance captures the attention of all in the room. "
     "The confidence and emotion presented leaves me in awe as I focus on every syllable punctuated perfectly. "
     "I'm broken out of my trance by the applause filling the room and Monika bowing."
-    m "Thank you, thank you. Up next, please give a round of applause to Sayori."
+show monika om at
+    mThank you, thank you. Up next, please give a round of applause to Sayori."
     "A modest applause comes from the crowd as Sayori prepares herself."
     s "*Exhale* Showtime!"
     "As she gets to the front of the room, there's a bit of chatter, but it's silenced as she clears her throat."
@@ -158,7 +171,8 @@ label act1_day14:
     "She sits back down with the rest of us as Monika goes up front."
     mc "Great job, Sayori!"
     s "Thanks! I just hope I was entertaining enough. I noticed a few weren't really paying attention. But I'm glad for the ones that did. And that's all that matters!"
-    m "-and as a courtesy, please keep your phones down while we are performing. Now, next up to perform is our own Natsuki. Come on up!"
+show monika om at
+    m-and as a courtesy, please keep your phones down while we are performing. Now, next up to perform is our own Natsuki. Come on up!"
     n "Guhhh...let's get this over with..."
     "She struts up to the front and introduces herself bluntly."
     n "I'm Natsuki. This is my poem. Enjoy."
@@ -172,7 +186,8 @@ label act1_day14:
     "The crowd begins to get into it as well with a few people clapping in with the beat. "
     "She even gained a hype man throwing in ad-libs after every other line. "
     "By the time she finishes, everyone loudly applauds her performance. As she trots back to her seat, she gives Sayori a high five."
-    m "Thank you Natsuki for such a lively performance. Up next, please welcome Yuri."
+show monika om at
+    mThank you Natsuki for such a lively performance. Up next, please welcome Yuri."
     "As the crowd applauds, Yuri is still sitting, staring forward completely frozen. "
     "Natsuki nudges her to get her attention and she slowly walks up. As she's passing me I whisper to her."
     mc "Psst. Remember. Don't look at the crowd, just read."
@@ -191,10 +206,12 @@ label act1_day14:
     "She quickly bows and trots back to her seat, completely red in the face and breathing heavily."
     n "Woah, girl! Didn't know you had it in you!"
     y "Yes...it was quite...exhilarating...in a way.."
-    m "Wow, we all felt that, didn't we? Now, last but not least, our final club member and performer, [player]!"
+show monika om at
+    mWow, we all felt that, didn't we? Now, last but not least, our final club member and performer, [player]!"
     "Okay. You got this"
     "I stand up and walk to the front, Monika whispers as she passes me."
-    m "You've got this. I believe in you."
+show monika om at
+    mYou've got this. I believe in you."
     "I nod as I reach the front."
     mc "Hello, everyone. My name is [player] and this is my-"
     qu "*cough* simp *cough*"
@@ -204,13 +221,15 @@ label act1_day14:
     "A small group begins laughing in the crowd. I look up at the group and can see the culprit. "
     "Kenji. "
     "As I'm about to say something, Monika swiftly comes to the front."
-    m "Sorry to interrupt [player], but if there's someone in the crowd who wants to come up and perform, we should give them the chance."
+show monika om at
+    mSorry to interrupt [player], but if there's someone in the crowd who wants to come up and perform, we should give them the chance."
     "The room is quiet as Kenji starts to slink down with a sly smile."
     mc "It's okay KENJI! If you want the stage, feel free!"
     "As people turn and look towards him, he begins to get flustered."
     k "W-what are you talkin- screw this lame crap."
     "He gets up in a hurry and walks out."
-    m "Sorry for that interruption. Please, start over [player]."
+show monika om at
+    mSorry for that interruption. Please, start over [player]."
     "I nod and begin again. It's a bit easier knowing that she and the others have my back. And the crowd seems so receptive now. As I look at them I can tell-"
     "...."
     "Her..."
@@ -240,8 +259,10 @@ label act1_day14:
     "I take a deep breath, look back at my page and finish my last lines. "
     "As I return to my seat to lackluster applause, I can't help but feel like a failure. "
     "I sit down with my face in my hands trying to drown out the embarrassment."
-    m "Thank you all for your attention. I hope this sparked an interest in literature amongst you. "
-    m "If so, feel free to talk to me or Sayori about becoming members. Have a wonderful festival everyone!"
+show monika om at
+    mThank you all for your attention. I hope this sparked an interest in literature amongst you. "
+show monika om at
+    mIf so, feel free to talk to me or Sayori about becoming members. Have a wonderful festival everyone!"
     "As I hear everyone walk out, I stay frozen and reclusive. "
     "I can hear the others trying to talk to me, but it's drowned out by the thought of Elsea. "
     "She was laughing. She just walked out. She...didn't care..."
@@ -255,50 +276,68 @@ label act1_day14:
     "I've already ruined my club's event with my stupid emotions. I don't need to ruin everyone else's."
     mc "You fucking screwup. Ruined everything. Why try? It's...no..."
     "As I begin to tear up, I hear the door open. I stay silent and continue to look forward. As the footsteps come closer, I'm expecting a teacher to intervene."
-    m "[player]? It's...okay"
+show monika om at
+    m[player]? It's...okay"
     "The fact that it's her seems to sting even more. The work she's put in, the faith she had in me, the encouragement."
     "And I just stood there and wasted it"
     mc "No...it's not. I'm sorry for being a failure."
-    m "You are not a failure, you were-"
+show monika om at
+    mYou are not a failure, you were-"
     mc "The only one that couldn't get through their poem. Yuri was scared stiff yet she gave it her all. Me? I crumble at the first sight of..."
-    m "I...was hoping you wouldn't see her when performing. If I had known, I would have-"
+show monika om at
+    mI...was hoping you wouldn't see her when performing. If I had known, I would have-"
     mc "It's not on you. It's me. "
     mc "It's always me. I have...so far to go."
     "I feel Monika's hand on my shoulder. I turn around and see that her eyes are almost as teary as mine. I try to force a smile towards her."
     mc "I am sooo sorry...I-I-"
     "She places her hand on my cheek to wipe my tears."
-    m "You have nothing to apologize for. Your emotions are valid and more important than a silly little festival."
+show monika om at
+    mYou have nothing to apologize for. Your emotions are valid and more important than a silly little festival."
     "I break down and hug her. It catches her off guard, but she soon returns the gesture."
     mc "Thank you, Monika. Thank you for your kindness, your patience, your understanding...just..."
     "I begin to reflect on all of our interactions. At no point have I felt that she was doing anything out of pity, but of pure concern and care. "
     "I take a deep breath as I pull away and stare her into her eyes."
     mc "Thank you for being a genuine friend."
-    m "It's...the least I could do...seeing what you've done. You've helped me in ways you couldn't imagine. "
-    m "I just wish I could have done more to make this easier for you."
+show monika om at
+    mIt's...the least I could do...seeing what you've done. You've helped me in ways you couldn't imagine. "
+show monika om at
+    mI just wish I could have done more to make this easier for you."
     mc "Being here with me is more than enough."
     "Monika begins to blush at that statement."
     mc "I...just wished I could have done better."
-    m "It's okay, trust me. I'll admit, it was a bit shaky, but if anything, it played to the strength of your poem. "
-    m "You showed your emotions through the words and the performance."
+show monika om at
+    mIt's okay, trust me. I'll admit, it was a bit shaky, but if anything, it played to the strength of your poem. "
+show monika om at
+    mYou showed your emotions through the words and the performance."
     mc "...Yeah..."
-    m "Hey. It's one thing to write your emotions down and share it on paper. It's another thing to not only share them out loud, but in front of the person who caused those emotions to surface. "
-    m "You are stronger than you give yourself credit for."
+show monika om at
+    mHey. It's one thing to write your emotions down and share it on paper. It's another thing to not only share them out loud, but in front of the person who caused those emotions to surface. "
+show monika om at
+    mYou are stronger than you give yourself credit for."
     mc "Sitting here crying over it doesn't make me feel strong."
-    m "But you're still here. Still willing to talk, still willing to try. "
-    m "Time heals all wounds. I'm glad to be a bandage for your recovery."
+show monika om at
+    mBut you're still here. Still willing to talk, still willing to try. "
+show monika om at
+    mTime heals all wounds. I'm glad to be a bandage for your recovery."
     "I look at Monika and our eyes are locked for what seems like an eternity. "
     "We are snapped back to reality after Monika's phone is ringing."
     "Monika steps back from me wiping her eyes. "
     "She looks at the caller id and then clears her throat and answers, but is immediately bombarded by a frantic Sayori"
-    m "It's okay, Sayori. I found him. I'm with him right now. "
-    m "Uh huh. Yes. Let Natsuki know she can stop looking and enjoy herself for a while. I'll be back shortly. "
-    m "Yes. Yes, I'll ask."
-    m "Sayori said she can walk you home if you need the company."
+show monika om at
+    mIt's okay, Sayori. I found him. I'm with him right now. "
+show monika om at
+    mUh huh. Yes. Let Natsuki know she can stop looking and enjoy herself for a while. I'll be back shortly. "
+show monika om at
+    mYes. Yes, I'll ask."
+show monika om at
+    mSayori said she can walk you home if you need the company."
     mc "I...will be alright. I don't think being alone will do me any good right now. If it's okay with you all, I don't mind staying."
     "Monika smiles softly as she relays the message back to Sayori."
-    m "He said he'll be okay. We'll be down soon."
+show monika om at
+    mHe said he'll be okay. We'll be down soon."
     "She puts her phone back in her pocket and holds her hand out to me."
-    m "You ready to go back? If you need some more time, I can wait inside for you."
+show monika om at
+    mYou ready to go back? If you need some more time, I can wait inside for you."
     "My face starts to become a bit red as I grab her hand. It's a bit different this time though. It's less of a handshake and more of a..."
     mc "Uh...yeah! Let's head out. Don't wanna make them worry!"
     "I walk in front of Monika to get the door for her. As she curtsy and walks past me, my heart begins to flutter a bit. "
@@ -315,7 +354,8 @@ label act1_day14:
     y "Oh. Uhh..."
     mc "It's okay Yuri. Don't stress about it. I'm just disappointed I ruined the festival for everyone."
     s "You didn't ruin anything! You went up there and did your best. That's all that matters."
-    m "Sayori's right. This event was about us showing what this club is made of. And each and every one of you showed what we have to offer."
+show monika om at
+    mSayori's right. This event was about us showing what this club is made of. And each and every one of you showed what we have to offer."
     n "I'll assume you still mean that now that I'm here."
     "Natsuki walks in and stands next to me."
     n "Sorry about Kenji, dude. I swear that little-"
@@ -338,24 +378,30 @@ label act1_day14:
     s "Hey! I wouldn't be able to do that!"
     mc "Don't sell yourself short Sayori. I believe in you."
     s "I-!...Hrrmmmm.....Meanies."
-    m "That's actually a good idea, Natsuki. Yuri, feel free to enjoy yourself as well."
+show monika om at
+    mThat's actually a good idea, Natsuki. Yuri, feel free to enjoy yourself as well."
     y "Umm...I am quite content to remain here for the duration of the festival. I can use the extra time to read."
     s "Nonsense. Your eyes need a break. If it's too much for you alone, you can hang out with me!"
     n "Heck, we three can all go and leave these two wanderers to hold down the fort. Not like we had anyone coming by anyway."
     "Natsuki face turns white as she realizes what she said. "
     "She looks towards the others and realizes that she slightly brought down the mood."
     n "I-I didn't mean it like that. It's just this school's too stupid to-"
-    m "It's okay, Natsuki. Really. You three go ahead. Me and [player] will tidy up while we keep an eye out."
+show monika om at
+    mIt's okay, Natsuki. Really. You three go ahead. Me and [player] will tidy up while we keep an eye out."
     s "Okay. We can be back in an hour to give you some help. Okay?"
-    m "Sure. Have fun."
+show monika om at
+    mSure. Have fun."
     "As they leave, Monika sits down at a desk and rests her cheek on her hand. I sit next to her, not knowing what to say at a moment like this."
-    m "Heh, what a mess."
+show monika om at
+    mHeh, what a mess."
     mc "I'm...sorry. I hope my performance isn't what turned people away from joining."
-    m "Huh? Believe me, your not to blame for anything."
+show monika om at
+    mHuh? Believe me, your not to blame for anything."
     mc "Well then, what's going on? Is it something I can help with?"
     "Monika glances at me with an inquisitive face as if we are both talking about two separate things. "
     "She then points to the front of the class."
-    m "I...was talking about the literal mess."
+show monika om at
+    mI...was talking about the literal mess."
     mc "Ah. Well, since we're waiting for visitors anyway..."
     "I get up and start pickup up the cupcake wrappers and discarded handouts."
     "It kind of hurts seeing the work I put in being disregarded this way. I can't imagine how bad Monika feels. "
@@ -365,31 +411,45 @@ label act1_day14:
     "While there is quite the ruckus around us, nothing seems to be coming from our area. "
     "We see people pass and a few even wave, but no one comes in."
     "Monika lowers her head onto the table and groans."
-    m "What am I doing?"
+show monika om at
+    mWhat am I doing?"
     mc "You...okay?"
-    m "I just feel like..."
+show monika om at
+    mI just feel like..."
     "Monika glances over at me. Her worried face soon turns to a bit of a smile. She then pulls out her phone and starts dialing."
-    m "Hey Sayori. When you guys get back, just take down the decorations and enjoy the rest of the festival. "
-    m "Yeah. No one...I'm sure. Okay. See you around."
-    m "Right. Okay, [player]. You're free to go."
+show monika om at
+    mHey Sayori. When you guys get back, just take down the decorations and enjoy the rest of the festival. "
+show monika om at
+    mYeah. No one...I'm sure. Okay. See you around."
+show monika om at
+    mRight. Okay, [player]. You're free to go."
     mc "So, no checking for any looky looks?"
-    m "If they were interested, they would have been here by now. "
-    m "There's still some handouts here. We can just leave them outside the door."
+show monika om at
+    mIf they were interested, they would have been here by now. "
+show monika om at
+    mThere's still some handouts here. We can just leave them outside the door."
     mc "Are you sure? I kinda feel bad. I mean, all this work and no new members."
-    m "*Sigh*...I know. But I don't want to see this as a failure. "
-    m "I'm choosing to see this as an affirmation that you guys were right. "
-    m "Our club is perfect the way it is now. I'd rather bask in making new memories to cherish forever over sulking about the club's member count."
+show monika om at
+    m*Sigh*...I know. But I don't want to see this as a failure. "
+show monika om at
+    mI'm choosing to see this as an affirmation that you guys were right. "
+show monika om at
+    mOur club is perfect the way it is now. I'd rather bask in making new memories to cherish forever over sulking about the club's member count."
     "With both of us here without anything else to do, I figure now's as good a time as any to try and hang out together."
     mc "So...you have any other duties from any other clubs?"
-    m "Hmm? Oh. No. I'm actually quite surprised my phone isn't blowing up with last minute favor requests."
+show monika om at
+    mHmm? Oh. No. I'm actually quite surprised my phone isn't blowing up with last minute favor requests."
     mc "Well, if you want, we can...you know. Go...together?"
     "Monika's face gets red as she stands in slight shock before putting on a coy smile."
-    m "My, [player], you wouldn't be asking me out on a-"
+show monika om at
+    mMy, [player], you wouldn't be asking me out on a-"
     "She stops in her tracks as she rethinks her usual teasing."
-    m "...f-friendly outing?"
+show monika om at
+    m...f-friendly outing?"
     mc "As long as you're okay with that label. Just so I can make sure to correct any..misconceptions."
     "Monika thinks about it for a moment before smiling back with a hand out for a handshake."
-    m "Friendly outing it is."
+show monika om at
+    mFriendly outing it is."
     "I shake her hand and nod back. "
     "As we look at each other, we both get lost staring for a bit. "
     "While we would usually look away, it's less uncomfortable this ti-"
@@ -397,19 +457,23 @@ label act1_day14:
     "Yuri walks in and sees us holding hands as we both stare back at her. "
     "She looks down at our hands and we follow suit. "
     "We immediately release each other's hands and both get redder."
-    m "Oh! Yuri! Are you all back?"
+show monika om at
+    mOh! Yuri! Are you all back?"
     y "Uhh...nnoo. I just...came back for my bag. The others are still..."
     "Yuri swiftly walks over to grab her bag and walks towards the door."
     y "C-carry on!"
     "The door shuts in a rush and we can hear her footsteps speed off."
     mc "Do you think she will...you know. Because the other will definitely make a thing out of it."
-    m "Well...that's a problem for Tuesday Monika. Right now, it's time to focus on Festival Monika!"
+show monika om at
+    mWell...that's a problem for Tuesday Monika. Right now, it's time to focus on Festival Monika!"
     mc "Right! Let's see what's out there!"
     "As we approach the festivities, we take in the sheer amount of stands available."
     mc "Wow! This place looks like a legit fair!"
-    m "Yeah, everyone went all out this year."
+show monika om at
+    mYeah, everyone went all out this year."
     mc "So, what do you wanna do first?"
-    m "Hmmm...that looks like it can be fun."
+show monika om at
+    mHmmm...that looks like it can be fun."
     "She points to a dunk tank with teachers sitting on the top. "
     "As we approach, I recognized one of the teachers as Mr. Awaga."
     a "Hey! [player]! Get in this line!"
@@ -428,60 +492,75 @@ label act1_day14:
     mc "Alright. You asked for it!"
     "I throw my second ball and it hits the edge of the target, but not enough to trigger the seat."
     a "I'd give that throw a solid C-!"
-    m "Is that an improvement or an insult?"
+show monika om at
+    mIs that an improvement or an insult?"
     a "For [player]? That's quite-"
     "CLONCK!!" #[MEtal Banging Sound]"
     "My third throw was a bullseye, dunking Mr. Agawa."
-    m "Ooh! Nice one!"
+show monika om at
+    mOoh! Nice one!"
     "As he comes back up from the water, he wipes his face and gives a big grin."
     a "I see your lady friend gave quite the inspiration. Now if you can keep that up in class..."
     "I look towards Monika and she is just smiling at the notion."
     mc "You got it, sir. Stay dry."
     a "We'll see. Oh, and don't forget your roadmap tomorrow."
     "As we walk away from the dunk tank, Monika begins to pry."
-    m "So, what was that about the roadmap?"
+show monika om at
+    mSo, what was that about the roadmap?"
     mc "Oh. The post school goals we have. I've been kinda working on it lately."
-    m "Huh. It's funny. I think I had mine filled out my freshman year."
+show monika om at
+    mHuh. It's funny. I think I had mine filled out my freshman year."
     mc "Knowing you, I'm surprised it was that late."
     "Monika playfully pushes me."
-    m "So, what is your goal?"
+show monika om at
+    mSo, what is your goal?"
     mc "Honestly? I don't know. So because of that, I just chose being a writer."
-    m "A writer, huh? And what brought this on?"
+show monika om at
+    mA writer, huh? And what brought this on?"
     mc "Yeah, yeah. Another thing you've helped with."
-    m "Glad to see the club is a good influence on you."
+show monika om at
+    mGlad to see the club is a good influence on you."
     mc "It...really is. I mean, honestly, I am just using it to fill the roadmap out with something I can feasibly do. But, thinking about it...ehh..."
-    m "And that's okay. You can be uncertain. It's natural."
+show monika om at
+    mAnd that's okay. You can be uncertain. It's natural."
     mc "...Is there anything you're uncertain of?"
     "Monika stops walking. I look back at her thinking I crossed the line with that question only to find her staring at...Sayori?"
     s "Hey! Guys! You're here!"
     "Sayori runs towards us with her arms full of food."
     mc "Hey! Where's Natsuki and Yuri?"
     s "Natsuki broke away with some of her class friends after the uh...incident."
-    m "Figures. And Yuri didn't meet back up with you two? "
-    m "We ran into her while we were leaving."
+show monika om at
+    mFigures. And Yuri didn't meet back up with you two? "
+show monika om at
+    mWe ran into her while we were leaving."
     s "Hmm? I thought she stayed in the club room. I think the crowds were a bit much for her."
     mc "I can see that. She's probably nose deep in her latest novel. "
     mc "And I see you found the food stands. Trying one of everything?"
     s "For your information, I was taking some to Yuri while we finished taking down the decorations."
-    m "I'm sure she'll appreciate the sentiment."
+show monika om at
+    mI'm sure she'll appreciate the sentiment."
     mc "When you're done, let us know and we can wait for you."
     s "Naah. I don't wanna feel like a third wheel. I'll just..."
     "Sayori begins to run off to the school."
     s "Leave you two on your date! Byeeee~"
     "I look at Monika and she looks back at me. We both shake our heads."
     mc "Damn that Sayori..."
-    m "It's okay. I already expected her to call this a date."
+show monika om at
+    mIt's okay. I already expected her to call this a date."
     mc "Huh? Oh. I meant her with the food. Now I'm kinda hungry."
-    m "Oh, uhh heh. Yeah. Let's see what-"
+show monika om at
+    mOh, uhh heh. Yeah. Let's see what-"
     "*POP* [Balloon Pop Sound]"
     "We're caught off guard by a loud sound from an attraction we were passing by. "
     "It's a dart game where the goal is to pop the balloons. "
     "I see there isn't a line and it looks pretty straightforward."
     mc "You wanna try this while we're here?"
-    m "If you're up for it."
+show monika om at
+    mIf you're up for it."
     mc "I'm so up for it, I'm down."
     "Monika rolls her eyes as she chuckles."
-    m "Only you..."
+show monika om at
+    mOnly you..."
     st "Alright folks! 5 darts per try! 3 pops get a small prize, 4 pops for the mid, and 5 gets a choice of big win prizes! "
     st "But that's not all! We got 4 balloons left with the grand prize ticket hidden! Pop it and get the grand prize!"
     "I look over the prizes and they're just as you would expect. "
@@ -493,7 +572,8 @@ label act1_day14:
     mc "Hey buddy, two tries here."
     "I pay the attendant and give 5 of the darts to Monika."
     mc "You wanna go first?"
-    m "After you."
+show monika om at
+    mAfter you."
     mc "Alright."
     "I throw my darts and pop 3 of the 5."
     st "Alright, small winner. hurry up and pick."
@@ -506,12 +586,14 @@ label act1_day14:
     "He looks over towards me with a condescending grin."
     st "Tough luck, buddy. Would have been a good date win."
     "Monika leans in to whisper in my ear."
-    m "Well, I guess it's good this isn't a date then."
+show monika om at
+    mWell, I guess it's good this isn't a date then."
     "She giggles in the bear as the student lightly chuckles."
     "[player]:...I mean...I did buy the darts so...."
     st "Oh, don't forget your choice of regular prize as well."
     "Monika looks over the prizes. She grabs one of the food stand vouchers from the stack."
-    m "We were on our way to get some food, so this will come in handy."
+show monika om at
+    mWe were on our way to get some food, so this will come in handy."
     st "Sure you don't wanna try again and beat your girl, buddy."
     "I look towards Monika, who is just trying her darndest to look as adorable as possible cuddling the plushie."
     mc "I'm alright."
@@ -519,21 +601,27 @@ label act1_day14:
     "Looking at the food voucher Monika got, it looks like it's only for sophomore run stands. "
     "As we check the choices, the abundance of meat based stands make the option choices quite slim."
     mc "Geez. Is someone's parents a butcher or something?"
-    m "It's alright. I know vegetables aren't much of a big seller. Despite my personal tastes, you don't win crowds with salad."
+show monika om at
+    mIt's alright. I know vegetables aren't much of a big seller. Despite my personal tastes, you don't win crowds with salad."
     mc "Hey! What about this!"
     "Monika looks at where I was pointing and her face gets a bit flushed."
     mc "What, you never had an elephant ear?"
-    m "Uhh...that seems a bit of an exotic taste..."
+show monika om at
+    mUhh...that seems a bit of an exotic taste..."
     mc "Don't worry. It's just a name. It's actually just fried dough with sugar on it. It's a festival staple. You've got to try it!"
-    m "Well, if you're familiar with it, I'll give it a try."
+show monika om at
+    mWell, if you're familiar with it, I'll give it a try."
     "Monika hands me her voucher as we stand in line. "
     "As some of the other customers walk past with their orders, Monika takes a sniff."
-    m "Mmmm...That smells heavenly. But..."
+show monika om at
+    mMmmm...That smells heavenly. But..."
     mc "But what?"
-    m "If you don't mind, can we just split one? I don't think I can eat a whole one."
+show monika om at
+    mIf you don't mind, can we just split one? I don't think I can eat a whole one."
     mc "Oh. Yeah. No problem. These things are massively Sweet. Good to the taste, bad to your health. "
     mc "Sayori's actually the only one I can think of who has eaten a full one of these."
-    m "Why am I not surprised."
+show monika om at
+    mWhy am I not surprised."
     "As we reach the front, I trade the voucher for one elephant ear. "
     "I tear off a piece and start chewing and the flavor hits me right in the nostalgia."
     mc "Man, it's been ages since I've tasted this!"
@@ -542,17 +630,23 @@ label act1_day14:
     "We both stop in our tracks. Monika looks down at the piece of dough still hanging out of her mouth. "
     "She then slowly turns red as she looks towards me. I soon adopt the same shade as her."
     mc "I-I'm sorry! Your hands were full and uh.."
-    m "It's-it's okay. I didn't think anything of it it's just-"
+show monika om at
+    mIt's-it's okay. I didn't think anything of it it's just-"
     mc "I was helping you."
-    m "Yeah! Friendly helping hand!"
+show monika om at
+    mYeah! Friendly helping hand!"
     mc "You don't wanna get your bear dirty!"
-    m "Right! Right. Yeah..."
+show monika om at
+    mRight! Right. Yeah..."
     mc "So...uh...is it okay to..."
-    m "Ummhmm. Don't worry I would do the same for you."
+show monika om at
+    mUmmhmm. Don't worry I would do the same for you."
     "..."
-    m "-RI!! I would do the same for Yuri! You know, if I were you and she was me. Cus that's what friends do!"
+show monika om at
+    m-RI!! I would do the same for Yuri! You know, if I were you and she was me. Cus that's what friends do!"
     mc "Ha ha..right! Yeah. Totally."
-    m "So..,uhh..,that's really good and I would like some more. If you don't mind."
+show monika om at
+    mSo..,uhh..,that's really good and I would like some more. If you don't mind."
     mc "Uhh, yeah. Of course."
     "We continue through the place as I occasionally feed her pieces of elephant ear. "
     "While she always has a slightly embarrassed look on her face as I hold it up to her mouth, it's quickly replaced with a joyful smile as she chews."
@@ -567,7 +661,8 @@ label act1_day14:
     st "Heh heh...WAY out of your league."
     mc "H-hey!"
     st "Don't worry, it'll be quick. If you need the nail in the coffin, this can be it, sister."
-    m "Now I don't- I mean I-ehhhh..."
+show monika om at
+    mNow I don't- I mean I-ehhhh..."
     "She walks closer to us and begins to speak low to us."
     st "Alright, look. My class is giving a prize to the most results. You guys can bomb it for all I care, I just need to catch up."
     "Me and Monika look at each other before being dragged by her into the tent. Inside is a table with two tablets on opposite sides of the table. "
@@ -580,7 +675,8 @@ label act1_day14:
     mc "Wait, what? Gooey, ceremony, republic- hey!"
     "The choices go away in a flash and another image shows up quickly and then disappears, leaving completely different options. "
     "I look up to Monika and she is just as confused as I am."
-    m "I think I- wait! Can I-"
+show monika om at
+    mI think I- wait! Can I-"
     st "No take backs! All answers final!"
     "Realizing the insanity of the situation I shrug and start spamming the first option. "
     "It seems like Monika had the same idea and she follows suit. Soon the screen has a palm print on it"
@@ -605,37 +701,48 @@ label act1_day14:
     "She holds her hand out to me and I just stare at it. I give her a low five."
     mc "Here's a tip: don't quit your day job."
     st "I see you're not with him for the jokes."
-    m "Oh, he has some good qualities. We all need our faults."
+show monika om at
+    mOh, he has some good qualities. We all need our faults."
     mc "Wait, so my sense of humor is a fault?"
-    m "Well..."
+show monika om at
+    mWell..."
     "Monika begins walking out the tent without answering the question, leading me to follow her."
     st "Have fun, love birds!"
-    m "Well, that was an experience."
+show monika om at
+    mWell, that was an experience."
     mc "Yeah. I highly doubt the accuracy of that. I mean, we're not even dating."
-    m "I can understand the confusion. The more that I think about it, the more this is starting to look like a date."
+show monika om at
+    mI can understand the confusion. The more that I think about it, the more this is starting to look like a date."
     mc "Do...you want to consider this a date?"
     "I glance at Monika and she is looking down to the ground with a slight smile as her face gets red."
-    m "While I'm not one to follow peer pressure, I-"
+show monika om at
+    mWhile I'm not one to follow peer pressure, I-"
     qu "Monika! Thank god I ran into you!"
     "We both look up and see a frantic girl approaching."
-    m "K-Kazumi? What's wrong?"
+show monika om at
+    mK-Kazumi? What's wrong?"
     "Kazumi: Quick, can you step in as our debate moderator? Ryukia had to drop out at the last minute."
-    m "Uh..I don't know if I can-"
+show monika om at
+    mUh..I don't know if I can-"
     "Kazumi; It's nothing fancy. We just need someone who knows the rules. Everyone else is busy with their class events or stands."
     "Monika looks towards me with a sad face. Kazumi looks towards me as well and gasps."
     "Kazumi: S-sorry. I didn't mean to interrupt your date."
     "Monika gets surprised and red."
     "This really does keep happening doesn't it? If I'm being honest, I don't really mind calling it a date. "
     "And by Monika's demeanor...I think she might actually prefer it."
-    m "It's...not a-"
+show monika om at
+    mIt's...not a-"
     mc "It's not a big deal. You can go ahead and help them out. I'll be fine."
-    m "You...you sure? It's okay that we-"
+show monika om at
+    mYou...you sure? It's okay that we-"
     "I walk forward and surprise her with a hug while also taking hold of the bear."
     mc "Heh...I can 'bear'ly hug you like this."
     "Monika leans her head on my head."
-    m "Hee hee...you dork."
+show monika om at
+    mHee hee...you dork."
     mc "I can put this fella back in the clubroom for when you're done. I'll let Sayori know what's up."
-    m "Yeah. Okay. Thanks. I...really did have a nice time."
+show monika om at
+    mYeah. Okay. Thanks. I...really did have a nice time."
     mc "Me too. Looking forward to doing this again."
     "Kazumi: Alright, then. Come on! We're running short on time!"
     "Kazumi begins dragging Monika off. Monika waves to me and I use the bear's hand to wave back. "

@@ -2,9 +2,12 @@
     scene bg black
     "Sunday"
     scene bg black
-    m "Hey [player]! Thanks for having me over."
-    m "It's nice having just the two of us here...alone..."
-    m "This IS what you wanted, right? To be alone with me?"
+show monika om at
+    mHey [player]! Thanks for having me over."
+show monika om at
+    mIt's nice having just the two of us here...alone..."
+show monika om at
+    mThis IS what you wanted, right? To be alone with me?"
     n "Or was it me?"
     s "Or me?"
     y "Or me?"
@@ -62,17 +65,22 @@
     mc "I DIDN'T SEND HER MY ADDRESS DID I?"
     "Crap crap crap! I call Monika, hoping to catch her in time to apologize."
     "*riing* *riing*"
-    m "Hello?"
+show monika om at
+    mHello?"
     mc "Monika! Hey, [player]. Sorry, I just realized, I never gave you my address. "
     mc "Figured you may have been waiting for that looking at the time. I can send it know if that oka-"
-    m "Oh, no worries. I know where you live."
+show monika om at
+    mOh, no worries. I know where you live."
     "..."
     mc "...What."
-    m "Hee hee. sorry, I just realized how creepy that sounded. I've been to Sayori's house before, so I know my way."
+show monika om at
+    mHee hee. sorry, I just realized how creepy that sounded. I've been to Sayori's house before, so I know my way."
     mc "Oh. Yeah. That...makes sense."
-    m "I was about to be on time until I realized I forgot my laptop charger, so I had to double back to get it. I'm about 5 minutes out. Sorry to make you worry."
+show monika om at
+    mI was about to be on time until I realized I forgot my laptop charger, so I had to double back to get it. I'm about 5 minutes out. Sorry to make you worry."
     mc "Oh, it's no biggie. Yeah. See you soon."
-    m "See you soon~"
+show monika om at
+    mSee you soon~"
     "As I hang up, I expect to be calming down, but the anxiety keeps building. "
     "It's not like I haven't had girls over. It's just...none like THE Monika. "
     "The class star. "
@@ -84,12 +92,14 @@
     "You got this."
     scene bg front_door_morning
     "I open the door to see Monika looking at the address and her phone."
-    m "Oh, good. I thought I went to the wrong side of Sayori for a second."
+show monika om at
+    mOh, good. I thought I went to the wrong side of Sayori for a second."
     "I stand there and slightly gawk at Monika's outfit. "
     "If this is her casual, then her formal attire must be top notch."
     mc "Ah...yeah! Hi! Umm...come in."
     "I hold my hand out to guide her way like I'm some sort of butler as she walks in giggling."
-    m "Well, I see you're quite the host."
+show monika om at
+    mWell, I see you're quite the host."
     mc "Oh, uh. Thanks."
     scene bg living_room_morning
     "Monika walks into the living room to sit, looking around taking everything in."
@@ -99,54 +109,71 @@
     "..."
     "..."
     "DAMMIT! I can't remember since I had to move stuff for the cupcakes! Maybe I can-"
-    m "I've never had it, but I can try it since you're so persistent about it."
+show monika om at
+    mI've never had it, but I can try it since you're so persistent about it."
     mc "... Wha?"
-    m "The 'Aaaaaa'. I can try that if you don't mind."
+show monika om at
+    mThe 'Aaaaaa'. I can try that if you don't mind."
     "I stare at Monika in confusion until she starts giggling. "
     "Then it hits me that I stalled on the word 'a' while stuck in thought."
     "Gah!!! I'm such a fricking goober!"
     mc "Eh heh. Good one. I kinda had a brain fart trying to remember what I actually had. "
     mc "All that's in my memory is the cupcakes."
-    m "Oh yeah! Natsuki told me you two made good work with those. "
-    m "She even had a compliment or two about your part."
+show monika om at
+    mOh yeah! Natsuki told me you two made good work with those. "
+show monika om at
+    mShe even had a compliment or two about your part."
     mc "Really? Huh. I'm surprised she said something good about me."
-    m "Well, she did frame it as a compliment to herself. She basically compared it to training a dog."
+show monika om at
+    mWell, she did frame it as a compliment to herself. She basically compared it to training a dog."
     mc "That's...not surprising."
-    m "Do you mind if I take a look at the cupcakes?"
+show monika om at
+    mDo you mind if I take a look at the cupcakes?"
     mc "Depends. Are you sure you're not working for Sayori?"
-    m "Hee hee. I promise there will be no heist of baked goods."
+show monika om at
+    mHee hee. I promise there will be no heist of baked goods."
     mc "In that case, by all means."
     "Monika gets up and opens the fridge."
-    m "You two did a wonderful job! These look delicious. Hmm..."
+show monika om at
+    mYou two did a wonderful job! These look delicious. Hmm..."
     "I lean over and see Monika trying to open one of the containers."
     mc "Uh, what are you doing?"
-    m "Just getting a closer look."
+show monika om at
+    mJust getting a closer look."
     mc "I mean, they all look the same. I just don't want any to get ruined."
-    m "I'll be as careful as possible. But if my finger just so happens to accidentally get frosting on it while inspecting..."
+show monika om at
+    mI'll be as careful as possible. But if my finger just so happens to accidentally get frosting on it while inspecting..."
     "Monika winks at me in her coy way that always gets me blushing. "
     "I start rubbing the back of my neck, unable to think of a response."
-    m "Hee hee, I was just teasing, [player]. I know Natsuki takes pride in her work and I wouldn't want to ruin anything for her."
+show monika om at
+    mHee hee, I was just teasing, [player]. I know Natsuki takes pride in her work and I wouldn't want to ruin anything for her."
     mc "Yeah. Of course. I-I knew that. Welp! We should probably get started."
     "I have no idea what's going on. How is she so calm in this situation? "
     "My nerves are all over the place, but she's just so natural..."
     "Right. Because it's just like I thought. To her, it's like a visit with any other friend. "
     "Like Natsuki, Sayori, and Yuri. No different."
-    m "So, do you have the printer down here somewhere or-"
+show monika om at
+    mSo, do you have the printer down here somewhere or-"
     mc "Oh. It's upstairs. I can bring it down here real quick. It's not that heavy."
-    m "Hmm. I'm surprised. Most other guys would jump at the chance of inviting me upstairs."
+show monika om at
+    mHmm. I'm surprised. Most other guys would jump at the chance of inviting me upstairs."
     "I freeze. Calm down. She's just teasing. "
     "Just like she said. Just pretend like it's Natsuki or Sayori."
     mc "I mean, If you wanna go upstairs, we can. Whatever makes you comfortable."
     "That catches Monika off guard as she begins to blush."
-    m "Umm. Down here is fine. Yup. Enough room here to work."
+show monika om at
+    mUmm. Down here is fine. Yup. Enough room here to work."
     "I flash a sly smile to her."
     mc "I was just teasing Monika. You really fluster easily."
     "Monika begins to pout and then softly smiles."
-    m "I'll admit, you got me. Fine. Let's call a truce on the teasing, okay?"
+show monika om at
+    mI'll admit, you got me. Fine. Let's call a truce on the teasing, okay?"
     mc "Deal."
-    m "Besides, I don't want to give you any ideas since we're all alone."
+show monika om at
+    mBesides, I don't want to give you any ideas since we're all alone."
     mc "What the- I thought you said-"
-    m "Starting now!"
+show monika om at
+    mStarting now!"
     "I open my mouth and just close it as Monika hums to herself looking around like she's completely innocent."
     "I head upstairs to go grab the printer while trying to keep my composure."
     #"[Office room]"
@@ -158,113 +185,156 @@
     "I arrive back in the living room to see Monika has already made a workspace and has her laptop out and ready." 
     "She moved the coffee table closer to the couch for easy reach."
     mc "I see you made yourself comfortable."
-    m "Oh, sorry. I figured I could at least get the area set up. "
-    m "Wow! That's the printer you had? That's larger than I thought."
+show monika om at
+    mOh, sorry. I figured I could at least get the area set up. "
+show monika om at
+    mWow! That's the printer you had? That's larger than I thought."
     mc "That's what sh-"
     "Nope!"
     mc "I mean, that's what aaa..."
     "Monika starts giggling."
-    m "It's okay. Those jokes don't phase me. I kinda set you up for that one."
+show monika om at
+    mIt's okay. Those jokes don't phase me. I kinda set you up for that one."
     mc "Heh heh...sorry."
-    m "Hey, you're at home. No need to feel uneasy. Relax."
+show monika om at
+    mHey, you're at home. No need to feel uneasy. Relax."
     mc "Sure, but, that's easier said than done when it's my club president here with me."
     "Monika frowns and looks down at her computer."
-    m "Club president. Right."
+show monika om at
+    mClub president. Right."
     "As I move to set up the printer, I look up at Monika and can tell she's acting a bit different now."
     mc "Uh, okay. I got everything set up. Mind if I get it connected to your computer."
-    m "Yeah. Here you go."
+show monika om at
+    mYeah. Here you go."
     "She hands me her laptop and I go through and install the printer."
     "When the test page comes out, I hand her back the laptop and she starts pulling up the pamphlets."
     "I lean over to take a peak as she's getting everything ready and she glances over at me."
-    m "You know, it's a kind of insubordination to shoulder surf your president."
+show monika om at
+    mYou know, it's a kind of insubordination to shoulder surf your president."
     mc "Huh?"
     "Where did this come from? Her response was so cold and direct that I'm taken back."
     mc "Sorry, I was just...sorry."
     "I scoot away to the far end of the couch."
-    m "If you were my friend, I wouldn't have minded. But as you said, I am just your class president."
+show monika om at
+    mIf you were my friend, I wouldn't have minded. But as you said, I am just your class president."
     mc "Wait...no Monika, I didn't mean it like-"
-    m "But you're acting like that. I can tell you're uncomfortable." 
-    m "I thought a few jokes here and there would help lighten the mood, but..."
+show monika om at
+    mBut you're acting like that. I can tell you're uncomfortable." 
+show monika om at
+    mI thought a few jokes here and there would help lighten the mood, but..."
     mc "I'm sorry. I do see you as a friend. A good friend."
     mc "It's just, a bit of a weird thing for me to still wrap my head around other people here with me who aren't my folks or Els-"
     "I freeze."
     "Monika chuckles."
-    m "Of course that's it. I'm...sorry. I was a bit selfish there and..I understand."
-    m "But I don't want you forcing anything with me. "
-    m "If me being here makes you uncomfortable then-"
+show monika om at
+    mOf course that's it. I'm...sorry. I was a bit selfish there and..I understand."
+show monika om at
+    mBut I don't want you forcing anything with me. "
+show monika om at
+    mIf me being here makes you uncomfortable then-"
     mc "No! It's not that. I do enjoy your company. It's just..."
-    m "It's...fine. Really. Let's just focus on the task at hand, okay?"
+show monika om at
+    mIt's...fine. Really. Let's just focus on the task at hand, okay?"
     mc "Yeah. Okay."
     "She continues to move around on her laptop as I sit then and watch her. She glances over at me and smiles."
-    m "I wouldn't mind a second pair of eyes on this before we print."
+show monika om at
+    mI wouldn't mind a second pair of eyes on this before we print."
     "She scoots towards me while turning the laptop in my direction. I scoot closer to take a look and go over what she has."
     mc "Wow. This is amazing! When did you find time to do this?"
-    m "It wasn't easy, but was definitely worth it. "
-    m "Any issues? Anything you notice that could be different or better?"
+show monika om at
+    mIt wasn't easy, but was definitely worth it. "
+show monika om at
+    mAny issues? Anything you notice that could be different or better?"
     mc "I've got nothing. You nailed it."
-    m "Glad you think so! And here...are the reading suggestions!"
+show monika om at
+    mGlad you think so! And here...are the reading suggestions!"
     "I look at it and just like the others, the layout looks masterful."
     mc "Great as well! I might need a copy of this for myself."
-    m "Before I print this one, did you have any suggestions? "
-    m "As you can see, we've also added some manga titles, so feel free to suggest some."
+show monika om at
+    mBefore I print this one, did you have any suggestions? "
+show monika om at
+    mAs you can see, we've also added some manga titles, so feel free to suggest some."
     mc "Oh, no. Thanks though. I don't think I have anything that matches what you guys already had."
     "Monika begins to frown again."
-    m "*Sigh* I was afraid you'd say something like that. "
-    m "You know, just because we were in the club longer, doesn't make you worse than us. Your opinions matter too."
+show monika om at
+    m*Sigh* I was afraid you'd say something like that. "
+show monika om at
+    mYou know, just because we were in the club longer, doesn't make you worse than us. Your opinions matter too."
     scene bg black
     "Elsea: ... Showing no thought of your own. What were you before me?"
     scene bg living_room
     mc "I...I'm okay with...what you already have. I haven't read anything lately, so I don't really have any suggestions to begin with."
     "Monika frowns at me as she takes the laptop back."
-    m "Okay...let's just see how these come out."
+show monika om at
+    mOkay...let's just see how these come out."
     "She prints a copy of each one and then folds them."
-    m "Huh. These should work just fine."
+show monika om at
+    mHuh. These should work just fine."
     mc "Yeah. They look great."
-    m "Okay, let's get started then."
+show monika om at
+    mOkay, let's get started then."
     "She begins printing the batches as I get up and prepare to grab the stack when it grows to a decent size."
     "As I sit down with a batch, I begin to fold them the way Monika did, taking my time to make sure the crease is in the right place. "
     "Monika sets her laptop down and begins to grab some to begin working on it. "
     "As she does, she begins humming to the beat of the printer."
     mc "Is that the same song as before?"
-    m "Hmm? Oh. Yeah. "
-    m "It's just weird how this printer is the sound I was looking for. "
-    m "Well, the rhythm at least."
-    m "I don't see myself making THAT kind of techno music."
+show monika om at
+    mHmm? Oh. Yeah. "
+show monika om at
+    mIt's just weird how this printer is the sound I was looking for. "
+show monika om at
+    mWell, the rhythm at least."
+show monika om at
+    mI don't see myself making THAT kind of techno music."
     mc "Heh. That's cool. Even in the mundane you find something worthy."
     "Monika begins to scowl at me."
     mc "Th-that wasn't about myself, promise!"
-    m "Okay..."
+show monika om at
+    mOkay..."
     mc "So, how has the song come along? Any progress?"
-    m "Heh. Sadly this is the most progress I was able to get this week. "
-    m "With the festival and all, it fell to the wayside."
+show monika om at
+    mHeh. Sadly this is the most progress I was able to get this week. "
+show monika om at
+    mWith the festival and all, it fell to the wayside."
     mc "Shame. From what I heard, I'll admit I liked it. Let me know when you finish it. I would love to listen to it."
     "Monika starts to blush a bit."
-    m "Sucking up to your president I see..."
+show monika om at
+    mSucking up to your president I see..."
     mc "No, just wanting to support a friend."
     "That makes Monika pause and slowly smile."
-    m "Well, I don't share my music with anyone. It is quite personal, you know."
+show monika om at
+    mWell, I don't share my music with anyone. It is quite personal, you know."
     "I look over to her and our eyes meet."
-    m "Good thing you make the cut."
+show monika om at
+    mGood thing you make the cut."
     "She winks at me. I smile back at her. "
     "As I start thinking about the song and what lyrics would go with it, I pause as the words from her lyric sheet I found come to mind. "
     "Now that I think of it, the cadence of the words kinda fit her humming. But the lyrics were so-"
     mc "Hey, Monika..."
-    m "Yes?"
+show monika om at
+    mYes?"
     mc "About your song...were the lyrics for them the ones I found."
-    m "Y-yeah. I'd say I'm surprised you pieced that together, but I've learned you're full of surprises at this point."
+show monika om at
+    mY-yeah. I'd say I'm surprised you pieced that together, but I've learned you're full of surprises at this point."
     mc "So were those thoughts...genuine? I'm kinda worried about you if they are."
-    m "Well, hmmm. How do I put this?"
+show monika om at
+    mWell, hmmm. How do I put this?"
     "She stops folding and sits back to think for a while."
-    m "Let's just say, I'll manage. "
-    m "While it was exaggerated for the sake of emotional potency, I'd be lying if I didn't say there was a kernel of truth."
+show monika om at
+    mLet's just say, I'll manage. "
+show monika om at
+    mWhile it was exaggerated for the sake of emotional potency, I'd be lying if I didn't say there was a kernel of truth."
     mc "How big is the kernel?"
     "I turn to her and can see she's getting into a deep headspace. I can't stand to see her like this."
     mc "Sorry. That's personal. I'll take your word that you'll manage."
-    m "It's...okay. I just don't want you worrying too much. You have enough to worry about as is."
+show monika om at
+    mIt's...okay. I just don't want you worrying too much. You have enough to worry about as is."
     "We both sit in an awkward silence. I really do want to open up to her, but with all that's going on, I'd hate to be a distraction."
-    m "Listen, [player]. About Friday. I want to-"
+show monika om at
+    mListen, [player]. About Friday. I want to-"
     mc "I know, and I'm sorry. I should've spoken up more to the rumors. I'm sure me rejecting them will get it to stop."
-    m "That's not what-"
+show monika om at
+    mThat's not what-"
     "*BEEP BEEP*" # [Beeping Sound]"
     "Monica: Huh? What happened?"
     "I walk over to the printer to check the display." 
@@ -272,17 +342,21 @@
     mc "It's okay. It just needs new ink. Just a moment."
     "I head upstairs to grab replacement cartridges for all of them just in case."
     "As I come back down, I see Monika on her phone texting."
-    m "Well, Sayori and Yuri are done with the decorations."
+show monika om at
+    mWell, Sayori and Yuri are done with the decorations."
     mc "Really? With them too, I'm surprised they came to a stopping point. "
     mc "I know how much of a runaway train Sayori can be when she sets her mind to it."
-    m "Yeah. She's really persistent like that..."
+show monika om at
+    mYeah. She's really persistent like that..."
     mc "Hey, can I ask you something?"
-    m "Sure. Go ahead."
+show monika om at
+    mSure. Go ahead."
     mc "I've been kinda...worried about Sayori. "
     mc "There are days where she seems a bit out of it. "
     mc "I'm no expert, but I'm not convinced that it is a normal 'womanly problem'"
     "Monika begins to look away and twiddle with her phone in her hand."
-    m "I'm sorry. It's not my place to say. I really hope she opens up to you on her own, it's just...the situation is delicate and pushing too much might not be the best for her."
+show monika om at
+    mI'm sorry. It's not my place to say. I really hope she opens up to you on her own, it's just...the situation is delicate and pushing too much might not be the best for her."
     mc "So it IS something. I was hoping I was being paranoid."
     "What could it be that would cause Sayori to keep it a secret from me. Is it...no. It can't be..."
     mc "Does her situation have anything to do with me? Was it something I did or didn't do?"
@@ -290,47 +364,64 @@
     "That seals it for me. "
     "It's me. "
     "I begin to pull out my phone, but Monika grabs my hand."
-    m "No! Don't! "
-    m "You confronting her right now would be the worst thing for her! It took too long for her to get this comfortable talking to me about it. I..."
+show monika om at
+    mNo! Don't! "
+show monika om at
+    mYou confronting her right now would be the worst thing for her! It took too long for her to get this comfortable talking to me about it. I..."
     "I begin to put my phone back as Monika begins to tear up."
-    m "I don't want her to shut herself off due to mistrust. If she feels like she can no longer tell me things, I fear..."
+show monika om at
+    mI don't want her to shut herself off due to mistrust. If she feels like she can no longer tell me things, I fear..."
     mc "Wait, is it that bad!?"
-    m "All I can say is...please keep an eye on her. Okay? "
-    m "I'm sure she'll open up to you soon. It's just that she's too worried about you and afraid she may put too much on you."
+show monika om at
+    mAll I can say is...please keep an eye on her. Okay? "
+show monika om at
+    mI'm sure she'll open up to you soon. It's just that she's too worried about you and afraid she may put too much on you."
     mc "I-...I can see that. Fine. I'll wait for her to come to me. "
     mc "She did do the same for me, so I owe her that at least."
-    m "Thank you. Don't worry. As long as we're there for her, I'm sure she'll see through this situation."
+show monika om at
+    mThank you. Don't worry. As long as we're there for her, I'm sure she'll see through this situation."
     mc "I...hope so. I'm...sorry for pressing you on it."
-    m "It's fine. Really. I'd be more concerned if you didn't care as much as you do."
+show monika om at
+    mIt's fine. Really. I'd be more concerned if you didn't care as much as you do."
     mc "And thank you. For taking care of Sayori all this time. You have no idea how much that means to me."
-    m "Trust me. I do."
+show monika om at
+    mTrust me. I do."
     "We both smile at each other as we continue working on the last of the handouts."
-    m "Alright! That looks like it's it. Thank you again for having me [player]. I can't imagine the headache this would have been doing at the library."
+show monika om at
+    mAlright! That looks like it's it. Thank you again for having me [player]. I can't imagine the headache this would have been doing at the library."
     mc "Anything I can do to help out, I'm there."
     "Monika then pulls out her phone to check the time."
-    m "Okay, I should be able to have a bit of time to relax before-"
+show monika om at
+    mOkay, I should be able to have a bit of time to relax before-"
     mc "Busy schedule as always?"
-    m "Heh heh, as always. With so many things I need to do, it seems I can rarely find time to do what I want to anymore."
+show monika om at
+    mHeh heh, as always. With so many things I need to do, it seems I can rarely find time to do what I want to anymore."
     "I smack myself in the head as I come to a realization"
     mc "I JUST realized you could have just emailed me the handouts and I could have done this to give you a bit of free time."
-    m "I thought of that too, but then I realized that I would miss out on spending time with you."
-    m " And with my schedule, I need to take advantage of every opportunity to do the things I want."
+show monika om at
+    mI thought of that too, but then I realized that I would miss out on spending time with you."
+show monika om at
+    m And with my schedule, I need to take advantage of every opportunity to do the things I want."
     "I'm taken back a bit, but looking into her eyes, I can tell that was the truth."
-    m "So this day killed two birds with one stone. Thank you!"
+show monika om at
+    mSo this day killed two birds with one stone. Thank you!"
     "As she's getting the handouts clipped together and in her bag, I begin to think about what she said. "
     "She has made so many steps to get to know me better and spend time with me. I should try to return the favor."
     mc "So, do you mind some company on the way back home?"
     "Monika looks up at me with surprise."
-    m "It's okay. I don't want you going out of your way. I'll be fine."
+show monika om at
+    mIt's okay. I don't want you going out of your way. I'll be fine."
     mc "You'd be doing me a favor. I need an excuse to get out the house, and no better excuse than escorting a young maiden back home."
     "That gets a blushing giggle out of Monika."
-    m "Well, I'm not one to impede on a young man's chivalry. Thank you."
+show monika om at
+    mWell, I'm not one to impede on a young man's chivalry. Thank you."
     "We both head out as I lock the door."
     scene bg residential_day
     "As we are leaving, we see a car pull up to the side in front of Sayori's house. It's the same one from yesterday. As we pass it the windows begin to roll down."
     "Yuri's mom: Monika, is that you?"
     "Monika is thrown off a bit but regains her composure when she looks into the car."
-    m "Oh, hey! How have you been?"
+show monika om at
+    mOh, hey! How have you been?"
     "Yuri's mom: You know, same old same old. How's your mother doing?"
     "As they chat back and forth I can't help but think how awkward I am in these situations. "
     "Luckily I see an out as Yuri comes out of the door."
@@ -345,10 +436,12 @@
     y "But seeing that they are rumors I choose not to engage with them. That is the correct assumption, yes?"
     "Me and Monika look at each other a bit uneasy about the situation."
     "No. This is a rumor that I need to be the one to put to bed."
-    m "Well, actually we're-"
+show monika om at
+    mWell, actually we're-"
     mc "Friends! We're friends. Nothing romantic."
     "I want to look at Monika to check her reaction, but I can tell that may cause even more confusion."
-    m "Heh. You heard him. Yup. Just platonic friends."
+show monika om at
+    mHeh. You heard him. Yup. Just platonic friends."
     "Yuri's mom: Sweetie. You got a chance! Go for it!"
     y "MOTHER!!"
     mc "I'm sorry ma'am. I'm actually not in the headspace for a relationship right now."
@@ -357,16 +450,20 @@
     y "Oh my god, I want to die..."
     mc "Well, it was nice meeting you ma'am. Monika, you ready to go?"
     "She just stands there looking down. She then crouches through the window."
-    m "I'm sorry, Ma'am, if Yuri is okay with it, can I get a ride from you?"
+show monika om at
+    mI'm sorry, Ma'am, if Yuri is okay with it, can I get a ride from you?"
     "Wait, what? "
     "No. I get it. "
     "She wants to avoid us being seen together to keep those rumors at bay. "
     "She is looking at Yuri and it looks like they are mouthing to each other until Yuri starts nodding her head."
     y "Yes. It is alright with me."
     "Yuri's mom: Alright. Get in and buckle up."
-    m "Sorry for the change of plans, [player]. "
-    m "It just, I remembered Yuri was wanting a bit of help with some of the decoration details. "
-    m "I was going to go over it through text, but this will be better."
+show monika om at
+    mSorry for the change of plans, [player]. "
+show monika om at
+    mIt just, I remembered Yuri was wanting a bit of help with some of the decoration details. "
+show monika om at
+    mI was going to go over it through text, but this will be better."
     mc "Yeah. For sure. No problem. See you both tomorrow."
     y "Goodbye, [player]."
     "I stand there and watch as they both get in the car and drive off"
@@ -464,7 +561,8 @@
     "She really has a lot on her plate, doesn't she? From what she said, she doesn't have a lot a free time. "
     "I hope she can get some time to enjoy herself."
     #"[Flashback to Scene]"
-    m "... but then I realized that I would miss out on spending time with you..."
+show monika om at
+    m... but then I realized that I would miss out on spending time with you..."
     "That's it! I should try and spend time with her during the Festival! "
     "I can try and talk to her before everything starts to see if she has some free time. "
     "Hopefully she'll not pull triple duty with other clubs."

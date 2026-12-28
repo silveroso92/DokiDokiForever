@@ -14,13 +14,17 @@ label sayori_exclusive_1:
     show sayori 1g zorder 2 at t21
     s "We're probably gonna seem really lame compared to all the other clubs, though..."
     show monika 2r zorder 3 at f22
-    m "Hmm..."
+show monika om at
+    mHmm..."
     m 2b "Well, we can't give up."
-    m "The festival is our chance to show everyone what literature is all about!"
+show monika om at
+    mThe festival is our chance to show everyone what literature is all about!"
     m 2d "The problem is that the idea of a literature club sounds too dense and intellectual..."
-    m "But it's not like that at all, you know?"
+show monika om at
+    mBut it's not like that at all, you know?"
     m 2a "We just need a way of showing that to everyone..."
-    m "Something that speaks to their creative minds."
+show monika om at
+    mSomething that speaks to their creative minds."
     show monika zorder 2 at t22
     show sayori zorder 3 at f21
     s 1i "Mmmmmmmmmmm....."
@@ -40,7 +44,8 @@ label sayori_exclusive_1:
     show sayori zorder 2 at t21
     show monika zorder 3 at f22
     m 2a "Huh, that's a good point..."
-    m "In that case, do you think food will do the trick?"
+show monika om at
+    mIn that case, do you think food will do the trick?"
     show monika zorder 2 at t22
     show sayori zorder 3 at f21
     s 1n "W-What kind?!"
@@ -52,7 +57,8 @@ label sayori_exclusive_1:
     s "Cupcakes!"
     show sayori zorder 2 at t21
     show monika 1k zorder 3 at f22
-    m "Ahaha. Good thinking."
+show monika om at
+    mAhaha. Good thinking."
     m 1a "Natsuki would love to do that."
     show monika zorder 2 at t22
     show sayori zorder 3 at f21
@@ -68,7 +74,8 @@ label sayori_exclusive_1:
     show sayori zorder 2 at t21
     show monika zorder 3 at f22
     m 1l "..."
-    m "Cupcakes it is, then."
+show monika om at
+    mCupcakes it is, then."
     show monika zorder 2 at t22
     show sayori zorder 3 at f21
     s 1g "I'm hungry..."
@@ -220,10 +227,12 @@ label sayori_exclusive_1:
     s 1h "Aw, but I was joking that time!"
     mc "Man, it's impossible to tell with you sometimes."
     show monika 3b behind sayori at l31
-    m "Okay, everyone!"
+show monika om at
+    mOkay, everyone!"
     mc "Eh?"
     "Monika suddenly calls out."
-    m "Why don't we share the poems we wrote now?"
+show monika om at
+    mWhy don't we share the poems we wrote now?"
     show sayori 4r at h11
     s "Yay~!"
     s 4x "[player], I can't wait to read yours!"
@@ -255,9 +264,12 @@ label sayori_exclusive_2:
     s 4x "Okay Monika, we'll be back soon!"
     show sayori zorder 2 at t22
     show monika 1a zorder 3 at f21
-    m "Ah, are you going with [player] to get the supplies?"
-    m "There's no need to trouble yourself."
-    m "I'd be happy to go with him."
+show monika om at
+    mAh, are you going with [player] to get the supplies?"
+show monika om at
+    mThere's no need to trouble yourself."
+show monika om at
+    mI'd be happy to go with him."
     show monika zorder 2 at t21
     show sayori 1h at s22
     s "Aw, but I wanted to go!"
@@ -265,7 +277,8 @@ label sayori_exclusive_2:
     show monika zorder 3 at f21
     m 2j "Hehe, okay, okay."
     m 2a "It was just a suggestion."
-    m "See if you can find poster paper too, okay?"
+show monika om at
+    mSee if you can find poster paper too, okay?"
     show monika zorder 2 at t21
     show sayori zorder 3 at f22
     s 1r "Okaay~!"
@@ -523,8 +536,10 @@ label sayori_exclusive_2:
     show monika 1b zorder 2 at t22
     with wipeleft_scene
     show monika zorder 3 at f22
-    m "Ah, you're back!"
-    m "Good timing, I was just about ready to start with sharing our poems."
+show monika om at
+    mAh, you're back!"
+show monika om at
+    mGood timing, I was just about ready to start with sharing our poems."
     m 1d "Eh? Sayori, your forehead..."
     show monika zorder 2 at t22
     mc "She's fine, don't worry about--"
@@ -533,7 +548,8 @@ label sayori_exclusive_2:
     show sayori zorder 2 at t21
     mc "..."
     show monika 3m zorder 3 at f22
-    m "..."
+show monika om at
+    m..."
     m 3l "...Well, anyway!"
     m 1a "Were you able to find everything we needed?"
     show monika zorder 2 at t22
@@ -549,8 +565,10 @@ label sayori_exclusive_2:
     mc "I found the poster paper, too."
     show sayori 4b
     show monika 5a zorder 3 at f22
-    m "Ahaha!"
-    m "Sounds like you ended up doing all the work, [player]."
+show monika om at
+    mAhaha!"
+show monika om at
+    mSounds like you ended up doing all the work, [player]."
     show monika zorder 2 at t22
     mc "Ah, well, Sayori--"
     "I fail to come up with an excuse for Sayori."
@@ -559,9 +577,11 @@ label sayori_exclusive_2:
     show sayori 1a zorder 2 at t21
     mc "...Yeah, that."
     show monika 1j zorder 3 at f22
-    m "Ahaha, okay, okay."
+show monika om at
+    mAhaha, okay, okay."
     m 1a "In any case, good work!"
-    m "I'll start working on the posters tonight."
+show monika om at
+    mI'll start working on the posters tonight."
     show monika zorder 2 at t22
     show sayori 4x zorder 3 at f21
     s "Me too!"
@@ -569,7 +589,8 @@ label sayori_exclusive_2:
     show sayori behind monika at thide
     hide sayori
     m 4b "...Okay, everyone!"
-    m "Are you ready to share your poems?"
+show monika om at
+    mAre you ready to share your poems?"
     mc "Guess I should grab mine..."
     "After making sure the crayon box is closed tightly, I return to my seat."
     return

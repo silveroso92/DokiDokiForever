@@ -316,8 +316,10 @@
     "*VVRRBBBB* *VVVRRRBB*" #[Phone Vibrations Sound]"
     "I check my phone and see a new message from Monika."
     #"[Phone Screen with Text]"
-    m "Hey, [player]! Just checking to see if you can confirm that your printer works and that you have enough color ink. "
-    m "I will want to make sure beforehand just in case I need to schedule a trip to the library to get these printouts done tomorrow."
+show monika om at
+    mHey, [player]! Just checking to see if you can confirm that your printer works and that you have enough color ink. "
+show monika om at
+    mI will want to make sure beforehand just in case I need to schedule a trip to the library to get these printouts done tomorrow."
     "Crap! I forgot to double check! I run right into my house and head to the office room."
     #"[Home Interior Office Room]"
     "As I go through the closet, I find the color printer and multiple teams of paper. "
@@ -334,11 +336,14 @@
     "I take a picture of it as well as the ink cartridges and paper and send them to Monika."
     #"[Phone Screen with Text]"
     mc "Looks like we're stocked. No worries here!"
-    m "Great! And aww, you two are so cute :)"
+show monika om at
+    mGreat! And aww, you two are so cute :)"
     mc "Yeah, Sayori's barely changed, hasn't she?"
-    m "I can say the same about you lol."
+show monika om at
+    mI can say the same about you lol."
     "...Did...she just call me...cute?"
-    m "Alright. I can be over around 10am. That okay with you?"
+show monika om at
+    mAlright. I can be over around 10am. That okay with you?"
     mc "Yeah. That'll work. See ya tomorrow."
     "I head back to my room and sit on my bed. As soon as I sit, I just realize...I've been up and busy since 6am. "
     "My body can definitely feel it as I lay back and slip right into sleep."

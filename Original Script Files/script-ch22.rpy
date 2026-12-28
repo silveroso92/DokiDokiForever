@@ -146,11 +146,14 @@ label ch22_main:
     mc "Hey...!"
     "Suddenly, the door swings open."
     show monika 1g at l41
-    m "Sorry! I'm super sorry!"
+show monika om at
+    mSorry! I'm super sorry!"
     mc "Ah, there you are..."
     show monika zorder 3 at f41
-    m "I didn't mean to be late..."
-    m "I hope you guys weren't worried or anything!"
+show monika om at
+    mI didn't mean to be late..."
+show monika om at
+    mI hope you guys weren't worried or anything!"
     show monika zorder 2 at t41
     mc "Nah..."
     mc "Well, Natsuki was."
@@ -165,9 +168,12 @@ label ch22_main:
     show natsuki zorder 2 at t33
     show monika zorder 3 at f41
     m 1e "Ah..."
-    m "Well, my last period today was study hall."
-    m "To be honest, I kind of just lost track of time..."
-    m "Ahaha..."
+show monika om at
+    mWell, my last period today was study hall."
+show monika om at
+    mTo be honest, I kind of just lost track of time..."
+show monika om at
+    mAhaha..."
     show monika zorder 2 at t41
     show natsuki zorder 3 at f33
     n 2c "That makes no sense, though."
@@ -196,17 +202,21 @@ label ch22_main:
     n 2d "You should play something for us sometime!"
     show natsuki zorder 2 at t33
     show monika zorder 3 at f41
-    m "Ahaha, that's..."
+show monika om at
+    mAhaha, that's..."
     "Monika looks at me."
     m 1a "Well, I am working on writing a song, but it's not quite done yet..."
-    m "Maybe once I get a little bit better, I will."
+show monika om at
+    mMaybe once I get a little bit better, I will."
     show monika zorder 2 at t41
     mc "That sounds cool."
     mc "I look forward to it."
     show monika zorder 3 at f41
     m 1b "Is that so?"
-    m "In that case..."
-    m "I won't let you down, [player]."
+show monika om at
+    mIn that case..."
+show monika om at
+    mI won't let you down, [player]."
     show yuri zorder 1 at thide
     show natsuki zorder 1 at thide
     hide yuri
@@ -216,8 +226,10 @@ label ch22_main:
     mc "Ah..."
     mc "I didn't mean any pressure or anything like that!"
     m 1a "Ahaha, don't worry."
-    m "I was hoping that I could share it with you, anyway."
-    m "I guess that's why I've been practicing so much recently."
+show monika om at
+    mI was hoping that I could share it with you, anyway."
+show monika om at
+    mI guess that's why I've been practicing so much recently."
     mc "I see..."
     "I'm not sure if Monika was referring to the whole club, or just me..."
     mc "In that case, best of luck."
@@ -348,15 +360,19 @@ label ch22_end:
 
 
 
-    m "Okay, everyone!"
-    m "We're all done reading each other's poems, right?"
+show monika om at
+    mOkay, everyone!"
+show monika om at
+    mWe're all done reading each other's poems, right?"
     $ config.mouse = None
-    m "We have something we need to go over today, so if everyone could come sit at the front of the room..."
+show monika om at
+    mWe have something we need to go over today, so if everyone could come sit at the front of the room..."
     show natsuki 3c zorder 3 at f31
     n "Is this about the festival?"
     show natsuki zorder 2 at t31
     show monika 1j zorder 3 at f32
-    m "Well, sort of~"
+show monika om at
+    mWell, sort of~"
     show monika 1a zorder 2 at t32
     show natsuki 1m zorder 3 at f31
     n "Ugh. Do we really have to do something for the festival?"
@@ -383,11 +399,13 @@ label ch22_end:
     show yuri zorder 2 at t33
     show monika zorder 3 at f32
     m 1b "Don't worry so much!"
-    m "We're going to keep it simple, okay?"
+show monika om at
+    mWe're going to keep it simple, okay?"
     m 2a "Look..."
     m 2m "I know everyone's been a little more...lively...ever since [player] joined and we've started with some club activities."
     m 2d "But this isn't the time for us to become complacent."
-    m "We still only have four members..."
+show monika om at
+    mWe still only have four members..."
     m 2a "And the festival is our only real chance to find more, you know?"
     show monika zorder 2 at t32
     show natsuki zorder 3 at f31
@@ -397,15 +415,21 @@ label ch22_end:
     show natsuki zorder 2 at t31
     show monika zorder 3 at f32
     m 1g "Natsuki..."
-    m "I don't think you're looking at it the right way at all."
-    m "Don't you want to share your passion with as many people as you can?"
+show monika om at
+    mI don't think you're looking at it the right way at all."
+show monika om at
+    mDon't you want to share your passion with as many people as you can?"
     m 3e "To inspire them to find the same feelings that brought you here in the first place?"
-    m "The Literature Club should be a place where people can express themselves like they can't do anywhere else."
-    m "It should be a place so intimate that you never want to leave."
+show monika om at
+    mThe Literature Club should be a place where people can express themselves like they can't do anywhere else."
+show monika om at
+    mIt should be a place so intimate that you never want to leave."
     m 2e "I know you feel that way, too."
     m 2b "I know we all do!"
-    m "So that's why we should work hard and put something together for the festival...even if it's something small!"
-    m "Right, [player]?"
+show monika om at
+    mSo that's why we should work hard and put something together for the festival...even if it's something small!"
+show monika om at
+    mRight, [player]?"
     show monika 2a zorder 2 at t32
     mc "Ah..."
     show natsuki zorder 3 at f31
@@ -440,26 +464,32 @@ label ch22_end:
     mc "Um--"
     show monika zorder 3 at f32
     m 1i "No."
-    m "Natsuki's right, isn't she?"
+show monika om at
+    mNatsuki's right, isn't she?"
     m 1g "This club..."
-    m "It's nothing more than a place for a few people to hang out."
+show monika om at
+    mIt's nothing more than a place for a few people to hang out."
     m 1r "Why did I think that everyone here saw it the same way as I did?"
     show monika zorder 2 at t32
     mc "But that doesn't mean that we're against getting new members or anything..."
     show monika zorder 3 at f32
     m 1i "[player], why did you even join this club?"
-    m "What were you hoping to get out of it?"
+show monika om at
+    mWhat were you hoping to get out of it?"
     show monika zorder 2 at t32
     mc "Well--"
     "That's not really something I can be honest about, is it?"
     show monika zorder 3 at f32
     m 1p "In fact..."
-    m "If I remember, you weren't even given a choice not to join."
+show monika om at
+    mIf I remember, you weren't even given a choice not to join."
     show monika zorder 1 at thide
     hide monika
     "Monika sits down and stares at her desk."
-    m "What's the point of all this, anyway?"
-    m "What if starting this club was a mistake?"
+show monika om at
+    mWhat's the point of all this, anyway?"
+show monika om at
+    mWhat if starting this club was a mistake?"
     mc "..."
     show yuri zorder 3 at f33
     y 2g "Now you've done it, Natsuki..."
@@ -571,14 +601,16 @@ label ch22_end:
     "Yuri nods."
     show monika 1g zorder 3 at f21
     show yuri zorder 2 at t22
-    m "Hey, Yuri..."
+show monika om at
+    mHey, Yuri..."
     show monika zorder 2 at t21
     show yuri zorder 3 at f22
     y 1t "Eh?"
     show yuri zorder 2 at t22
     show monika zorder 3 at f21
     m 1p "Um, I know things were a little awkward yesterday..."
-    m "But I feel like you deserve to know that I still think you're a wonderful vice president."
+show monika om at
+    mBut I feel like you deserve to know that I still think you're a wonderful vice president."
     m 1e "And also, a wonderful friend."
     show monika zorder 2 at t21
     show yuri zorder 3 at f22
@@ -586,15 +618,18 @@ label ch22_end:
     show yuri zorder 2 at t22
     show monika zorder 3 at f21
     m 2e "I want to do everything I can to make this the best club ever."
-    m "Okay?"
+show monika om at
+    mOkay?"
     show monika zorder 2 at t21
     show yuri zorder 3 at f22
     y "...Me too."
     show yuri zorder 2 at t22
     show monika zorder 3 at f21
     m 1a "Yeah..."
-    m "Let's all go home for today."
-    m "We'll talk about the festival tomorrow."
+show monika om at
+    mLet's all go home for today."
+show monika om at
+    mWe'll talk about the festival tomorrow."
     show monika zorder 2 at t21
     show yuri zorder 3 at f22
     y 1m "Okay."
@@ -604,9 +639,11 @@ label ch22_end:
     show monika zorder 3 at f21
     m 1d "Um--"
     m 1p "Please don't take this the wrong way, but..."
-    m "I'm going to chat a little bit with [player] before we leave."
+show monika om at
+    mI'm going to chat a little bit with [player] before we leave."
     m 1d "Just to see what he thinks of his time here and all that..."
-    m "It's important to me, as President."
+show monika om at
+    mIt's important to me, as President."
     show monika zorder 2 at t21
     show yuri zorder 3 at f22
     y 2v "..."
@@ -622,7 +659,8 @@ label ch22_end:
     "Monika waves as Yuri exits the classroom."
 
     show monika 2a zorder 2 at t11
-    m "Phew..."
+show monika om at
+    mPhew..."
     m 2e "Things have been a bit hectic lately, haven't they?"
     show darkred:
         additive 0.2
@@ -631,32 +669,42 @@ label ch22_end:
     show noise:
         alpha 0
         linear 20 alpha 0.1
-    m "[player], I just wanted to make sure you're enjoying your time at this club."
-    m "I would really hate to see you unhappy."
+show monika om at
+    m[player], I just wanted to make sure you're enjoying your time at this club."
+show monika om at
+    mI would really hate to see you unhappy."
     m 2m "I feel kind of like I'm responsible for that, as President..."
     stop music
     m 4e "And I really do care about you...you know?"
-    m "I don't like seeing the other girls give you a hard time."
+show monika om at
+    mI don't like seeing the other girls give you a hard time."
     m 4r "With how mean Natsuki is and everything..."
     m 4m "And Yuri being a little bit...you know."
     m 5a "Ahaha..."
-    m "Sometimes it feels like you and I are the only real people here."
-    m "You know what I mean?"
+show monika om at
+    mSometimes it feels like you and I are the only real people here."
+show monika om at
+    mYou know what I mean?"
     m 1g "But it's weird, because in all the time you've been here, we've hardly gotten to spend any time together."
     m 1n "Ah...I mean..."
-    m "I guess it's technically only been a couple days..."
+show monika om at
+    mI guess it's technically only been a couple days..."
     m 1l "Sorry, I didn't mean to say something weird!"
     m 1e "There are just some things I've been hoping to talk about with you..."
-    m "Things I know only you could understand."
+show monika om at
+    mThings I know only you could understand."
     stop music fadeout 3.0
     show black onlayer front:
         alpha 0.0
         0.25
         linear 3.0 alpha 1.00
-    m "So that's why--\"{space=5000}{w=0.75}{nw}"
+show monika om at
+    mSo that's why--\"{space=5000}{w=0.75}{nw}"
     m 1g "Wait, not yet!\"{space=5000}{w=0.5}{nw}"
-    m "No!\"{space=5000}{w=0.5}{nw}"
-    m "Stop it!\"{space=5000}{w=1.0}{nw}"
+show monika om at
+    mNo!\"{space=5000}{w=0.5}{nw}"
+show monika om at
+    mStop it!\"{space=5000}{w=1.0}{nw}"
     window hide(None)
     window auto
     hide black onlayer front

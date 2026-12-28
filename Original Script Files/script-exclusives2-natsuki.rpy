@@ -278,7 +278,8 @@ label natsuki_exclusive2_1:
     window auto
     scene bg club_day
     show monika 1r zorder 2 at t11
-    m "Oh jeez..."
+show monika om at
+    mOh jeez..."
     m 1d "Natsuki, are you okay?"
     show monika zorder 2 at t21
     show natsuki 12b zorder 3 at f22
@@ -298,12 +299,16 @@ label natsuki_exclusive2_1:
     show natsuki zorder 1 at thide
     hide natsuki
     show monika 3b zorder 2 at t11
-    m "Don't worry, [player]."
-    m "She's fine."
-    m "It just happens every now and then."
+show monika om at
+    mDon't worry, [player]."
+show monika om at
+    mShe's fine."
+show monika om at
+    mIt just happens every now and then."
     m 1a "That's why I always keep a snack in my bag for her."
     m 5a "Anyway...!"
-    m "Why don't we all share poems now?"
+show monika om at
+    mWhy don't we all share poems now?"
 
     return
 

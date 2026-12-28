@@ -7,8 +7,10 @@ label ch21_main:
         subpixel True
         truecenter
         linear 240 rotate 8 zoom 1.30
-    m "Hi again, [player]!"
-    m "Glad to see you didn't run away on us. Hahaha!"
+show monika om at
+    mHi again, [player]!"
+show monika om at
+    mGlad to see you didn't run away on us. Hahaha!"
     mc "Nah, don't worry."
     mc "This might be a little strange for me, but I at least keep my word."
     show monika zorder 1 at thide
@@ -25,7 +27,8 @@ label ch21_main:
     n "I don't know if you plan to just come here and hang out, or what..."
     n "But if you don't take us seriously, then you won't see the end of it."
     show monika 2b onlayer front at l41
-    m "Natsuki, you certainly have a big mouth for someone who keeps her manga collection in the clubroom."
+show monika om at
+    mNatsuki, you certainly have a big mouth for someone who keeps her manga collection in the clubroom."
     n 4o "M-M-M...!!"
     show monika onlayer front at lhide
     hide monika onlayer front
@@ -209,7 +212,8 @@ label ch21_end:
     show yuri zorder 2 at t32
     show natsuki zorder 2 at t33
     show monika 3l behind yuri, natsuki at l41
-    m "Um, Natsuki, that's a little--"
+show monika om at
+    mUm, Natsuki, that's a little--"
     show monika at h41
     show yuri 3p zorder 3 at f32
     show natsuki 1e zorder 3 at f33
@@ -326,41 +330,55 @@ label ch21_end:
         zoom 1.00 + menu_clicked * menu_clicked * 0.06
         yalign 0.25
     $ renpy.display_menu(items=[('Natsuki.', True), ('Yuri.', True)], interact=False, screen='choice')
-    m "..."
+show monika om at
+    m..."
     show layer master
     show layer screens
     show monika 1 onlayer front at i11
     window auto
     $ renpy.display_menu(items=[('Natsuki.', True), ('Yuri.', True)], interact=False, screen='choice')
-    m "..."
+show monika om at
+    m..."
     $ renpy.display_menu(items=[('Natsuki.', True), ('Yuri.', True)], interact=False, screen='choice')
-    m "..."
+show monika om at
+    m..."
     show monika 1m onlayer front at i11
     $ renpy.display_menu(items=[('Natsuki.', True), ('Yuri.', True)], interact=False, screen='choice')
-    m "Um..."
+show monika om at
+    mUm..."
     $ renpy.display_menu(items=[('Natsuki.', True), ('Yuri.', True)], interact=False, screen='choice')
-    m "Hey, [player]..."
+show monika om at
+    mHey, [player]..."
     show monika 1e onlayer front at i11
     $ renpy.display_menu(items=[('Natsuki.', True), ('Yuri.', True)], interact=False, screen='choice')
-    m "Why don't we\nstep outside for\na little bit?"
+show monika om at
+    mWhy don't we\nstep outside for\na little bit?"
     $ renpy.display_menu(items=[('Natsuki.', True), ('Yuri.', True)], interact=False, screen='choice')
-    m "Okay?"
+show monika om at
+    mOkay?"
     scene bg corridor
     hide monika onlayer front
     show monika 1n onlayer master at t11
     with wipeleft_scene
     $ quick_menu = True
-    m "Sorry about that..."
-    m "They really shouldn't have tried to get you involved."
+show monika om at
+    mSorry about that..."
+show monika om at
+    mThey really shouldn't have tried to get you involved."
     m 1e "It's probably better for us to stay out of this..."
-    m "We'll go back inside once they're done yelling."
+show monika om at
+    mWe'll go back inside once they're done yelling."
     m 5 "Ahaha..."
-    m "Some president I am, right?"
+show monika om at
+    mSome president I am, right?"
     m 1m "I can't even confront my own club members properly..."
-    m "I just wish I was able to be a little more assertive sometimes."
-    m "But I never have it in me to put my foot down against others..."
+show monika om at
+    mI just wish I was able to be a little more assertive sometimes."
+show monika om at
+    mBut I never have it in me to put my foot down against others..."
     m 1e "You understand, right?"
-    m "Anyway..."
+show monika om at
+    mAnyway..."
     m 1a "If this makes you want to spend less time with the others, then that's fine."
     m 1j "I'd be happy to spend time with you instead..."
     show monika zorder 1 at thide
@@ -373,8 +391,10 @@ label ch21_end:
     hide natsuki
     "She quickly runs away."
     show monika 1l zorder 2 at t11
-    m "Oh dear..."
-    m "...Well, it looks like they're done..."
+show monika om at
+    mOh dear..."
+show monika om at
+    m...Well, it looks like they're done..."
     scene bg club_day2
     with wipeleft_scene
     y "I didn't mean it..."
@@ -393,8 +413,10 @@ label ch21_end:
     y "I'm not like this!"
     y "There's something wrong with me today..."
     show monika 1d zorder 3 at f31
-    m "It's fine, Yuri."
-    m "We know you didn't mean it."
+show monika om at
+    mIt's fine, Yuri."
+show monika om at
+    mWe know you didn't mean it."
     m 1j "Besides, I'm sure Natsuki will forget all about it by tomorrow."
     m 1a "Completely."
     show monika zorder 2 at t31
@@ -402,7 +424,8 @@ label ch21_end:
     y 4b "..."
     show yuri zorder 3 at t32
     show monika zorder 2 at f31
-    m "Anyway, the meeting is over, so you can go home now if you want."
+show monika om at
+    mAnyway, the meeting is over, so you can go home now if you want."
     show monika zorder 2 at t31
     show yuri zorder 3 at f32
     y 4a "..."
@@ -415,7 +438,8 @@ label ch21_end:
     show yuri zorder 2 at t32
     show monika zorder 3 at f31
     m 2k "I'm the President, so I should be the last one out."
-    m "I'll wait for you to be done."
+show monika om at
+    mI'll wait for you to be done."
     show monika 2a zorder 2 at t31
     show yuri zorder 3 at f32
     y 4b "..."

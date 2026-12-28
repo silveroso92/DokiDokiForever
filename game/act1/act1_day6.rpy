@@ -430,101 +430,182 @@ label act1_day6:
 
     scene bg store
     "As we get into the store and get a cart, we begin to go through the isles, deciding what all I can carry on my way home."
+    show sayori turned at t11
     "While we talk, the Literature Club comes up."
-
+    show sayori om at f11
     s "So, how are you feeling about the club so far?"
-
+    show sayori cm at t11
     mc "Are you asking as my best friend or as the vice president?"
-
-    s "Hmm...little from column A, little from column B. Hee hee-"
-
+    show sayori at f11
+    s "Hmm..."
+    show sayori
+    s "little from column A, little from column B. Hee hee-"
+    show sayori cm at t11
     mc "Heh. Well, it hasn't even been a week, but great so far."
     mc "I mean, the worst thing about it was Natsuki, but that doesn't even count since the drama was before I was even a member. "
-
+    show sayori
     mc "And I'm really interested in the discussions for the reading activity. It's kinda cool to see other people's perspectives."
-
+    show sayori om at f11
     s "Well in that case, I can't wait to try the poetry activity. "
-
+    show sayori
     s "Not only do we get others' viewpoints, but their inner self as well."
-
+    show sayori
     s "How they write, what they write about, it can be so revealing. "
-
+    show sayori
     s "Although I guess that was the reason why the others didn't want to do it."
-
+    show sayori cm at t11
     "I begin to remember Monika's writing that I found. It did seem quite personal and showed a side to Monika I never expected. Sayori may be on to something about that."
+    
     mc "I mean, I don't mind trying it, it's just my lack of experience with writing. I don't wanna bore you all with some bland writing."
-    s "You shouldn't worry about that. You're with friends. At worst, you'll get constructive criticism. Well, maybe Natsuki will call you a noob, but will at least give some pointers."
-    mc "Yeah, Natsuki and Yuri seemed afraid that we would be too harsh. Like both felt that they would be judged badly for it."
+    show sayori om at f11
+    s "You shouldn't worry about that. You're with friends. At worst, you'll get constructive criticism."
+    show sayori 
+    s "Well, maybe Natsuki will call you a noob, but will at least give some pointers."
+    show sayori at t11
+    mc "Yeah, Natsuki and Yuri seemed afraid that we would be too harsh. Like, both felt that they would be judged badly for it."
+    show sayori om at f11
     s "I get that they're both afraid of opening up too much. It can be scary."
+    show sayori at player_perspective
     "Sayori then places her hand on mine, catching my attention with her soft smile."
+    show sayori 
     s "But sometimes opening up is just what we need, right?"
+    show sayori cm
     "I smile back at her."
     mc "Right. You know, they probably need someone else to open up first. Do you have anything you can share?"
-    "Sayori thinks for a while before replying."
-    s "Now that I think about it, not really. I have some short stories, but not really any poems. I could probably write one tonight as a demo."
+    show sayori at t11
+    pause 2.8
+    #"Sayori thinks for a while before replying."
+    show sayori om at f11 
+    s "Now that I think about it, not really. I have some short stories, but not really any poems."
+    show sayori
+    s "I could probably write one tonight for practice."
+    show sayori cm at t11
     mc "That may work. We can also see if Monika has any other poems that she's willing to share as well."
-    s "Any more?"
-    "Crap! I never told Sayori about Monika's song. I don't want to ruin this by admitting I invaded Monika's privacy by taking her personal property home with me. "
+    show sayori om at f11
+    s "Any other?"
+    show sayori cm at t11
+    "Crap! I never told Sayori about Monika's song."" 
+    "I don't want to ruin this day by admitting I invaded Monika's privacy by taking her personal property home with me. "
     "I don't need any more creep ammo for the club."
     mc "Uh, yeah. The other day I saw her writing what looked like a poem before you all got in."
+    show sayori at f11
     s "Oh. Yeah, she would probably be good to ask. I'll text her about it now."
+    show sayori at t11
     "We finished shopping and got a decent amount of stuff for the week and with Sayori's help, walking home with the haul was a breeze."
     scene bg kitchen
     "As we return to my home, Sayori assists with putting the food up."
-    s "I still can't believe my mom already had a list for you for so many different meals."
-    mc "Yeah. She must have been saving them for you."
+    show sayori turned om at f11
+    s "I still cant believe my mom already had a list for you for so many different meals."
+    show sayori cm at t11
+    mc "Well, she {i}was{i} saving them for you."
+    show sayori om at f11
     s "Huh? Why'd ya say that?"
+    show sayori cm at t11
     mc "Well, she did call them 'Sayori proof' recipes."
+    show sayori om at f11
     s "What!? But, I didn't..what's that supposed to-"
+    show sayori cm at t11
     mc "The ramen incident?"
+    
+    show sayori om at f11
     s "I was 8 and hungry!! "
+    show sayori cm at t11
     "I just start laughing at her rebuttal."
+    show sayori om at f11
     s "I don't find that funny."
+    show sayori cm at t11
     mc "The fire fighters sure found it funny.. "
+    
+    
     "Sayori begins to pout at me."
+    show sayori om at f11
     s "Well if you're gonna be mean then I should just go home."
+    show sayori cm at t11
+    
     "Just then a loud growl is heard from her stomach." #[Add stomach growl sound bit here]
+    show sayori om at f11
     s "Or, you can make it up to me by making me dinner."
+    show sayori cm at t11
     mc "Sure you don't wanna redeem yourself in the kitchen?"
+    
     "Sayori squints her eyes at me."
+    show sayori om at f11
     s "Sure. Where's your microwa-"
+    show sayori cm at t11
     mc "Never mind! You can sit this one out. I got it."
+    show sayori om at f11
     s "Tee hee..alright! Let me know when it's done-"
+    show sayori cm at t11
     "I shake my head as I look through and pick an easy recipe to start with."
+    
     mc "I guess your mom is a fan of leftovers."
+    show sayori om at f11
     s "Yup! Two dinners and a lunch is usually the outcome!"
+    show sayori cm at t11
     mc "Hope you like chicken pasta, then."
+    
     "I get the food done and it comes out pretty decent. Looks like I can at least follow a recipe."
+    
     scene bg kitchen
     with dissolve
+    show sayori turned om at f11
     s "Thanks [player]! This is delicious!"
+    show sayori cm at t11
     mc "It's the least I can do for all that you've done for me. Actually, speaking of which-"
-    "I go to the cabinet and get the Tupperware Sayori's mom had left previously and fill it with some of the pasta."
-    mc "Here you go! Share some with your mom as a thank you."
-    "Sayori eyes light up."
-    s "YEEESSSS..."
-    mc "Let me text her so I make sure it reaches her."
-    s "Whaaaa?" 
     
+    "I go to the cabinet and get the Tupperware Sayori's mom had left previously and fill it with some of the pasta."
+    
+    mc "Here you go! Share some with your mom as a thank you."
+    
+    "Sayori eyes light up."
+    show sayori om at f11
+    s "YEEESSSS..."
+    show sayori cm at t11
+    mc "Let me text her so I make sure it reaches her."
+    show sayori om at f11
+    s "Whaaaa?" 
+    show sayori cm at t11
+
+    show sayori om at f11
     s "You don't think I'd share this delicious meal made by my bestest friend with my own dear, sweet, mother?"
+    show sayori cm at t11
     "I stare at Sayori with a stone face of disbelief before sending the message to her mom."
+    show sayori om at f11
     s "Meanie..."
+    show sayori cm at t11
     scene bg front_door_night
+    
     "As she gets ready to head home, we share another hug."
+    
     mc "Thank you for today. It's the most fun I've had in a while."
+    show sayori om at f11
     s "I should be thanking you, silly! You're the one who invited me. Besides, I told you that I'm here when you're ready."
+    show sayori cm at t11
     mc "And you were. You've helped more than you know just by being your fun loving self. And from now on, I'll do my best to be a better friend."
+    
+    show sayori om at f11
     s "Pinky promise?"
+    show sayori cm at t11
     "I grab Sayori's extended pinky with my own."
+    
     mc "Pinky promise. I won't leave you hanging again."
+    
     "Sayori leaves the house and I lock the door behind her. "
+    
     "I look at the clock and see it's still early. "
+    
     "Hmm. I really don't want to waste my day of relaxing with school work, but I also feel a bit better and don't want to fall back into my lazy streak. "
+    
     "I know, I'll read some more of the club book. I grab my copy out of my bag and read a few chapters."
+    
     scene bg bedroom
     "I'm down to the last few chapters and can probably finish the rest in the club tomorrow. I put the book up and get ready for bed. "
+    
     "As I lay there, I can't help thinking about how wonderful of not only a friend, but a person Sayori is. "
+    
+    
     "I'm so grateful to have her in my life and surprised she's still willing to stay around even after I basically ignored her. "
+    
     "But I'm making steps to be better."
     " I fall asleep in high spirits, excited for tomorrow."
 

@@ -231,9 +231,12 @@
     "As I think of Monika, almost like a psychic manifestation she bolts through the door with great speed."
     "Monkia: I am sooo sorry you guys. I got held up by the student council."
     n "What happened, they asked you to be president or somthin?"
-    m "No..*but at this point they probably should* I was just wrangled in helping some of the first year members with clerical stuff. "
-    m "Since the festival is next week, many of the senior members are caught up in that. You know, their last one before graduation."
-    m "Anyway, we should probably get started on sharing poems. I hope everyone is ready!~"
+show monika om at
+    mNo..*but at this point they probably should* I was just wrangled in helping some of the first year members with clerical stuff. "
+show monika om at
+    mSince the festival is next week, many of the senior members are caught up in that. You know, their last one before graduation."
+show monika om at
+    mAnyway, we should probably get started on sharing poems. I hope everyone is ready!~"
     "As I look around the room, I see Yuri still quite excited approaching Monika. Sayori hasn't moved yet. "
     "Is she really okay?"
     "Eh...I should probably give her some space. She's quite an open book when it comes to me, so I shouldn't think too hard about it. "
@@ -324,7 +327,8 @@
     n "No problem! It's what friends are for."
     "As Natsuki approaches Sayori, I turn to Monika and Yuri, who seem to be separating at the moment as Monika's phone seems to be going off. "
     "As she looks at it, she begins to face palm and looks up at me looking both annoyed and disappointed."
-    m "Looks like I have to sit out this round. Excuse me."
+show monika om at
+    mLooks like I have to sit out this round. Excuse me."
     "As she walks out the door, I stand next to Yuri."
     y "Well, [player], I am quite intrigued to see what you composed. Were you able to find any inspiration from the references Monika relayed?"
     mc "Actually, yeah. That caged bird sings one kinda spoke to me. I liked their style and tried my best to mirror it with my own outlook."
@@ -375,24 +379,30 @@
     "Natsuki is patting Sayori's back before she turns around jumping a bit at the sight of Yuri. "
     "I can barely hear what they are saying, but they begin to talk as they walk away after Sayori says something to them and it looks like everything should be working out between those two."
     "I guess now would be the time for me to talk to Sayori to fix our-"
-    m "Okay! I'm back. Is everyone okay?"
+show monika om at
+    mOkay! I'm back. Is everyone okay?"
     "As Monika looks around the room, she notices Sayori sitting by herself still, with the same defeated demeanor as before."
 
     mc "I was actually gonna try and share with Sayori next since she's free."
 
     "Monika then places her hand on my shoulder to keep me from proceeding."
-    m "Actually, you can sit this round out. I'll go share with her now. Besides, it wouldn't be fair since I already sat one out."
+show monika om at
+    mActually, you can sit this round out. I'll go share with her now. Besides, it wouldn't be fair since I already sat one out."
     mc "Yeah, I guess so. It's just...have you noticed anything off about Sayori lately."
     "Monika takes a look and begins to look a bit somber."
     mc "She's been kinda like this all day. I think it's my fault for kinda forcing her awake this morning, but I can't tell if she's just tired or actually upset with me."
-    m "It's sweet to know you care so much for her like this."
+show monika om at
+    mIt's sweet to know you care so much for her like this."
     mc "Well, yeah. She's been there for me so much, I would be a crappy human not to return the favor."
-    m "Tell you what. I can check with her to make sure everything's okay. It may just be a girl thing and that can be...kinda awkward to talk to with you."
+show monika om at
+    mTell you what. I can check with her to make sure everything's okay. It may just be a girl thing and that can be...kinda awkward to talk to with you."
     mc "...Ahh. That,..does make more sense."
-    m "Besides, she's my friend too. I would hate to see her suffer if I can help it. I'll let you know what I find out."
+show monika om at
+    mBesides, she's my friend too. I would hate to see her suffer if I can help it. I'll let you know what I find out."
     mc "Thanks, Monika! You're the best!"
     "Monika begins to blush a little."
-    m "Oh.. well, well I'm just doing my duty as club president. I have to make sure all my members are safe and happy!"
+show monika om at
+    mOh.. well, well I'm just doing my duty as club president. I have to make sure all my members are safe and happy!"
     "She pats my shoulder before turning around to Sayori."
     
     "-Monika POV-"
@@ -400,35 +410,48 @@
     "Unfortunately, they rarely are."
     "As I approach the desk, I can see the glassy eyed stare Sayori is giving to the window. "
     "Oh, boy. This seems like a bad one. I try to crouch down to her and talk to her with the most gentle tone I can muster. "
-    m "Hey, Sayori. Is everything okay? Me and [player] noticed you were looking down today and were a bit concerned."
+show monika om at
+    mHey, Sayori. Is everything okay? Me and [player] noticed you were looking down today and were a bit concerned."
     "Sayori slowly turns her head to acknowledge me, but then turns face down and places her head on the table, struggling to keep her composure."
     s "Don't worry. I'm just tired. I'm...fine."
     "I reach for her hand and clasp it in mine. It looks like it's hitting her hard today. "
-    m "Is it the rain clouds again?"
+show monika om at
+    mIs it the rain clouds again?"
     "Sayori slowly nods while trying to hold back the tears from rolling. She tries to respond further while trying to keep everything in and as quiet as she can."
     s "Please..don't...tell...him."
     "I scoot closer to her and place my arm around her shoulders."
-    m "I would never betray your trust like that, but I think he should know. He seems very worried."
+show monika om at
+    mI would never betray your trust like that, but I think he should know. He seems very worried."
     s "That's why he can't know. He's already dealing with enough. He doesn't need my stupid feelings to bog him down."
-    m "It looks like he's gonna worry regardless. He's not as inattentive as before. He doesn't have a distraction like-"
+show monika om at
+    mIt looks like he's gonna worry regardless. He's not as inattentive as before. He doesn't have a distraction like-"
     "No. Stop. Bringing her up will only make this worse."
-    m "I understand. You want to make sure you're ready. But, please. Open up to him. Not just for yourself, but for him as well. "
-    m "Will you at least think about it?"
+show monika om at
+    mI understand. You want to make sure you're ready. But, please. Open up to him. Not just for yourself, but for him as well. "
+show monika om at
+    mWill you at least think about it?"
     "Sayori shrugs before turning her head to face me with her red, puffy eyes."
     s "I'm sorry I ruined the mood today.  I can't believe I made myself even more useless. "
     s "I'm a horrible vice president."
-    m "You are NOT a horrible vice president. I have never regretted that decision. "
+show monika om at
+    mYou are NOT a horrible vice president. I have never regretted that decision. "
     
     s "I didn't help yesterday, I made everyone worry today, what else am I to think?"
-    m "You're just having a few off days. I don't blame you for yesterday or today. "
-    m "Heck, something just might be in the air because Natsuki and Yuri look like they made up already. "
-    m "Besides, all the work you've been doing over the last couple weeks for the festival surprise? That was a big help."
+show monika om at
+    mYou're just having a few off days. I don't blame you for yesterday or today. "
+show monika om at
+    mHeck, something just might be in the air because Natsuki and Yuri look like they made up already. "
+show monika om at
+    mBesides, all the work you've been doing over the last couple weeks for the festival surprise? That was a big help."
     s "I...just...hrmmm..."
-    m "Look, we're already halfway through the meeting. You should head home to get some rest."
+show monika om at
+    mLook, we're already halfway through the meeting. You should head home to get some rest."
     s "But what if-"
-    m "I will just tell him it was your time of the month. Yuri and Natsuki wouldn't have any problem either vouching or making [player] uncomfortable enough not to even ask further."
+show monika om at
+    mI will just tell him it was your time of the month. Yuri and Natsuki wouldn't have any problem either vouching or making [player] uncomfortable enough not to even ask further."
     s "Are you sure?"
-    m "Only if you promise to text me when you get home so I know you're safe. And if you need to talk or text further, I'm happy to be there for you."
+show monika om at
+    mOnly if you promise to text me when you get home so I know you're safe. And if you need to talk or text further, I'm happy to be there for you."
     "Sayori sadly smiles at me."
     s "Thank you, Monika. I...will...text you later."
     "As Sayori packs up, I think deeply on Sayori's depression, wishing I can do more to help, but I'm not a professional at this. "
@@ -447,22 +470,28 @@
     "Wait. Was it me? I know Elsea was very standoffish when it came to me because of him. "
     "Yeah, she was like that with everyone, but it felt she was a bit more targeted towards me. Maybe somehow she knew I-"
     mc "Earth to Monika!"
-    m "Huh?"
+show monika om at
+    mHuh?"
     mc "Welcome back, fellow space cadet! I saw Sayori heading out. Is she okay? Should I go and walk her home?"
     "Oh my God. Why is he so sweet? How can I not want to-"
     "Not! "
     "Appropriate! "
     "Monika!"
-    m "Oh. Uh..yeah. About that. She's having a rough...time of the month."
+show monika om at
+    mOh. Uh..yeah. About that. She's having a rough...time of the month."
     "I can see the gears turning in his head as he finally understands."
     mc "So it was THAT. I wish there was something I could do for her."
-    m "Yeah. She's got some medicine to help ease the pain, but it's at home. I just told her to head home and feel better."
-    m "In that state, your presence alone may make it worse, unfortunately. But it is sweet that you're willing to help."
+show monika om at
+    mYeah. She's got some medicine to help ease the pain, but it's at home. I just told her to head home and feel better."
+show monika om at
+    mIn that state, your presence alone may make it worse, unfortunately. But it is sweet that you're willing to help."
     mc "Well, as long as you're sure she'll be okay."
-    m "Positive."
+show monika om at
+    mPositive."
     
     "Positivity lying out my ass."
-    m "Well, let's get back on track, I think Yuri and Natsuki are finishing up and we haven't even started."
+show monika om at
+    mWell, let's get back on track, I think Yuri and Natsuki are finishing up and we haven't even started."
     mc "Oh! Right. Uh..here."
     "As I reach to grab his poem, I can't help but focus on the brief moment our hands touch."
     "Just ignore it, Monika. "
@@ -476,28 +505,35 @@
     "As I turn to check his line of sight, I can see her walking home."
     "Was this poem a sort of...confession? "
     "I can't just out right ask, but... hmmm..."
-    m "Wow, [player]! Talk about an improvement!"
+show monika om at
+    mWow, [player]! Talk about an improvement!"
     mc "Huh? Oh. Uh. Thanks. I was much happier about this poem than the others. A bit bummed Sayori didn't get a chance to read it, though."
     "Okay, Monika, let's start prying."
-    m "I take it you found something or...someone to be an outlet?"
+show monika om at
+    mI take it you found something or...someone to be an outlet?"
     mc "Now that I think about it, this club has helped me come to terms with my emotions."
     "The club, huh? Maybe I'm overthinking things and he doesn't have THOSE feelings for Sayori? "
     "But I wouldn't be surprised if this poem sparked something..."
     
     mc "So, any other notes? Any improvements?"
-    m "Well, poetry is subjective, so I can't really say anything outside of staying true to yourself and keeping your muse close. "
-    m "From what you have here, you must have quite the muse."
+show monika om at
+    mWell, poetry is subjective, so I can't really say anything outside of staying true to yourself and keeping your muse close. "
+show monika om at
+    mFrom what you have here, you must have quite the muse."
     mc "I think it was the poems Yuri shared with me."
     "What? Yuri?"
-    m "Well, glad to see you're getting inspiration from all of us."
+show monika om at
+    mWell, glad to see you're getting inspiration from all of us."
     mc "Yeah. I guess your work earlier kinda inspired me too because I remember your poem about being in a similar position of not showing weakness and stuff."
     "Me as well, huh. Sayori, Yuri, not to mention how close he's gotten to Natsuki...it's all just friendship."
     "I sigh internally."
     "This is good. We are all proving to be his friends here. "
     "Nothing more."
     "Friends."
-    m "Yeah, It's still a subject I tend to avoid due to the discomfort, but I'm glad to see that you're comfortable enough to share such deep feelings with us. "
-    m "It reinforces my idea that the trust I put in my friends will help me through any hardships. And I must admit, I'm starting to consider you as a friend, [player]."
+show monika om at
+    mYeah, It's still a subject I tend to avoid due to the discomfort, but I'm glad to see that you're comfortable enough to share such deep feelings with us. "
+show monika om at
+    mIt reinforces my idea that the trust I put in my friends will help me through any hardships. And I must admit, I'm starting to consider you as a friend, [player]."
     "As I reach out to hand him his poem, I try to position my hands to graze his again. "
     "My efforts were in vain as he effortlessly avoided my hands."
     "Sigh...maybe next time"
@@ -509,83 +545,112 @@
     mc "I feel the same way. You've done a good job of making not only me, but the others feel welcome. Even those two have lightened up and got more comfortable."
     "We both look at Natsuki and Yuri as they are in deep discussion over each other's poem with a smile on each of their faces."
     mc "Well, I don't want to take up all the time. Do you mind if I read your poem now?"
-    m "Oh, of course! Here you go."
+show monika om at
+    mOh, of course! Here you go."
     "As I read I can't help but notice the obvious: the spacing. "
     "It's very much on purpose and I can tell it's for some sort of effect. Huh. I never thought of that as a possibility."
     "But the meaning is kinda confusing. It sounds like some sort of computer program or something, but...think. Metaphors. Hmmm...."
-    m "So? What are your thoughts?"
+show monika om at
+    mSo? What are your thoughts?"
     mc "To be honest, you're shooting sky high over me with this one. I think I may know but..."
-    m "It's okay. There's no wrong answers."
+show monika om at
+    mIt's okay. There's no wrong answers."
     mc "Okay. Uhh...I'm getting the idea of being stuck doing things you don't quite understand and sort of running on autopilot in the confusion. "
     mc "The last line and the title make me think of a computer file, so probably...a file others are writing to without the file's say so."
     "Monika looks at me with her jaw slightly dropped and a surprised demeanor."
     mc "Umm...that or its about some kind of A.I. gaining sentience, but...yeah."
-    m "That..was actually quite close for what I was going for."
+show monika om at
+    mThat..was actually quite close for what I was going for."
     mc "Really? I didn't take you much for the science fiction type."
-    m "*giggle* No, silly. The first explanation. I'm just shocked you got so close to the mark so fast."
+show monika om at
+    m*giggle* No, silly. The first explanation. I'm just shocked you got so close to the mark so fast."
     mc "Well, you all have taught me to look a bit deeper. Guess you all are starting to rub off on me."
     "Monika's face turns red in surprise as she begins to fluster. What did I say that would cause her to..."
     "My face begins to get red quickly."
 
     mc "I MEAN I'M LEARNING A LOT FROM YOU ALL IS ALL...Sorry if I uh..."
-    m "Ha ha ha! [player], it's okay. It just caught me, off guard is all. We're glad Natsuki wasn't in earshot for that one."
+show monika om at
+    mHa ha ha! [player], it's okay. It just caught me, off guard is all. We're glad Natsuki wasn't in earshot for that one."
     mc "Yeah, my shins can't take any more abuse."
-    m "To get back on track, yes. That was the general premise of my story. "
-    m "I actually got the idea while working on a project last night thinking about how a file can be created to do a specific thing and that thing only. "
-    m "If it doesn't behave correctly, it's usually deleted. Makes me think, what if the file was just trying something new. Why is that so bad?"
+show monika om at
+    mTo get back on track, yes. That was the general premise of my story. "
+show monika om at
+    mI actually got the idea while working on a project last night thinking about how a file can be created to do a specific thing and that thing only. "
+show monika om at
+    mIf it doesn't behave correctly, it's usually deleted. Makes me think, what if the file was just trying something new. Why is that so bad?"
     "I nod in agreement as the depth of this conversation is beginning to give me a headache. "
     "Luckily, my brain is saved by Monika's phone going off in her pocket."
-    m "Oh, looks like Sayori is home safe. Good. She also reminded me of the announcement I have to make now."
-    m "Okay, everyone! I have a quick announcement to make before we leave."
+show monika om at
+    mOh, looks like Sayori is home safe. Good. She also reminded me of the announcement I have to make now."
+show monika om at
+    mOkay, everyone! I have a quick announcement to make before we leave."
     "Yuri and Natsuki walk over to us to join the group. The fact that I don't see a frown and didn't hear any yelling tells me they must have made up. Good."
-    m "So, with the festival being in a few days, we did get the go ahead that we will be able to hold an event for our club since it is now official."
+show monika om at
+    mSo, with the festival being in a few days, we did get the go ahead that we will be able to hold an event for our club since it is now official."
     n "What would be the point of that?"
-    m "Well, the festival is a good opportunity to advertise our club to others in hopes of getting new members."
+show monika om at
+    mWell, the festival is a good opportunity to advertise our club to others in hopes of getting new members."
     n "Why do we need new members? We can barely keep this chucklemutts in line and he was just a warm body to make us official."
     mc "I love you too, Natsuki."
     "Natsuki just rolls her eyes at me while Monika attempts to ignore my retort."
-    m "Well, gaining more members is important for the club's longevity. "
-    m "If we can get a few underclassmen, then the club can keep going after we graduate. It can be seen as a legacy we leave this school."
+show monika om at
+    mWell, gaining more members is important for the club's longevity. "
+show monika om at
+    mIf we can get a few underclassmen, then the club can keep going after we graduate. It can be seen as a legacy we leave this school."
     
     n "I doubt it will work. I don't think anyone actually cares about literature. "
     n "We'll probably end up with a bunch of slackers or jerks trying to pad out their resumes."
     y "I concur with Natsuki's hesitancy. Improper members can negatively affect the dynamic of the atmosphere we have."
     n "Plus I don't wanna show out for people who won't even take me seriously. I'm not gonna make a fool of myself just so one person can read a flyer once."
-    m "I understand you guys. I know not many people share this interest."
-    m "But shouldn't that be why we put ourselves out there? "
-    m "So we can find the few that do? Natsuki, wouldn't you want to find someone else just as passionate about manga as you?"
+show monika om at
+    mI understand you guys. I know not many people share this interest."
+show monika om at
+    mBut shouldn't that be why we put ourselves out there? "
+show monika om at
+    mSo we can find the few that do? Natsuki, wouldn't you want to find someone else just as passionate about manga as you?"
     n "K..kinda"
-    m "And Yuri, wouldn't you want to see if there is anyone with novel recommendations from writers you've never heard of?"
+show monika om at
+    mAnd Yuri, wouldn't you want to see if there is anyone with novel recommendations from writers you've never heard of?"
     y "There are only so many hours in a day to research on adequate material..."
-    m "And [player], don't you want to no longer be the new one?"
+show monika om at
+    mAnd [player], don't you want to no longer be the new one?"
     "All the girls giggle at my expense."
     mc "I mean, a low bar is still a bar."
-    m "And I want to find people who need a safe space to enjoy their hobbies. No better way than to let them know at the festival so they can get a sneak peek."
+show monika om at
+    mAnd I want to find people who need a safe space to enjoy their hobbies. No better way than to let them know at the festival so they can get a sneak peek."
     n "When you put it that way...fine. So what are our options? Got any ideas already or are we brainstorming?"
-    m "Well, me and Sayori have been discussing the subject for a bit, and seeing how good your poems have been the last 2 days, we decided the best way to represent the club is to do a poetry performance."
+show monika om at
+    mWell, me and Sayori have been discussing the subject for a bit, and seeing how good your poems have been the last 2 days, we decided the best way to represent the club is to do a poetry performance."
     
     "..."
     "..."
     "Natsuki's and Yuri's faces are filled with dread."
     n "Pass. What's the other ideas?"
-    m "Huh? Well, we don't really have any others at the moment. To be fair, there's not much we can do to promote literature as individuals."
+show monika om at
+    mHuh? Well, we don't really have any others at the moment. To be fair, there's not much we can do to promote literature as individuals."
     y "While I am not opposed to providing my poetry for others to read over, performing them in public seems too..."
     n "I ain't puttin myself out there like that!"
     y "Y-yes. That sentiment exactly."
-    m "Come on, guys. Give it a chance. "
-    m "Look how much we've grown as writers after just two days. This can be a great growth opportunity not only for the club, but ourselves as individuals."
+show monika om at
+    mCome on, guys. Give it a chance. "
+show monika om at
+    mLook how much we've grown as writers after just two days. This can be a great growth opportunity not only for the club, but ourselves as individuals."
     "Natsuki and Yuri look at each other and then at me."
     n "Maybe...how long till we have to decide?"
-    m "Well the deadline to submit was this morning, so..the end of the meeting."
+show monika om at
+    mWell the deadline to submit was this morning, so..the end of the meeting."
     "Yuri/Natsuki: WHAT???"
     y "How can you make that decision without-"
     n "We don't get any sort of heads up?"
-    m "Look, it was an executive decision. Me and Sayori have been going over this even before [player] joined. "
-    m "While it was just back and forth talks for a while, we kept falling on poetry as the best event for our club."
+show monika om at
+    mLook, it was an executive decision. Me and Sayori have been going over this even before [player] joined. "
+show monika om at
+    mWhile it was just back and forth talks for a while, we kept falling on poetry as the best event for our club."
     n "I thought this was a group club where we all take a vote. Not Monika's puppet army!"
     y "This...is really unbecoming of someone who regards themselves as a fair leader."
     "Monika is taken aback by their remarks."
-    m "I just...we need to move forward or else we stay stagnant and..."
+show monika om at
+    mI just...we need to move forward or else we stay stagnant and..."
     "I can't take this anymore."
     
     mc "Come on you guys. Let's just give it a shot. I don't think Monika is being controlling. I feel like she's just helping us out of our bubble so we can all grow."
@@ -597,12 +662,16 @@
     "Natsuki stands with her arms crossed with a sign of defeat and Yuri looks down and away as if she's processing the situation."
     n "Hrmm..."
     y "When you put it that way..."
-    m "While I won't force you all to perform, I think it will go along much better if you do."
-    m "If we can all focus on the goal, I have no doubt we will all do great. "
-    m "And we won't just go out there without practice. For the rest of the week, we can focus on the festival. Tomorrow, we can begin practicing our performance."
+show monika om at
+    mWhile I won't force you all to perform, I think it will go along much better if you do."
+show monika om at
+    mIf we can all focus on the goal, I have no doubt we will all do great. "
+show monika om at
+    mAnd we won't just go out there without practice. For the rest of the week, we can focus on the festival. Tomorrow, we can begin practicing our performance."
     "Natsuki and Yuri's abrasive demeanor says it all."
     n "Wait, perform? In front of you all?"
-    m "Well, yeah. A bit of primer before performing in front of a larger group"
+show monika om at
+    mWell, yeah. A bit of primer before performing in front of a larger group"
     n "Bleh. Rather do it in front of strangers. It's less weird."
     mc "Wait, how is that LESS weird? "
     n "Strangers can't piece things together. Can't read deeper if they don't know you for real."
@@ -610,47 +679,62 @@
     y "I notice that those more aware of my personality tend to avoid...improper interpretations of my work."
     
     mc "You two should do fine. I'm the weak link here."
-    m "[player], you are in no way weak. Your work is getting better and with the right mindset, your performance can make it shine brighter."
+show monika om at
+    m[player], you are in no way weak. Your work is getting better and with the right mindset, your performance can make it shine brighter."
     "I'm left speechless with a stupid grin creeping on my face. I'm still not used to anyone other than Sayori giving me praise like that."
     n "I'm still not sure...can't we just not? Or at least do something else?"
-    m "We're already on the flyers the student council will be printing out. Doing nothing will make our club seem incompetent. "
-    m "As for something else, if anyone has any other ideas, I'm glad to hear you out."
+show monika om at
+    mWe're already on the flyers the student council will be printing out. Doing nothing will make our club seem incompetent. "
+show monika om at
+    mAs for something else, if anyone has any other ideas, I'm glad to hear you out."
     "The room is filled with silence as Natsuki and Yuri struggle to think of any alternative."
-    m "Then it's official. Tomorrow, we can practice in front of each other so we can get some practice in. We can leave Friday as a free day for now and we can go over the prep needed for Monday."
+show monika om at
+    mThen it's official. Tomorrow, we can practice in front of each other so we can get some practice in. We can leave Friday as a free day for now and we can go over the prep needed for Monday."
     "We all nod our heads to the announcement."
-    m "Glad we're all on the same page. Well, that will be all for today. You're all free to go and I hope you all come prepared tomorrow."
+show monika om at
+    mGlad we're all on the same page. Well, that will be all for today. You're all free to go and I hope you all come prepared tomorrow."
     "As we all pack our things up, I check my phone. "
     "Huh. No word from Sayori. "
     "Monika said she got a message that she was home. Maybe she's got another update. "
     "I wave to the others as they leave and walk up to Monika."
     mc "Hey, did you hear anything else from Sayori?"
-    m "Sorry, nothing since she said she was home. "
-    m "Sometimes, we can go through things that need some time to process. While your intentions are good, it may not be the best for her right now."
+show monika om at
+    mSorry, nothing since she said she was home. "
+show monika om at
+    mSometimes, we can go through things that need some time to process. While your intentions are good, it may not be the best for her right now."
     "I think about what she says and, yeah. It took me a while to open up and Sayori trusted me enough to let me open up to her. I should trust her the same way."
     mc "Thank you, Monika. For everything you've done for her."
     "Monika waves me off."
-    m "No thanks needed. She's my friend as well, so I care about her wellbeing just as much as you do."
+show monika om at
+    mNo thanks needed. She's my friend as well, so I care about her wellbeing just as much as you do."
     mc "Well, I'm glad you're in her life. At least she had someone for the time where I was..."
     "Before the silence can last enough for it to get awkward, Monika breaks it."
-    m "You're showing yourself to be a great friend as well. Not only to Sayori, but the entire club. "
-    m "I honestly can't thank you enough for helping me get those two to agree to the performance. I know Sayori really had her heart set on it since it was initially her idea."
+show monika om at
+    mYou're showing yourself to be a great friend as well. Not only to Sayori, but the entire club. "
+show monika om at
+    mI honestly can't thank you enough for helping me get those two to agree to the performance. I know Sayori really had her heart set on it since it was initially her idea."
     mc "No need to thank me. I just said what was on my mind is all."
-    m "And that can be more help than playing it safe and being quiet. You have more influence than you think."
+show monika om at
+    mAnd that can be more help than playing it safe and being quiet. You have more influence than you think."
     "Monika then gives me a sweet smile that I'm beginning to recognize as I spend more time with her. "
     "It's not a forced smile. It's quite natural, genuine and...dare I say...cute. That cute smile turn a bit awkward."
-    m "Hey, [player]? Are you okay? You're kinda..staring a bit. Wait! Is there something on my-"
+show monika om at
+    mHey, [player]? Are you okay? You're kinda..staring a bit. Wait! Is there something on my-"
     "Monika pulls out her phone and begins to look at herself."
     mc "Oh, no. Sorry. I kinda got lost in thought thinking about your smile."
     "..."
     "Ahhh! WHY DID I SAY THAT OUT LOUD!!!"
     "Monika notices my frozen awkwardness and begins to chuckle."
     mc "I-I didn't mean it like- I mean it's not wrong, but..uhh"
-    m "It's fine, [player]. I know I have a nice smile. It's okay to stare sometimes."
+show monika om at
+    mIt's fine, [player]. I know I have a nice smile. It's okay to stare sometimes."
     "As she winks at me I can feel my temperature rise from the blood rush due to embarrassment. "
     "Sure am glad Natsuki has already left."
-    m "Sorry, couldn't help but tease. But don't worry. I get lost in thought myself, so I understand. And thank you for the compliment."
+show monika om at
+    mSorry, couldn't help but tease. But don't worry. I get lost in thought myself, so I understand. And thank you for the compliment."
     mc "Uh...no problem. Welp, best to head off now. See ya Monika."
-    m "Have a good one, [player]. Try to keep your compliments to the clubroom. Don't want to give someone the wrong idea, right?"
+show monika om at
+    mHave a good one, [player]. Try to keep your compliments to the clubroom. Don't want to give someone the wrong idea, right?"
     mc "Y-yeah. Right."
     "I walk out completely embarrassed as Monika giggles to herself."
     scene bg house

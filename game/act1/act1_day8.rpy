@@ -138,7 +138,8 @@
 
     "As I walk away I can faintly hear their conversation."
 
-    m "I think you're right that he knows. Are you sure you didn't slip up anywhere about it?"
+show monika om at
+    mI think you're right that he knows. Are you sure you didn't slip up anywhere about it?"
 
     s "My trap has been shut, locked, and key destroyed. I still think he's been spying on me..."
     "I mean, if I was, it would be fair game since she started the spy game in the first place."
@@ -149,17 +150,20 @@
 
     mc "*Sigh* I get it now..."
 
-    m "Get what now?"
+show monika om at
+    mGet what now?"
 
     "Monika's voice startles me a bit, causing me to slightly jump in my seat."
 
-    m "Oh, sorry. I didn't mean to catch you off guard."
+show monika om at
+    mOh, sorry. I didn't mean to catch you off guard."
 
     mc "No, it's okay. I tend to space out a bit. I was just thinking about what Natsuki and Yuri meant about being nervous sharing and I'm starting to get it now."
 
     mc "It's the whole uncertainty of how others will receive it and...I guess I probably should have done something less for my first one."
 
-    m "Yeah, nerves are a little tense right now."
+show monika om at
+    mYeah, nerves are a little tense right now."
 
     "I look up to Monika and see her glancing towards the others."
 
@@ -169,22 +173,26 @@
 
     "As I begin to look down again, Monika steps over to my side and places her hand on my back."
 
-    m "Writing poetry can be very personal and sincere. I already know you and everyone else is worried about what critiques others will have."
+show monika om at
+    mWriting poetry can be very personal and sincere. I already know you and everyone else is worried about what critiques others will have."
     mc "Exactly. Which is why I should have written about something other tha-"
 
     "As I sit there silently, Monika speaks up again."
 
-    m "Don't worry. We're all friends here. You don't need to feel ashamed of sharing anything personal here."
+show monika om at
+    mDon't worry. We're all friends here. You don't need to feel ashamed of sharing anything personal here."
 
     mc "Heh..I wish I had your confidence."
 
-    m "To be honest, I'm not always that confident. About a lot of things."
+show monika om at
+    mTo be honest, I'm not always that confident. About a lot of things."
 
     mc "Really?"
 
     "Monika nods her head."
 
-    m "There's quite a handful of things that I lose all nerves about. But as president, I have to set a good example for others to follow. Hopefully my confidence helps you find your own."
+show monika om at
+    mThere's quite a handful of things that I lose all nerves about. But as president, I have to set a good example for others to follow. Hopefully my confidence helps you find your own."
 
     "I look back at Monika and smile at her."
 
@@ -192,15 +200,19 @@
 
     "Monika smiles back."
 
-    m "Just doing my job! And speaking of which..."
+show monika om at
+    mJust doing my job! And speaking of which..."
 
     "Monika turns to the rest of the club with Sayori now sitting next to Yuri and talking to her."
 
-    m "Okay, everyone!"
+show monika om at
+    mOkay, everyone!"
 
-    m " It's the moment we've all been waiting for. Let's start sharing our poems with each other. "
+show monika om at
+    m It's the moment we've all been waiting for. Let's start sharing our poems with each other. "
 
-    m "Now since we're at an odd number, we can have one person take time to reflect on their reception while the others wait. Do we have a volunteer for the first one to-"
+show monika om at
+    mNow since we're at an odd number, we can have one person take time to reflect on their reception while the others wait. Do we have a volunteer for the first one to-"
 
     y "I CAN WAIT FIRST!!!"
 
@@ -420,25 +432,30 @@
 
     "Natsuki hands me my poem as she walks over to Sayori. I take a look at who to go to next as Monika walks up to me."
 
-    m "So, how are you doing so far?"
+show monika om at
+    mSo, how are you doing so far?"
 
     mc "Oh. I'm fine. I guess I'm not as bad as I thought I'd be."
 
-    m "Oh? Sounds like you found a talent."
+show monika om at
+    mOh? Sounds like you found a talent."
 
     mc "Well, I wouldn't take it that far."
 
-    m "So, are you wanting to sit this one out or wait a bit more."
+show monika om at
+    mSo, are you wanting to sit this one out or wait a bit more."
 
     mc "If you don't mind, I would like to get to see everyone's first. I can sit out last"
 
-    m "Ah. Looking to reflect on everyone's input?"
+show monika om at
+    mAh. Looking to reflect on everyone's input?"
 
     mc "Yeah. See the differences and the notes before I start thinking about it more. "
 
     mc "Sayori and Natsuki showed me a few things and they're clicking. I wanna see if you and Yuri have similar outlooks."
 
-    m "We I'm glad to hear about the initiative! Tell you what, I can sit it out and you can go on to Yuri. I'm sure she'll give you quite a bit to reflect on."
+show monika om at
+    mWe I'm glad to hear about the initiative! Tell you what, I can sit it out and you can go on to Yuri. I'm sure she'll give you quite a bit to reflect on."
 
     mc "Yeah. Sounds good."
 
@@ -619,7 +636,8 @@
 
     y "I can- no wait there is...oooh what about-"
 
-    m "Okay guys, time to switch it up!"
+show monika om at
+    mOkay guys, time to switch it up!"
 
     "We both turn to Monika standing next to us as Sayori is waving Yuri towards her."
 
@@ -629,13 +647,16 @@
 
     "As she hands me back my poem, she walks over to Sayori."
 
-    m "Well, looks like you're on your last partner. How's it been? Sounds like you're getting some good feedback."
+show monika om at
+    mWell, looks like you're on your last partner. How's it been? Sounds like you're getting some good feedback."
 
     mc "I'll admit, I was quite nervous. But seeing how different everyone's style is puts things in perspective."
 
-    m "Glad to hear the reception has been positive for you! "
+show monika om at
+    mGlad to hear the reception has been positive for you! "
 
-    m "See, even though we have our own biases to our own styles, we can still appreciate the differences in each other and grow as a collective."
+show monika om at
+    mSee, even though we have our own biases to our own styles, we can still appreciate the differences in each other and grow as a collective."
 
     mc "Yeah. I feel like I learn a lot more from everyone through this than I thought. And I got to save the best for last."
 
@@ -651,15 +672,18 @@
 
     "My rambling is cut short by Monika's chuckle to herself."
 
-    m "Well, thank you for such a high regard. The top of your list is a great place to be. I don't mind sharing the spot with the others."
+show monika om at
+    mWell, thank you for such a high regard. The top of your list is a great place to be. I don't mind sharing the spot with the others."
 
     mc "Umm. Yeah. Um thanks for understanding."
 
-    m "Anytime. So, let's see what you have for us. I've been waiting to see this."
+show monika om at
+    mAnytime. So, let's see what you have for us. I've been waiting to see this."
 
     mc "Okay. I hope you don't-"
 
-    m "Stop selling yourself short all the time. Even if you don't think it's the best, it was still your best."
+show monika om at
+    mStop selling yourself short all the time. Even if you don't think it's the best, it was still your best."
 
     "All the other girls have been so supportive. The worst review I got was a meh. Of course Monika would take it positively."
 
@@ -669,11 +693,13 @@
 
     "That brightness soon fades as she begins reading and is eclipsed with a look of concern. As she looks up to me, I brace myself for the inevitable question."
 
-    m "I'm glad you're able to express yourself in a healthy way."
+show monika om at
+    mI'm glad you're able to express yourself in a healthy way."
 
     "That...was not a question."
 
-    m "I respect your boundaries so I won't pry. But I want you to know that not only I, but we are here for you. I wish you all the best as you get through your hardships."
+show monika om at
+    mI respect your boundaries so I won't pry. But I want you to know that not only I, but we are here for you. I wish you all the best as you get through your hardships."
 
     "She...didn't ask? Not even infer."
 
@@ -681,11 +707,13 @@
 
     mc "Th-thanks. I am getting better, but thanks for that."
 
-    m "As for your poem as a whole, how should I put this...are you sure this is your first time writing?"
+show monika om at
+    mAs for your poem as a whole, how should I put this...are you sure this is your first time writing?"
 
     mc "Yeah..."
 
-    m "Well color me surprised! This is quite good! There's a few things that can be improved for sure, but I wouldn't say it's bad in the least. Keep this up, and you might be able to teach me a thing or two."
+show monika om at
+    mWell color me surprised! This is quite good! There's a few things that can be improved for sure, but I wouldn't say it's bad in the least. Keep this up, and you might be able to teach me a thing or two."
 
     "I'm completely shocked by the positivity. Am I actually kinda good at this?"
 
@@ -693,15 +721,19 @@
 
     "Monika looks at me with a bit of disappointment as she sighs."
 
-    m "Okay, fine. The pacing is stumbling throughout. There could have been better word choices. "
+show monika om at
+    mOkay, fine. The pacing is stumbling throughout. There could have been better word choices. "
 
-    m "The rhyme attempt is very basic. Also, the metaphor of the mirror as a source of introspection is quite shallow."
+show monika om at
+    mThe rhyme attempt is very basic. Also, the metaphor of the mirror as a source of introspection is quite shallow."
 
     mc "Oh. Umm. I see..."
 
-    m "Still, with all those technical faults, it's the execution and the imagery that make it good. "
+show monika om at
+    mStill, with all those technical faults, it's the execution and the imagery that make it good. "
 
-    m "Just by reading this, you are showing others a deep part of you. That alone takes skill, not to mention courage."
+show monika om at
+    mJust by reading this, you are showing others a deep part of you. That alone takes skill, not to mention courage."
 
     "I sit in silence as I reflect on her words. I don't believe she's just trying to make me feel better. I truly believe she likes it for what it is. All of them did."
 
@@ -710,7 +742,8 @@
     "Oh crap! Why did I bring that up like that? Monika starts looking down to avoid eye contact."
 
     mc "A-anywho, uh, mind if I read your poem now?"
-    m "Oh, yes. Certainly."
+show monika om at
+    mOh, yes. Certainly."
 
     "Uhhh..huh..."
 
@@ -720,7 +753,8 @@
 
     "While I'm sitting there trying to decipher the poem, I notice Monika approaching me from behind."
 
-    m "You seem to be deep in thought about mine. Is it to your liking?"
+show monika om at
+    mYou seem to be deep in thought about mine. Is it to your liking?"
 
     "I just forward a little bit and turn back around to face her."
 
@@ -728,21 +762,25 @@
 
     "Monika starts grinning in a fashion similar to Sayori with my response."
 
-    m "I can see that outlook. And I'm glad that you brought your own thoughts to it. That means I did my job. "
+show monika om at
+    mI can see that outlook. And I'm glad that you brought your own thoughts to it. That means I did my job. "
 
-    m "I prefer to write with an abstract style to give the reader multiple views on the same piece. It's something I've been working really hard on and has grown more natural over time."
+show monika om at
+    mI prefer to write with an abstract style to give the reader multiple views on the same piece. It's something I've been working really hard on and has grown more natural over time."
 
     mc "Well, good job then! I'm not skilled enough of a reader to fully appreciate it, but I would love to revisit your poem later to see if I see anything else."
 
     "Monika smiles at me as she lightly blushes. Her demeanor seems to switch to embarrassment as looks away from me."
 
-    m "Well, we should probably move on. It's starting to run late."
+show monika om at
+    mWell, we should probably move on. It's starting to run late."
 
     "As I hand Monika her poem back, she seems to be avoiding eye contact."
 
     mc "Uh..so I'll just...yeah."
 
-    m "Uhh huh..Uh, right! *clap* Okay ladies! Final round!"
+show monika om at
+    mUhh huh..Uh, right! *clap* Okay ladies! Final round!"
 
     "Monika walks towards Sayori as Sayori slowly grows a sly grin while looking back and forth between me and Monika."
 
@@ -851,49 +889,61 @@
 
     "My stuttering is interrupted by a hard slam. I turn to the side and see something I never thought was possible: a furious looking Monika."
 
-    m "That is enough you two! How dare you try to use [player] as a tool for your juvenile argument!"
+show monika om at
+    mThat is enough you two! How dare you try to use [player] as a tool for your juvenile argument!"
 
     n "Hey! She started it!"
 
     y "I beg to differ! You started this!"
 
-    m "It doesn't matter who started it, I'm finishing it! Natsuki. You completely over reacted!"
+show monika om at
+    mIt doesn't matter who started it, I'm finishing it! Natsuki. You completely over reacted!"
 
     n "Overreacted? She-"
 
-    m "Called your poem cute. Fine. But you know Yuri and her tastes, right? What did you expect her reaction to be?"
+show monika om at
+    mCalled your poem cute. Fine. But you know Yuri and her tastes, right? What did you expect her reaction to be?"
 
-    m "Especially since that is an apt description of the flow of your poem. Sayori! Describe Natsuki's poem."
+show monika om at
+    mEspecially since that is an apt description of the flow of your poem. Sayori! Describe Natsuki's poem."
 
     "Sayori is a little taken off guard by being put on the spot."
 
     s "Uh...I remember it being quite bouncy and a bit fun until the end. Kinda funny in a way that it closelines you outta nowhere."
 
-    m "See? The message is what made it great, the last line as both the message and a subversion was genius. Other than blowing up on her, why didn't you ask her to elaborate?"
+show monika om at
+    mSee? The message is what made it great, the last line as both the message and a subversion was genius. Other than blowing up on her, why didn't you ask her to elaborate?"
 
     n "Well, I..."
 
     y "Did not think about it, like always."
 
-    m "Oh, you're not blameless in this at all, Yuri."
+show monika om at
+    mOh, you're not blameless in this at all, Yuri."
 
     y "Huh?"
 
-    m "Yes, we all appreciate your advanced vocabulary and appreciate that you give us a glimpse of the complexity of your soul, but you have to also take in consideration your audience, especially with sharing with others."
+show monika om at
+    mYes, we all appreciate your advanced vocabulary and appreciate that you give us a glimpse of the complexity of your soul, but you have to also take in consideration your audience, especially with sharing with others."
 
-    m "You also need to stop equating simplicity with low effort. No shade on anyone here, but did any of you get Yuri's poem when first reading it?"
+show monika om at
+    mYou also need to stop equating simplicity with low effort. No shade on anyone here, but did any of you get Yuri's poem when first reading it?"
 
     "We all look at each other and slowly shake our heads. Yuri's face begins to get flushed."
 
-    m "[player], did you get it after she explained it?"
+show monika om at
+    m[player], did you get it after she explained it?"
 
     mc "I kinda got it. To be honest, it made me wanna look a bit more into some of the words and meanings behind them."
 
-    m "And that just proves it. You two are arguing and insulting each other for not hitting your own personal mark. "
+show monika om at
+    mAnd that just proves it. You two are arguing and insulting each other for not hitting your own personal mark. "
 
-    m "Natsuki, you can't question Yuri's authenticity because she writes poems that challenge the reader. "
+show monika om at
+    mNatsuki, you can't question Yuri's authenticity because she writes poems that challenge the reader. "
 
-    m "And Yuri, you can't belittle Natsuki for writing poems that are easy to digest where the fun is in the journey of the poem."
+show monika om at
+    mAnd Yuri, you can't belittle Natsuki for writing poems that are easy to digest where the fun is in the journey of the poem."
 
     "Both girls are standing there drowning in their own shame and looking away at each other."
 
@@ -916,7 +966,8 @@
 
     "The room is shrouded in an uncomfortable silence. Monika is the one to break the silence by going with her catchphrase, although a bit forced."
 
-    m "Okay, everyone! With the exception of that last bit of drama, what were everyone's thoughts on the poem sharing? Anyone...regretting this experience?"
+show monika om at
+    mOkay, everyone! With the exception of that last bit of drama, what were everyone's thoughts on the poem sharing? Anyone...regretting this experience?"
 
     "As her composer seems to falter, Monika looks towards me and Sayori."
 
@@ -930,7 +981,8 @@
 
     n "*sigh* It wasn't too bad. It could have been...worse."
 
-    m "Would you all be willing to finish the week with this activity? If it's too uncomfortable, we can find something else."
+show monika om at
+    mWould you all be willing to finish the week with this activity? If it's too uncomfortable, we can find something else."
 
     s "I'm down!"
 
@@ -940,7 +992,8 @@
 
     "Yuri & Natsuki: I-...guess so..."
 
-    m "Great! Let's all try and do better tomorrow. We'll call the meeting here. Have a good day everyone."
+show monika om at
+    mGreat! Let's all try and do better tomorrow. We'll call the meeting here. Have a good day everyone."
 
     "As everyone is packing up, I notice a sniff in Natsuki's direction."
 
@@ -976,7 +1029,8 @@
 
     "Monika takes a deep breath and slowly turns her head to me while still resting her head in her hand. She is trying to keep a smile, but it's obviously strained."
 
-    m "Yeah. It's just...don't take this too hard on yourself, okay? Please just give us another chance."
+show monika om at
+    mYeah. It's just...don't take this too hard on yourself, okay? Please just give us another chance."
 
     mc "Hey.  Don't take it too hard either. It'll be okay."
 
@@ -984,17 +1038,21 @@
 
     s "I'm sorry I wasn't much help in that situation. I promise to step up more. You have me and [player] here if you need to talk."
 
-    m "Thanks guys. I really appreciate it, but right now, I think I need some time to cool off. "
+show monika om at
+    mThanks guys. I really appreciate it, but right now, I think I need some time to cool off. "
 
-    m "You two head home. I'll be fine."
+show monika om at
+    mYou two head home. I'll be fine."
 
     s "Okay. I'll call you later."
 
-    m "Mmmhmm. Talk to you later."
+show monika om at
+    mMmmhmm. Talk to you later."
 
     mc "Bye."
 
-    m "See ya..."
+show monika om at
+    mSee ya..."
 
     scene bg street_2_dusk
 
@@ -1068,7 +1126,8 @@
     "Monika?"
 
     #"[Show Phone Texts]"
-    m "Hey. Hope your evening is going well. I'm sorry for today and hope this doesn't sour you from the club. Anyway, Yuri wanted me to send this list to you. Sorry for the length, but I'm just the messenger."
+show monika om at
+    mHey. Hope your evening is going well. I'm sorry for today and hope this doesn't sour you from the club. Anyway, Yuri wanted me to send this list to you. Sorry for the length, but I'm just the messenger."
 
     "I notice a second text and...I take it these are her recommendations. "
 

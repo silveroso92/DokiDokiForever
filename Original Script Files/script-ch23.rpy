@@ -92,14 +92,17 @@ label ch23_main:
         hide natsuki
         $ pause(1.0)
         show monika 1g at l31
-        m "Aw, man..."
-        m "I'm the last one here again!"
+    show monika om at
+    mAw, man..."
+    show monika om at
+    mI'm the last one here again!"
         show yuri zorder 3 at f32
         y 1f "Were you practicing piano again?"
         show yuri zorder 2 at t32
         show monika zorder 3 at f31
         m 5a "Yeah..."
-        m "Ahaha..."
+    show monika om at
+    mAhaha..."
         show monika zorder 2 at t31
         show yuri zorder 3 at f32
         y 1m "You must have a lot of determination."
@@ -108,7 +111,8 @@ label ch23_main:
         show monika zorder 3 at f31
         m 1a "Well, maybe not determination..."
         m 3a "But I guess passion."
-        m "It motivates me to work hard for the festival, too."
+    show monika om at
+    mIt motivates me to work hard for the festival, too."
     else:
         show natsuki zorder 2 at t33
         show yuri zorder 3 at f32
@@ -136,8 +140,10 @@ label ch23_main:
         show natsuki zorder 2 at t33
         show yuri 3e
         show monika 1g at l31
-        m "Aw, man..."
-        m "I'm the last one here again!"
+    show monika om at
+    mAw, man..."
+    show monika om at
+    mI'm the last one here again!"
         show natsuki zorder 3 at f33
         n 2c "Well, [player] just walked in too."
         show natsuki zorder 2 at t33
@@ -146,7 +152,8 @@ label ch23_main:
         show yuri zorder 2 at t32
         show monika zorder 3 at f31
         m 5a "Yeah..."
-        m "Ahaha..."
+    show monika om at
+    mAhaha..."
         show monika zorder 2 at t31
         show yuri zorder 3 at f32
         y 1m "You must have a lot of determination."
@@ -155,7 +162,8 @@ label ch23_main:
         show monika zorder 3 at f31
         m 1a "Well, maybe not determination..."
         m 3a "But I guess passion."
-        m "It motivates me to work hard for the festival and..."
+    show monika om at
+    mIt motivates me to work hard for the festival and..."
         m 3n "Um..."
         show monika zorder 2 at t31
         show natsuki zorder 3 at f33
@@ -163,7 +171,8 @@ label ch23_main:
         show natsuki zorder 2 at t33
         show monika zorder 3 at f31
         m 1l "Right..."
-        m "I-I forgot..."
+    show monika om at
+    mI-I forgot..."
         show monika zorder 1 at thide
         hide monika
         show yuri zorder 3 at f32
@@ -206,19 +215,24 @@ label ch23_main:
         n 2k "...Monika?"
         show natsuki zorder 2 at t33
         show monika 1o zorder 3 at f31
-        m "Ah--"
+    show monika om at
+    mAh--"
         m 1n "Yeah, that's wonderful!"
-        m "It wouldn't be the same without you, Natsuki."
+    show monika om at
+    mIt wouldn't be the same without you, Natsuki."
     m 5 "Anyway, [player]..."
-    m "What do you want to do today?"
-    m "I was thinking we could--"
+show monika om at
+    mWhat do you want to do today?"
+show monika om at
+    mI was thinking we could--"
     show monika zorder 2 at t31
     show yuri zorder 3 at f32
     y 1l "We already have plans today."
     show yuri zorder 2 at t32
     show monika zorder 3 at f31
     m 1r "Ah..."
-    m "Is that so, Yuri?"
+show monika om at
+    mIs that so, Yuri?"
     show monika zorder 2 at t31
     show yuri zorder 3 at f32
     y 1y6 "That's correct."
@@ -227,11 +241,14 @@ label ch23_main:
     show yuri 1a zorder 2 at t32
     show monika zorder 3 at f31
     m 2l "I..."
-    m "I suppose..."
-    m "I was just--"
+show monika om at
+    mI suppose..."
+show monika om at
+    mI was just--"
     m 1r "Actually, it doesn't matter."
     m 1i "It really doesn't."
-    m "You guys can do whatever you want."
+show monika om at
+    mYou guys can do whatever you want."
     show monika zorder 2 at t31
     show yuri zorder 3 at hf32
     y 2y1 "{i}(Yes!){/i}{w=0.5}{nw}"
@@ -265,8 +282,10 @@ label ch23_end:
     show monika 4b zorder 2 at t32
     with wipeleft_scene
     play music t3
-    m "Okay, everyone!"
-    m "It's time to figure out the festival preparations."
+show monika om at
+    mOkay, everyone!"
+show monika om at
+    mIt's time to figure out the festival preparations."
     m 1i "Let's hurry and get this over with."
     if get_appeal("natsuki") >= 2:
         show natsuki 4q zorder 3 at f31
@@ -286,21 +305,24 @@ label ch23_end:
     m 2d "I'm going to be printing and assembling all the poetry pamphlets."
     if get_appeal("natsuki") >= 2:
         m 2i "Natsuki, you can make cupcakes."
-        m "I know you're at least good at that."
+    show monika om at
+    mI know you're at least good at that."
         show monika zorder 2 at t32
         show natsuki zorder 3 at f31
         n 5u "..."
         show natsuki zorder 2 at t31
         show monika zorder 3 at f32
     else:
-        m "Natsuki, I was thinking--"
+    show monika om at
+    mNatsuki, I was thinking--"
         show monika zorder 2 at t32
         show natsuki zorder 3 at f31
         n 2d "I want to make cupcakes!"
         show natsuki 2a zorder 2 at t31
         show monika zorder 3 at f32
         m 2a "...Yeah, that."
-        m "Glad we're on the same page."
+    show monika om at
+    mGlad we're on the same page."
     m 1m "Yuri, you can..."
     m 1r "...Well, it doesn't matter."
     m 1i "Do whatever you want, as long as you think it'll help."
@@ -319,7 +341,8 @@ label ch23_end:
     show yuri zorder 2 at t33
     show monika zorder 3 at f32
     m 2j "There, see?"
-    m "That's a great idea!"
+show monika om at
+    mThat's a great idea!"
     m 1a "And that gives us all something to do."
     show monika zorder 2 at t32
     show yuri zorder 3 at f33
@@ -359,7 +382,8 @@ label ch23_end:
     show natsuki zorder 2 at t31
     show monika zorder 3 at f32
     m 2g "Hey!"
-    m "I didn't even do anything!"
+show monika om at
+    mI didn't even do anything!"
     show monika zorder 2 at t32
     show natsuki zorder 3 at f31
     n 3e "Okay, then why not let [player] decide who to help instead of abusing your power?"
@@ -373,7 +397,8 @@ label ch23_end:
     show yuri zorder 2 at t33
     show monika zorder 3 at f32
     m 1r "Okay, fine!"
-    m "Fine."
+show monika om at
+    mFine."
     show monika 1h zorder 2 at t32
     show natsuki zorder 3 at f31
     n 3w "Jeez..."
@@ -442,16 +467,20 @@ label ch23_end:
         hide yuri
 
     m 5a "Yay, you picked me!"
-    m "We can meet at your house this weekend."
-    m "I promise it'll be fun."
-    m "Is Sunday okay with you?"
+show monika om at
+    mWe can meet at your house this weekend."
+show monika om at
+    mI promise it'll be fun."
+show monika om at
+    mIs Sunday okay with you?"
     show natsuki 1e zorder 3 at f31
     n "Are you fucking kidding me?"
     n "This isn't fair at all!"
     show natsuki zorder 2 at t31
     show monika zorder 3 at f32
     m 2i "It is fair, Natsuki."
-    m "It's what he chose."
+show monika om at
+    mIt's what he chose."
     show monika zorder 2 at t32
     show yuri 3r zorder 3 at f33
     y "No, it's not fair!"
@@ -461,7 +490,8 @@ label ch23_end:
     show monika zorder 3 at f32
     m 2r "Yuri, I didn't even give you any work."
     m 2i "You decided it for yourself."
-    m "You're being a little unreasonable here."
+show monika om at
+    mYou're being a little unreasonable here."
     stop music
     show monika zorder 2 at t32
     show yuri zorder 3 at f33
@@ -492,8 +522,10 @@ label ch23_end:
     with wipeleft
     "Yuri follows Monika and Natsuki to the door."
     show monika 5a zorder 2 at t11
-    m "Hey, [player]..."
-    m "Yuri is really something, isn't she?"
+show monika om at
+    mHey, [player]..."
+show monika om at
+    mYuri is really something, isn't she?"
     show monika zorder 1 at thide
     hide monika
     "Monika giggles as Yuri pushes her out the door."
@@ -690,23 +722,32 @@ label yuri_kill_3:
     show natsuki at lhide
     hide natsuki
     "Natsuki runs away."
-    m "..."
+show monika om at
+    m..."
     show monika 2b zorder 2 at t11
-    m "I'm here!"
+show monika om at
+    mI'm here!"
     m 2d "[player], did something happen?"
-    m "Natsuki just ran past me..."
+show monika om at
+    mNatsuki just ran past me..."
     m 2i "...Oh..."
-    m "...Oh."
+show monika om at
+    m...Oh."
     m 2r "..."
     m 2l "Ahahaha!"
-    m "Well, that's a shame."
+show monika om at
+    mWell, that's a shame."
     m 2d "Wait, were you here the entire weekend, [player]?"
-    m "Oh, jeez..."
+show monika om at
+    mOh, jeez..."
     m 2g "I didn't realize the script was broken that badly."
-    m "I'm super sorry!"
-    m "It must have been pretty boring..."
+show monika om at
+    mI'm super sorry!"
+show monika om at
+    mIt must have been pretty boring..."
     m 2e "I'll make it up to you, okay?"
-    m "Just gimme a sec..."
+show monika om at
+    mJust gimme a sec..."
     $ console.clear_history()
     $ console("os.remove(\"characters/yuri.chr\")", "yuri.chr deleted successfully.")
     $ delete_character("yuri")
@@ -719,9 +760,11 @@ label yuri_kill_3:
     $ gtext = glitchtext(10)
     "Monika lifts the foil from [gtext]'s tray and takes a cupcake."
     m 2b "Seriously, these are the best!"
-    m "I really just had to have one, since it's the last time I'll ever get the chance to."
+show monika om at
+    mI really just had to have one, since it's the last time I'll ever get the chance to."
     m 2a "You know, before they stop existing and everything."
-    m "...But anyway, I really shouldn't be making you wait any longer."
+show monika om at
+    m...But anyway, I really shouldn't be making you wait any longer."
     m 2j "Just bear with me, okay?"
     m 2a "This should only take a second."
 

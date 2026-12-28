@@ -669,27 +669,39 @@ label ch1_m_end2:
     mc "Sorry, I'm not really the right person to ask for feedback..."
     m 2e "Ahaha. It's okay."
     m 2b "Yeah, that kind of style has gotten pretty popular nowadays."
-    m "That is, a lot of poems have been putting emphasis on the timing between words and lines."
+show monika om at
+    mThat is, a lot of poems have been putting emphasis on the timing between words and lines."
     m 2a "When performed out loud, it can be really powerful."
     mc "What was the inspiration behind this one?"
-    m "Ah..."
+show monika om at
+    mAh..."
     m 3d "Well, I'm not sure if I know how to put it..."
     m 3a "I guess you could say that I had some kind of epiphany recently."
-    m "It's been influencing my poems a bit."
+show monika om at
+    mIt's been influencing my poems a bit."
     mc "An epiphany?"
     m 1a "Yeah...something like that."
-    m "I'm kind of nervous to talk about deep stuff like that, because it's kind of coming on strongly..."
-    m "Maybe after everyone is better friends with each other."
+show monika om at
+    mI'm kind of nervous to talk about deep stuff like that, because it's kind of coming on strongly..."
+show monika om at
+    mMaybe after everyone is better friends with each other."
     m 1j "Anyway..."
     m 3b "Here's Monika's Writing Tip of the Day!"
-    m "Sometimes when you're writing a poem - or a story - your brain gets too fixated on a specific point..."
-    m "If you try so hard to make it perfect, then you'll never make any progress."
-    m "Just force yourself to get something down on the paper, and tidy it up later!"
-    m "Another way to think about it is this:"
-    m "If you keep your pen in the same spot for too long, you'll just get a big dark puddle of ink."
-    m "So just move your hand, and go with the flow!"
+show monika om at
+    mSometimes when you're writing a poem - or a story - your brain gets too fixated on a specific point..."
+show monika om at
+    mIf you try so hard to make it perfect, then you'll never make any progress."
+show monika om at
+    mJust force yourself to get something down on the paper, and tidy it up later!"
+show monika om at
+    mAnother way to think about it is this:"
+show monika om at
+    mIf you keep your pen in the same spot for too long, you'll just get a big dark puddle of ink."
+show monika om at
+    mSo just move your hand, and go with the flow!"
     m 3k "...That's my advice for today!"
-    m "Thanks for listening~"
+show monika om at
+    mThanks for listening~"
     return
 
 label ch2_m_end:
@@ -697,64 +709,91 @@ label ch2_m_end:
     mc "Hm..."
     mc "It's even more abstract than your last one, huh?"
     m 5 "Ahaha..."
-    m "I guess it's just the way I write..."
-    m "I'm sorry if you don't like it."
+show monika om at
+    mI guess it's just the way I write..."
+show monika om at
+    mI'm sorry if you don't like it."
     mc "No, I never said that."
     mc "It's just a kind of thing I've never really seen before, I guess."
     m 2a "I kind of like playing with my space on the paper..."
-    m "Choosing where and how to space your words can totally change the mood of the poem."
+show monika om at
+    mChoosing where and how to space your words can totally change the mood of the poem."
     m 2b "It's almost like magic."
-    m "The way I wrote the lines really short makes it feel like they're trying to speak over the noise."
+show monika om at
+    mThe way I wrote the lines really short makes it feel like they're trying to speak over the noise."
     mc "I see..."
     mc "It's still hard for me to tell what it's about, though."
     m 2k "Ahaha."
     m 4a "Sometimes asking what a poem is about isn't the right question."
-    m "A poem can be as abstract as a physical expression of a feeling."
-    m "Or a conversation with the reader."
-    m "So putting it that way, not every poem is {i}about{/i} something."
-    m "Anyway..."
+show monika om at
+    mA poem can be as abstract as a physical expression of a feeling."
+show monika om at
+    mOr a conversation with the reader."
+show monika om at
+    mSo putting it that way, not every poem is {i}about{/i} something."
+show monika om at
+    mAnyway..."
     m 3b "Here's Monika's Writing Tip of the Day!"
-    m "Sometimes you'll find yourself facing a difficult decision..."
-    m "When that happens, don't forget to save your game!"
-    m "You never know when you might change your mind..."
-    m "...or when something unexpected may happen!"
+show monika om at
+    mSometimes you'll find yourself facing a difficult decision..."
+show monika om at
+    mWhen that happens, don't forget to save your game!"
+show monika om at
+    mYou never know when you might change your mind..."
+show monika om at
+    m...or when something unexpected may happen!"
     m 3d "Wait...is this tip even about writing?"
     m 3k "What am I even talking about?"
-    m "Ahaha!"
+show monika om at
+    mAhaha!"
     m 3b "...That's my advice for today!"
-    m "Thanks for listening~"
+show monika om at
+    mThanks for listening~"
     return
 
 label ch3_m_end:
     $ poem_db.show_poem("poem_m3")
     m 1a "You know..."
-    m "I feel like learning and looking for answers are the sorts of things that give life meaning."
+show monika om at
+    mI feel like learning and looking for answers are the sorts of things that give life meaning."
     m 1e "Not to get too philosophical or anything..."
     m 1a "But it was kind of on my mind, so that's what I wrote about."
     mc "I see..."
     mc "I never really put much thought into it."
     m 1d "In a way, it's almost paradoxical."
-    m "Because if we had all the answers, wouldn't the world start to lose its meaning?"
+show monika om at
+    mBecause if we had all the answers, wouldn't the world start to lose its meaning?"
     mc "You know, there's one thing I noticed..."
     mc "It seems like everyone in the club prefers writing about things that are more sad than happy."
     m 1k "Ahaha. Are you surprised?"
     m 1a "I mean, if everything was okay..."
-    m "We wouldn't really have anything to write about, would we?"
-    m "Humans aren't two-dimensional creatures."
-    m "I think you'd know that better than anyone."
+show monika om at
+    mWe wouldn't really have anything to write about, would we?"
+show monika om at
+    mHumans aren't two-dimensional creatures."
+show monika om at
+    mI think you'd know that better than anyone."
     mc "You mean one-dimensional...?"
     m 1l "Ah...yeah, that!"
     m 1a "Anyway..."
     m 3b "Here's Monika's Writing Tip of the Day!"
-    m "Are you ever too shy to share your writing because you're afraid it's not that good?"
-    m "It can be really disheartening to get a lukewarm response to something you put so much into."
-    m "But if you find other people who enjoy writing, then sharing becomes a lot easier!"
-    m "Because instead of just telling you that your writing is good, or okay, or bad..."
-    m "They'll want to focus more on everything that went into it, and the things you can work on."
-    m "It's much more encouraging that way, and it will make you want to continue improving."
-    m "It's almost like having your own little Literature Club, don't you think?"
+show monika om at
+    mAre you ever too shy to share your writing because you're afraid it's not that good?"
+show monika om at
+    mIt can be really disheartening to get a lukewarm response to something you put so much into."
+show monika om at
+    mBut if you find other people who enjoy writing, then sharing becomes a lot easier!"
+show monika om at
+    mBecause instead of just telling you that your writing is good, or okay, or bad..."
+show monika om at
+    mThey'll want to focus more on everything that went into it, and the things you can work on."
+show monika om at
+    mIt's much more encouraging that way, and it will make you want to continue improving."
+show monika om at
+    mIt's almost like having your own little Literature Club, don't you think?"
     m 3k "...That's my advice for today!"
-    m "Thanks for listening~"
+show monika om at
+    mThanks for listening~"
     return
 
 ## Poem Opinion Responses
@@ -1044,9 +1083,12 @@ label ch2_n_good:
             hide natsuki
             "Red-faced, Natsuki quickly walks out of the room."
             show monika 1d zorder 2 at t11
-            m "Hey, [player]..."
-            m "Did you do something to Natsuki?"
-            m "I just saw her rush out like that..."
+        show monika om at
+    mHey, [player]..."
+        show monika om at
+    mDid you do something to Natsuki?"
+        show monika om at
+    mI just saw her rush out like that..."
             m 2g "You didn't do anything terrible, did you?"
             mc "N-No!"
             mc "I just told her that--"
@@ -1057,26 +1099,33 @@ label ch2_n_good:
             if m_readpoem:
                 "She skims over it a second time, her smile not fading from her face."
                 m 2a "I see."
-                m "At first I just thought you liked her writing style..."
-                m "But you wrote this {i}for{/i} Natsuki, didn't you?"
+            show monika om at
+    mAt first I just thought you liked her writing style..."
+            show monika om at
+    mBut you wrote this {i}for{/i} Natsuki, didn't you?"
             else:
                 $ n_poemearly = True
                 "She reads through it, her smile not fading from her face."
                 m 2a "I see."
-                m "You wrote this for Natsuki, didn't you?"
+            show monika om at
+    mYou wrote this for Natsuki, didn't you?"
             mc "I-I mean..."
             mc "Not really..."
             m 2d "In fact, didn't she like your poem a lot the other day, too?"
-            m "I'm surprised you know her taste so well already."
+        show monika om at
+    mI'm surprised you know her taste so well already."
             m 4a "Are you sure you're not cheating, [player]?"
             mc "Cheating...?"
             mc "What do you mean by that?"
             m 5a "Never mind, I'm just kidding. Ahaha!"
             "I didn't understand Monika's joke at all."
-            m "Anyway..."
+        show monika om at
+    mAnyway..."
             m 1a "How do you think Natsuki feels about you?"
-            m "Oh, you don't need to answer that."
-            m "It was just something for you to think about."
+        show monika om at
+    mOh, you don't need to answer that."
+        show monika om at
+    mIt was just something for you to think about."
             show monika zorder 2 at t22
             show natsuki 4e at l21
             n "Hey!"
@@ -1095,7 +1144,8 @@ label ch2_n_good:
             show natsuki zorder 2 at t21
             show monika zorder 3 at f22
             m 1d "Eh?"
-            m "But [player] wrote this poem."
+        show monika om at
+    mBut [player] wrote this poem."
             m 1a "And we're supposed to share with everyone, right?"
             show monika zorder 2 at t22
             show natsuki zorder 3 at f21
@@ -1114,7 +1164,8 @@ label ch2_n_good:
             n "Why are you looking at me like that??"
             show natsuki zorder 2 at t21
             show monika zorder 3 at f22
-            m "Like what?"
+        show monika om at
+    mLike what?"
             show monika zorder 2 at t22
             show natsuki zorder 3 at f21
             n 12b "Ugh..."
@@ -1139,7 +1190,8 @@ label ch2_n_good:
                 show natsuki zorder 2 at t21
                 show monika zorder 3 at f22
                 m 2a "Well... I guess [player] is right, Natsuki..."
-                m "It's not fair if you don't let everyone finish reading it."
+            show monika om at
+    mIt's not fair if you don't let everyone finish reading it."
                 show monika zorder 2 at t22
                 show natsuki zorder 3 at f21
                 n "..."
@@ -2364,24 +2416,31 @@ label ch3_y_good:
 
 label ch1_m_start:
     m 1b "Hi, [player]!"
-    m "Having a good time so far?"
+show monika om at
+    mHaving a good time so far?"
     mc "Ah...yeah."
     m 1k "Good! Glad to hear it!"
     m 4a "By the way, since you're new and everything..."
-    m "If you ever have any suggestions for the club, like new activities, or things we can do better..."
+show monika om at
+    mIf you ever have any suggestions for the club, like new activities, or things we can do better..."
     m 4b "I'm always listening!"
-    m "Don't be afraid to bring things up, okay?"
+show monika om at
+    mDon't be afraid to bring things up, okay?"
     show monika 4a
     mc "Alright...I'll keep that in mind."
     "Of course I'll be afraid to bring things up."
     "I'm much better off just going with the flow until I'm more settled in."
     m 1a "Anyway..."
-    m "Want to share your poem with me?"
+show monika om at
+    mWant to share your poem with me?"
     mc "It's kind of embarrassing, but I guess I have to."
     m 5a "Ahahaha!"
-    m "Don't worry, [player]!"
-    m "We're all a little embarrassed today, you know?"
-    m "But it's that sort of barrier that we'll all learn to get past soon."
+show monika om at
+    mDon't worry, [player]!"
+show monika om at
+    mWe're all a little embarrassed today, you know?"
+show monika om at
+    mBut it's that sort of barrier that we'll all learn to get past soon."
     mc "Yeah, that's true."
     "I hand Monika my poem."
     m 2a "...Mhm!"
@@ -2394,11 +2453,14 @@ label ch1_m_start:
     mc "It could take a while before I feel comfortable doing this."
     m 1k "That's okay!"
     m 1b "I'd love to see you try new things."
-    m "That's the best way to find the kind of style that suits you."
+show monika om at
+    mThat's the best way to find the kind of style that suits you."
     m 3e "Everyone else might be a little bit biased toward their own kinds of styles..."
     m 3a "But I'll always help you find what suits you the most!"
-    m "So don't force yourself to write the way everyone else wants you to write."
-    m "It's not like you have to worry about impressing them or anything."
+show monika om at
+    mSo don't force yourself to write the way everyone else wants you to write."
+show monika om at
+    mIt's not like you have to worry about impressing them or anything."
     m 5 "Ahaha!"
     mc "Ahaha..."
     m 1a "Anyway, do you want to read my poem now?"
@@ -2416,7 +2478,8 @@ label ch2_m_start:
     # This if statement checks if Monika read your poem when sharing with Natsuki.
     if n_poemearly:
         $ n_poemearly = False
-        m "That was kind of silly with Natsuki earlier, wasn't it?"
+    show monika om at
+    mThat was kind of silly with Natsuki earlier, wasn't it?"
         m 1j "I'm glad the two of you have been getting along so well."
         mc "..."
         "That's one way of putting it..."
@@ -2424,37 +2487,47 @@ label ch2_m_start:
         m 1a "I like the way this one turned out, so I hope you do too~"
         return
     else:
-        m "How's the writing going?"
+    show monika om at
+    mHow's the writing going?"
         mc "Alright, I guess..."
         m 2k "I'll take that."
         m 2b "As long as it's not going bad!"
         m 2a "I'm happy that you're applying yourself."
-        m "Maybe soon you'll come up with a masterpiece!"
+    show monika om at
+    mMaybe soon you'll come up with a masterpiece!"
         mc "Ahaha, I wouldn't count on that..."
         m 2a "You never know!"
-        m "Want to share what you wrote for today?"
+    show monika om at
+    mWant to share what you wrote for today?"
         mc "Sure... Here you go."
         "I give my poem to Monika."
-        m "..."
-        m "...Alright!"
+    show monika om at
+    m..."
+    show monika om at
+    m...Alright!"
         $ nextscene = get_monika_scene(1)
         call expression nextscene
 
         m 1a "But anyway..."
-        m "You want to read my poem now?"
-        m "I like the way this one turned out, so I hope you do too~"
+    show monika om at
+    mYou want to read my poem now?"
+    show monika om at
+    mI like the way this one turned out, so I hope you do too~"
         mc "Alright, let's take a look."
         return
 
 label ch3_m_start:
     m 2a "Hi [player]~"
-    m "Have you thought about what you want to submit to perform at the festival?"
+show monika om at
+    mHave you thought about what you want to submit to perform at the festival?"
     mc "Well..."
     "Being in this club is one thing, but performing in front of a bunch of people..."
     mc "...I'll have to give it some more thought."
     m 2b "Okay, no pressure!"
-    m "But whatever you do, I'm sure it'll turn out great."
-    m "It would also make me happy to see."
+show monika om at
+    mBut whatever you do, I'm sure it'll turn out great."
+show monika om at
+    mIt would also make me happy to see."
     m 2k "Ahaha!"
     if n_poemearly:
         $ n_poemearly = False
@@ -2464,12 +2537,14 @@ label ch3_m_start:
         m 1a "Anyway, let's take a look at today's poem!"
         mc "Sure..."
         "I let Monika take the poem I'm holding in my hands."
-        m "..."
+    show monika om at
+    m..."
         $ nextscene = get_monika_scene(2)
         call expression nextscene
 
         m 1a "Anyway...!"
-        m "I'll share my poem with you now, alright?"
+    show monika om at
+    mI'll share my poem with you now, alright?"
         mc "Er..."
         mc "Alright..."
         return
@@ -2484,51 +2559,71 @@ label m_natsuki_1:
     m 2k "Ahahaha!"
     mc "Oh jeez..."
     m 1b "No, no!"
-    m "It kind of makes me think of something Natsuki would write."
-    m "And she's a good writer, too."
+show monika om at
+    mIt kind of makes me think of something Natsuki would write."
+show monika om at
+    mAnd she's a good writer, too."
     m 5a "So take that as a compliment!"
     mc "Ahaha..."
     mc "If you say so."
-    m "Yep!"
+show monika om at
+    mYep!"
     m 1a "By any chance have you read anything by Shel Silverstein?"
     mc "Eh?"
     mc "Maybe a long time ago..."
-    m "He's famous for telling all kinds of stories in just a few simple words."
-    m "His poems can be funny, endearing, or even sad..."
+show monika om at
+    mHe's famous for telling all kinds of stories in just a few simple words."
+show monika om at
+    mHis poems can be funny, endearing, or even sad..."
     m 3d "And sometimes they're only a few lines long."
-    m "They might even feel like they're written for kids, but if you think about them..."
-    m "They can express views of the world that would apply to anybody."
+show monika om at
+    mThey might even feel like they're written for kids, but if you think about them..."
+show monika om at
+    mThey can express views of the world that would apply to anybody."
     mc "I see..."
     mc "So you're saying that Natsuki is kind of like that?"
     m 2a "Sort of."
-    m "Maybe she's not an expert..."
-    m "But you probably won't find much filler in her poems."
-    m "They might be easy to write, but they're super challenging to get the meaning through."
+show monika om at
+    mMaybe she's not an expert..."
+show monika om at
+    mBut you probably won't find much filler in her poems."
+show monika om at
+    mThey might be easy to write, but they're super challenging to get the meaning through."
     m 2b "So I can see why it would be your kind of poem to explore!"
     return
 
 label m_sayori_1:
     m 2a "I like this one!"
-    m "It makes me think of something Sayori would like."
+show monika om at
+    mIt makes me think of something Sayori would like."
     mc "Is that so?"
     m 2d "You and Sayori are really good friends, right?"
-    m "I wouldn't be surprised if you had those sorts of things in common."
+show monika om at
+    mI wouldn't be surprised if you had those sorts of things in common."
     mc "Ah, well..."
     mc "We may be good friends, but Sayori and I are actually really different."
-    m "Hmm..."
-    m "Well, that may be the case."
+show monika om at
+    mHmm..."
+show monika om at
+    mWell, that may be the case."
     m 3a "But maybe there are also some similarities that you wouldn't expect."
-    m "The way she talks about you..."
-    m "It sounds like the two of you really care about each other's well-being."
-    m "Even if you show it in different ways, it ends up being more similar than you'd think."
+show monika om at
+    mThe way she talks about you..."
+show monika om at
+    mIt sounds like the two of you really care about each other's well-being."
+show monika om at
+    mEven if you show it in different ways, it ends up being more similar than you'd think."
     m 1a "So I think that's the kind of vibe I get when reading your poem."
     mc "Hmm..."
     mc "You sure you're not reading into it too much?"
     m 5 "Ahaha! I could be!"
-    m "Oh gosh, I sound like Yuri..."
+show monika om at
+    mOh gosh, I sound like Yuri..."
     m 2a "...But in any case, Sayori's writing has kind of a gentle feel to it."
-    m "I can tell that she likes exploring with emotions, like happiness and sadness."
-    m "Who knew that someone so happy would enjoy sad things, too?"
+show monika om at
+    mI can tell that she likes exploring with emotions, like happiness and sadness."
+show monika om at
+    mWho knew that someone so happy would enjoy sad things, too?"
     mc "Yeah... That's totally unexpected."
     m 2j "Well, to each their own~"
     m 2a "And you shouldn't be afraid to experiment a little bit, either."
@@ -2536,44 +2631,59 @@ label m_sayori_1:
 
 label m_yuri_1:
     m 1a "Great job, [player]!"
-    m "I was going 'Ooh' in my head while reading it."
+show monika om at
+    mI was going 'Ooh' in my head while reading it."
     m 1j "It's really metaphorical!"
     m 1a "I'm not sure why, but I didn't expect you to go for something so deep."
     m 3b "I guess I underestimated you!"
     mc "It's easiest for me to keep everyone's expectations low."
     mc "That way, it always counts when I put in some effort."
     m 5a "Ahaha! That's not very fair!"
-    m "Well, I guess it worked, anyway."
+show monika om at
+    mWell, I guess it worked, anyway."
     m 2a "You know that Yuri likes this kind of writing, right?"
-    m "Writing that's full of imagery and symbolism."
+show monika om at
+    mWriting that's full of imagery and symbolism."
     m 2d "Unlike Sayori, who likes using simple and direct words to describe happiness and sadness..."
-    m "Yuri likes it when readers are left to derive their own meaning out of it."
+show monika om at
+    mYuri likes it when readers are left to derive their own meaning out of it."
     m 4d "It's very challenging to write like that effectively."
-    m "Both allowing people to get something out of it just by feel..."
-    m "Or letting them deeply analyze all of the nuances."
-    m "It can take years of practice, which I'm assuming Yuri has at this point."
+show monika om at
+    mBoth allowing people to get something out of it just by feel..."
+show monika om at
+    mOr letting them deeply analyze all of the nuances."
+show monika om at
+    mIt can take years of practice, which I'm assuming Yuri has at this point."
     m 1e "I never really asked, though..."
     mc "I'm sure I'm nowhere near her level yet."
     m 2b "Don't worry so much about that!"
-    m "You do your own thing."
-    m "Just keep exploring, and learn by trying new things!"
+show monika om at
+    mYou do your own thing."
+show monika om at
+    mJust keep exploring, and learn by trying new things!"
     return
 
 label m_natsuki_2:
     m 1j "It's pretty good~"
     m 1a "You've been spending some time with Natsuki, haven't you?"
-    m "You must like her writing style."
+show monika om at
+    mYou must like her writing style."
     mc "Ah, yeah..."
     mc "I think it's a neat way to tell a story."
     m 2a "Mhm. I don't disagree."
-    m "Natsuki's poems may be cute, but they're also meaningful."
-    m "I can see why you'd be into the style."
-    m "I guess that means you're not as much a fan of Yuri's poems, then?"
+show monika om at
+    mNatsuki's poems may be cute, but they're also meaningful."
+show monika om at
+    mI can see why you'd be into the style."
+show monika om at
+    mI guess that means you're not as much a fan of Yuri's poems, then?"
     mc "Ah-- I wouldn't say that..."
     mc "I kind of like everyone's poems."
     m 2d "That's true, but I'm sure you like some more than others, right?"
-    m "Like Yuri's use of complex words and symbolism..."
-    m "Or Sayori's way of expressing happiness or sadness in a more direct way."
+show monika om at
+    mLike Yuri's use of complex words and symbolism..."
+show monika om at
+    mOr Sayori's way of expressing happiness or sadness in a more direct way."
     m 2a "You must have some kind of preference, don't you?"
     m 4l "Ah, not that it's a contest or anything!"
     m 4a "I was just curious, that's all."
@@ -2585,19 +2695,23 @@ label m_sayori_2:
     m 4b "You two are like the dynamic duo!"
     mc "Ahaha... That's kind of exaggerating it."
     m 2a "Yeah, probably."
-    m "But you do spend a lot of time with her even in this club, don't you?"
+show monika om at
+    mBut you do spend a lot of time with her even in this club, don't you?"
     m 2j "Then again, I don't blame you for being a little shy~"
     mc "I-I'm not shy, it's just..."
     m 5 "Ahaha! I'm just teasing."
-    m "I know it takes a bit of time to make friends with everyone."
+show monika om at
+    mI know it takes a bit of time to make friends with everyone."
     m 2d "But Yuri and Natsuki are super interesting people, so don't be afraid to give them their share of time!"
-    m "And you can talk to me every now and then too..."
+show monika om at
+    mAnd you can talk to me every now and then too..."
     m 1e "I'm not, like, unapproachable or anything, am I?"
     mc "Ah, no, it's nothing like that..."
     mc "I'm just still getting used to being here, that's all."
     m 1a "Yeah..."
     m 1l "I'm sorry if I was putting pressure on you or something!"
-    m "I really didn't mean it like that."
+show monika om at
+    mI really didn't mean it like that."
     mc "No, don't worry."
     mc "I get what you're saying."
     m 1a "Well, alright~"
@@ -2605,31 +2719,38 @@ label m_sayori_2:
 
 label m_yuri_2:
     m 2b "This one's good!"
-    m "It feels like you're not only getting more comfortable with your style..."
-    m "But the imagery is better than the last one I read!"
+show monika om at
+    mIt feels like you're not only getting more comfortable with your style..."
+show monika om at
+    mBut the imagery is better than the last one I read!"
     m 2a "Just wondering, but have you been finding inspiration in Yuri's writing style?"
     mc "Hmm..."
     mc "I guess so."
     mc "You can't deny that she's talented."
     m 4k "Yeah, totally!"
     m 4a "I think her poems are the most..."
-    m "...Romantic."
+show monika om at
+    m...Romantic."
     m 1a "That's the best way to describe it."
     m 1d "She's like a totally different person when she picks up a pen..."
     mc "I noticed that, too."
     mc "Or when she's talking about literature, it's like a light turns on inside her."
     m 2a "Mhm!"
-    m "Sadly, it's hard to get much personal conversation out of her..."
+show monika om at
+    mSadly, it's hard to get much personal conversation out of her..."
     m 2m "Trust me, I've tried..."
-    m "Who knows what goes on in that head of hers?"
+show monika om at
+    mWho knows what goes on in that head of hers?"
     mc "I hope you don't mean that in a bad way."
     m 1g "No, of course not!"
-    m "I just meant that I wish she didn't keep so much to herself..."
+show monika om at
+    mI just meant that I wish she didn't keep so much to herself..."
     m 1e "But still, defending her like that..."
     m 5 "You must be pretty into her..."
     mc "Eh?!"
     mc "You...completely misunderstood!"
-    m "Ahaha! Calm down, I'm kidding!"
+show monika om at
+    mAhaha! Calm down, I'm kidding!"
     m 2a "Besides, I'm pretty sure she's already got a boyfriend..."
     mc "Wait, really?"
     m 2k "Yeah. A fictional one, anyway."
@@ -2637,106 +2758,140 @@ label m_yuri_2:
     m 5 "It's just a hunch, but..."
     mc "...Well, there's not really anything wrong with that!"
     m 1n "Oh, well I know...!"
-    m "I was just saying~"
+show monika om at
+    mI was just saying~"
     return
 
 label m_natsuki_3:
     m 2j "Sticking with the Natsuki style once more, I see~"
     m 2d "Hmm..."
-    m "You really like Natsuki, don't you?"
+show monika om at
+    mYou really like Natsuki, don't you?"
     mc "Eh? That's--"
     m 5 "Oh, come on, [player]."
-    m "It's awfully suspicious, you know?"
-    m "Spending time with her in the clubroom every day..."
-    m "Pretending to like the manga that she's into..."
+show monika om at
+    mIt's awfully suspicious, you know?"
+show monika om at
+    mSpending time with her in the clubroom every day..."
+show monika om at
+    mPretending to like the manga that she's into..."
     mc "Y-You know how Natsuki is...!"
     mc "If I don't indulge her, she'll end up hating me."
     m 2e "Eh?"
     m 2a "No, I think you're misunderstanding, [player]."
-    m "It's not like Natsuki just hates anyone who doesn't give her what she wants."
+show monika om at
+    mIt's not like Natsuki just hates anyone who doesn't give her what she wants."
     m 2d "Yeah, she's assertive, but she's not that selfish..."
-    m "In fact, I think you're the only one who's indulged her as much as you have."
+show monika om at
+    mIn fact, I think you're the only one who's indulged her as much as you have."
     mc "Is that so..."
     "I kind of knew that, but I just didn't want to admit it."
-    m "So, I just need to ask one thing of you..."
+show monika om at
+    mSo, I just need to ask one thing of you..."
     m 1e "...Be careful. Please?"
-    m "Natsuki is kind of unpredictable."
-    m "A lot of times, she doesn't even know what she wants."
+show monika om at
+    mNatsuki is kind of unpredictable."
+show monika om at
+    mA lot of times, she doesn't even know what she wants."
     m 1i "After all, she's the youngest one here."
-    m "She might not know how to handle her own feelings properly."
-    m "What I'm saying is..."
+show monika om at
+    mShe might not know how to handle her own feelings properly."
+show monika om at
+    mWhat I'm saying is..."
     m 1m "If something bad happens, then it could end up damaging the club, too..."
     m 5 "And you wouldn't do that to me...right?"
     mc "That's--"
     "I'm not sure how to respond to Monika."
     "While I care about her and the club, it's also kind of unfair to bring that up."
-    m "Well...you're smart."
-    m "I'm sure you'll do the right thing."
+show monika om at
+    mWell...you're smart."
+show monika om at
+    mI'm sure you'll do the right thing."
     "Monika smiles sweetly."
     return
 
 label m_sayori_3:
     m 1k "Ahaha."
-    m "It's kind of funny..."
+show monika om at
+    mIt's kind of funny..."
     mc "How so?"
     m 1a "No, not the poem..."
     m 2a "I mean, it's funny how your poems and Sayori's poems have been getting more and more similar to each other every day."
-    m "I'm surprised you're so in sync with her."
+show monika om at
+    mI'm surprised you're so in sync with her."
     m 2d "Then again, you've been spending a lot of time together lately, haven't you?"
     mc "Ah, I guess you could say that..."
     mc "Although we kind of grew up as best friends, I haven't been seeing as much of her this past year..."
     mc "But since I joined the club, we've been spending a lot of time together again."
     m 1a "I see, I see~"
-    m "That reminds me..."
-    m "About how Sayori's been a little bit off today..."
+show monika om at
+    mThat reminds me..."
+show monika om at
+    mAbout how Sayori's been a little bit off today..."
     mc "Yeah? Did she tell you something?"
     m 1n "Ah..."
-    m "Well..."
+show monika om at
+    mWell..."
     m 2l "[player], you haven't been flirting with her, have you?"
     mc "O-Of course not!"
     mc "I've been treating her like I always do."
     m 2a "Alright."
     m 5 "Just making sure~"
-    m "I know how much you care about her..."
-    m "It would be terrible if something bad happened to her, so keep an eye on her."
+show monika om at
+    mI know how much you care about her..."
+show monika om at
+    mIt would be terrible if something bad happened to her, so keep an eye on her."
     m 2d "Sayori's been acting so much happier ever since you joined the club."
-    m "What could have happened all of a sudden...?"
+show monika om at
+    mWhat could have happened all of a sudden...?"
     mc "..."
     m 1l "...Well, never mind."
-    m "This really isn't the time to be talking about this..."
+show monika om at
+    mThis really isn't the time to be talking about this..."
     return
 
 label m_yuri_3:
     m 2e "Your style's gotten so refined, [player]."
-    m "Yuri's been teaching you a lot of things, hasn't she?"
+show monika om at
+    mYuri's been teaching you a lot of things, hasn't she?"
     mc "Well--"
     mc "I guess so."
     m 2a "Yeah... I've been noticing how much time you spend with her."
     m 2d "I think I've heard her say more words these past couple days than she's talked in the whole year."
-    m "Not sure how you did it, but that's pretty impressive..."
+show monika om at
+    mNot sure how you did it, but that's pretty impressive..."
     mc "Well, she just needs some patience and a way to talk about all the things in her head, I guess..."
     mc "I'm still getting the hang of it, myself."
     m 2a "Hm..."
-    m "You're certainly putting in a lot of effort."
+show monika om at
+    mYou're certainly putting in a lot of effort."
     m 2e "You must really like her."
     mc "Eh? That's--"
     m 5 "Ahaha!"
-    m "It's awfully suspicious, you know?"
-    m "Spending time with her in the clubroom every day..."
-    m "Reading that edgy novel with her..."
+show monika om at
+    mIt's awfully suspicious, you know?"
+show monika om at
+    mSpending time with her in the clubroom every day..."
+show monika om at
+    mReading that edgy novel with her..."
     mc "Well--!"
     mc "I just...feel bad that she has a hard time socializing."
     mc "It makes me want to make sure she doesn't spend all her time alone."
     mc "Besides, the novel isn't too bad either, you know..."
     m 1k "Alright, alright~"
-    m "I get you."
+show monika om at
+    mI get you."
     m 1a "Just...be careful, alright?"
-    m "I know that Yuri isn't used to opening herself up..."
+show monika om at
+    mI know that Yuri isn't used to opening herself up..."
     m 2d "So if something bad happens while she's vulnerable..."
-    m "Then it could be really hard for her."
+show monika om at
+    mThen it could be really hard for her."
     m 2i "Her books aren't a total escape from reality."
-    m "They're just a bandage."
+show monika om at
+    mThey're just a bandage."
     mc "You say that like I'm going to hurt her..."
     m 1l "Sorry, I didn't really mean that~"
-    m "If anything, she might accidentally hurt herself."
+show monika om at
+    mIf anything, she might accidentally hurt herself."
     return
