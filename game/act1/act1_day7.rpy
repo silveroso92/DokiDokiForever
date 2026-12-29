@@ -236,62 +236,72 @@
     show natsuki om at f43
     n "So we just follow what the guy says now?"
     show natsuki cm at t43
-    show monika om at t42
+    show monika om at f42
     m "Now Natsuki, half of us were wanting to do this in the first place and [player] was basically on the fence."
-    
+    show monika 
     m "We shouldn't blame him for gaining a new interest. That's what this club is for."
-    show sayori om at f11
-
-    
+    show sayori om at f41
+    show monika cm at t42
     s "Plus he doesn't have nearly as much experience with writing as the rest of us. So it's understandable that he's reluctant off the bat."
-    
+    show sayori cm at t41
     mc "I mean, yeah, but you didn't have to call me out like that, Sayori."
+    show monika om at f42
+    m "Also, I know the main fear is the vulnerability of it all."
     
-    m "Also, I know the main fear is the vulnerability of it all. So as an example of leadership, I am offering to perform one of my own proms to you all right now." 
-    
+    m "So as an example of leadership, I am offering to perform one of my own proms to you all right now." 
+    show monika
     m "Will you two hear me out?"
-    
+    show monika cm at t42
+    show natsuki
+    show yuri
     "Natsuki and Yuri look at each other and then back to Monika."
-    
+    show natsuki om at f43
     n "Sure, I guess."
-    
+    show natsuki cm at t43
+    show yuri om at f44
     y "We will be willing to listen."
-    
+    show yuri cm at t44
+    show monika om at f42
     m "Okay. Here it goes..."
-    
+    hide sayori
+    hide natsuki 
+    hide yuri 
+    show monika om at f11
     "Monika takes a deep breath and begins her performance with such grace and confidence that she's known for. "
-    
+    show monika
     "As it goes on, I notice that her poem is not as sad as the lyrics she wrote, but a bit more abstract. "
-    
+    show monika
     "Monika grabs the attention of everyone with her passionate voice and detailed delivery. "
-    
+    show monika
     "I begin to lose myself in her every word as each phase bounces through my mind trying to articulate just how I should feel in this moment. "
-    
+    show monika at d42
+    show sayori turned at t41
+    show natsuki turned at t43
+    show yuri turned at t44
     "The next thing I know, everyone else is applauding while Monika gives a casual bow. I try to follow suit with the others and begin to clap as well. "
-    
+    show monika
     "Monika seems to notice my delay as she turns to me as I start clapping, giving a sweet smile to me."
-    
-    show sayori om at f11
-
-
-
+    show sayori om at f41
     s "Wow, Monika! You really got a knack for poetry reciting. Are you moonlighting at open mic nights or something?"
-
+    show sayori cm at t41
+    show monika om at f42
     m "Ha ha...thanks, but that's a little too out of my wheelhouse." 
-
+    show monika
     m "I'm still working on my presentation and felt like one of my older poems I've committed to memory would be a good presentation."
-
+    show monika cm at t42
+    show yuri om at f44
     y "Both your performance and your work are immaculate. I must say, I very much enjoyed the amalgamation of the abstract and simplicity presented in your writing. "
-
+    show yuri
     y "It provides quite the breathing room for the imagination to wander. Not to mention the confidence in your presentation. It was awe inspiring."
-
+    show yuri cm at t44
+    show natsuki om at f43
     n "So are all your poems like that Monika? I'm pretty sure you fried [player]'s brain with it."
-
+    show natsuki cm at t43
     mc "Huh? What are you-"
-
+    show natsuki om at f43
     n "Either that or he's crushing hard for you. Guy couldn't stop gawking enough to realize you finished."
-
-    mcshow sayori om at f11
+    show natsuki cm at t43
+    show sayori om at f11
 
 
     s "He/I was not gawking!!"
