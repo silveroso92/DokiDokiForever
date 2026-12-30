@@ -301,16 +301,16 @@
     show natsuki om at f43
     n "Either that or he's crushing hard for you. Guy couldn't stop gawking enough to realize you finished."
     show natsuki cm at t43
-    show sayori om at f11
+    show sayori om at f41
 
 
-    s "He/I was not gawking!!"
-
+    s "He was not gawking!!"
+    show sayori cm at t41
 
     "Everyone freezes and looks between me and Sayori as we look at each other in slight confusion."
-
+    show natsuki om at f43
     n "Pfft...okay. Just to save you from more embarrassment, let's just agree you were too slow for her poem."
-
+    show natsuki cm at t43
     "I open my mouth to retort, but stop myself realizing the trouble with taking the other route."
 
     mc "*sigh* I will admit, some of the meaning is lost on me."
@@ -320,161 +320,214 @@
     mc "Why don't you enlighten me about the meaning of the poem? I mean, we have the author right here to confirm, don't we?"
 
     "Natsuki gets a bit of a shocked look on her face."
-
+    show natsuki om at f43
     n "Th-that's not how it works!"
-
+    show natsuki cm at t43
+    show yuri om at f44
     y "I will have to agree with Natsuki on this topic."
     show yuri  
     y "While an author's intentions can be present in a work, more abstract pieces such as this leads to encouraging the reader's interpretation to provide their own viewpoint on the output."
-
+    show yuri cm at t44
+    show natsuki om at f43
     n "Yeah! That! It was way too abstract to mean just one thing.  "
-
-    show sayori om at f11
-
+    show natsuki cm at t43
+    show sayori om at f41
     s "To be fair, it kinda flew over my head a bit as well."
-    show monika om 
+    show sayori cm at t41
+    show monika om at f42
     m "Well, poetry is a medium that can present new meaning depending on how you consume it."
     show monika cm
     m "My writing style does get easier to understand when reading it and can lead to new meanings the more you reread it."
-    
     #"Monika looks at me and begins to wink."
     show monika
     m "Isn't that right [player]?"
-    
-
-
+    show monika cm at t42
     "I look on as all the other girls start giving me a curious look."
-    
     mc "Uh, yeah. Reading is a bit easier cause I can go back and catch things I didn't the first time."
-    
-    n "Well, in that case, I'm sure I can get you something that even you can understand. If you want a lesson in straight forward meaning, I'm already a pro at that."
-    
-
+    show natsuki om at f43
+    n "Well, in that case, I'm sure I can get you something that even you can understand."
+    show natsuki
+    n "If you want a lesson in straight forward meaning, I'm already a pro at that."
+    show natsuki cm at t43
+    show monika om at f42
     m "So does that mean you're interested in sharing poetry?"
-    
-
+    show monika cm at t42
+    show natsuki
+    show yuri
+    show sayori
+    pause 1.0
+    show yuri
+    show natsuki om at f43 
     n "Well, maybe nothing too personal."
-    
+    show natsuki cm at t43
     "Yuri speaks up as well."
-    
-    y "I must admit, I was not immune to the persuasiveness of your performance. While I may not be comfortable with presenting verbally, I believe my nerves are solid enough to share my written work for you to read."
-    show sayori om at f11
-
+    show yuri om at f44
+    y "I must admit, I was not immune to the persuasiveness of your performance." 
+    show yuri
+    y "While I may not be comfortable with presenting verbally, I believe my nerves are solid enough to share my written work."
+    show yuri cm at t44
+    show sayori om at f41
     s "Alright! Sounds like everyone's on board!"
-    "Monika begins to beam, hearing that everyone is agreeing to the activity."
-    m "Thank you all for giving this a chance. We can start tomorrow, so make sure to bring a poem to share with everyone. We can trade off with each other one on one to give each other some feedback."
-    "Natsuki looks at me with a condescending look on her face."
-    n "You sure we shouldn't give until next week? SOME of us might need the extra time."
+    show sayori cm at t41
+    show monika 
+    pause 1.0
+    #"Monika begins to beam, hearing that everyone is agreeing to the activity."
+    show monika om at f42
+    m "Thank you all for giving this a chance. We can start tomorrow, so make sure to bring a poem to share with everyone." 
+    show monika
+    m "We can trade off with each other one on one to give each other some feedback."
+    show monika cm at t42
+    #"Natsuki looks at me with a condescending look on her face."
+    show natsuki om at f42
+    n "You sure we shouldn't give until next week?" 
+    show natsuki
+    n "SOME of us might need the extra time."
+    show natsuki cm at t42
     mc "I've got no problem with it, so I think little miss pro needs more time to think about what to write."
-    n "Please. I can write 10 poems in the next hour that can blow anything you'll ever write out of the water, you amateur."
-    show sayori om at f
-
+    show natsuki om at f42
+    n "Please." 
+    show natsuki
+    n "I can write 10 poems in the next hour that can blow anything you'll ever write out of the water, you amateur."
+    show sayori om at f41
+    show natsuki cm at t43
     s "It's not a competition, guys."
-    show sayori cm at t
-    show monika om
-    m "Alright, you two. That's enough. Geez, you two make me feel more like a mother than a president."
+    show sayori cm at t41
+    show monika om at f42
+    m "Alright, you two. That's enough."
+    show monika
+    m "Geez, you two make me feel more like a mother than a president."
+    show monika cm at t42
+    show sayori happ ce cm at t41
+    show sayori happ ce cm at t44
+    show natsuki
     "Yuri and Sayori giggle as Natsuki sticks her tongue out at me as I roll my eyes."
+
+    scene bg club_day
     "As I pack my bag up after Monika dismisses us for the day, I feel a tap on my shoulder."
     m "Before you go..."
+    show monika forward at t11
     "I turn around to see Monika staring at me with a comforting look on her face."
+    show monika om at f11
     m "I want to thank you again for your encouragement. I don't think I would have been able to perform that on my own."
+    show monika cm at t11
     mc "I doubt I did much. I mean, you seemed so natural up there. It was quite..."
+    show monika om at f11
     m "...mesmerizing?"
-    "Monika finishes my sentence with a cheeky smile."
+    show monika cm at t11
+    #"Monika finishes my sentence with a cheeky smile."
     mc "I...guess you noticed. Sorry if I made you feel uncomfortable."
+    show monika om at f11
     m "Don't worry. I'm quite used to boys staring at me like that."
+    show monika cm at t11
     "She giggles to herself while I begin to turn beet red."
-    mc "I-it was more of the performance and the words and stuff. Kinda made me realize how unskilled I am at writing. I just hope I don't embarrass myself tomorrow."
+    mc "I-it was more of the performance and the words and stuff. Kinda made me realize how unskilled I am at writing."
+    mc "I just hope I don't embarrass myself tomorrow."
+    show monika om at f11
     m "Hey, don't sell yourself short. We all start somewhere. And no one here will make fun of you for your efforts."
+    show monika om at f11
+    show natsuki turned at f41
     n "No promises."
+    hide natsuki with moveoutleft
     "She briskly walks out the room looking back at me with her cheeky smile."
-    m "Well, no one ELSE will make fun of you. We all have our opinions and biases. But the worst you'll get is constructive criticism, even with our resident sour patch kid."
+    show monika ce om at f11
+    m "Well, no one ELSE will make fun of you." 
+    show monika 
+    m "We all have our opinions and biases. But the worst you'll get is constructive criticism, even with our resident sour patch kid."
+    show monika cm at t11
     "I reflect on her words and I'm filled with confidence."
     mc "Alright. I'll do my best."
+    show sayori turned at t41
     "Sayori comes up to us and Monika glances towards her and me."
+    show monika om at f11
     m "That's all. You two have a good night. Looking forward to tomorrow."
-    show sayori om at f11
-
+    show monika cm at t11
+    show sayori om at f41
     s "Same here!"
+    hide sayori
+    hide monika
     "Me and Sayori walk out as Monika goes back to the teacher's desk."
     scene bg residential_day
     "On the way home, Sayori expresses her excitement at the idea of the club sharing poems."
-    show sayori om at f11
+    show sayori turned om at f11
 
     s "This is gonna be sooo fun! I can't wait to read everyone's poems."
+    show sayori cm at t11
     mc "Don't forget. You have to write one too."
     show sayori om at f11
-
     s "Of course I will. I'm not gonna let everyone down after you helped convince Monika to perform."
+    show sayori cm at t11
     mc "I wouldn't say I convinced her. More like I- wait. What made you think it was me in the first place?"
     show sayori om at f11
-
     s "Then what were you two talking about before she did?"
+    show sayori cm at t11
     mc "Oh. That. I was returning something to her."
     "Sayori looks away for a bit."
     show sayori om at f11
-
     s "Hey, [player]. Do you think Monika is a great person?"
+    show sayori cm at t11
     "Well that came out of nowhere. I turn to Sayori with a raised eyebrow."
     mc "Where did that come from?"
     "Sayori begins to point her fingers together."
-    show sayori om at f11
-
-    s "Well, she's pretty, talented, confident, and caring."
+    show sayori tap om at f11
+    s "Well, she's pretty, talented, confident, and caring..."
+    show sayori cm at t11
     mc "Sounds to me like you've answered your own question."
     show sayori om at f11
-
     s "With that said, I have noticed...things."
+    show sayori cm at t11
     "I slow down in my stride."
     mc "What kind of 'things?' Do you think she's doing drugs or something."
-    show sayori om at f11
-
+    show sayori turned om at f11
     s "N-No! Nothing like that! Not at all!"
-    show sayori om at f11
-
+    show sayori 
     s "It's just...every so often, I look over at her and she's..kinda staring."
-    show sayori om at f11
-
+    show sayori
     s "At...you."
+    show sayori cm at t11
     "My eyes open wide realizing how perceptive Sayori can be."
     mc "I...also noticed it. Whenever I glance at her she looks away."
-    "Sayori then starts looking at me with a teasing smile."
+    show sayori
+    pause 1.0
+    #"Sayori then starts looking at me with a teasing smile."
     show sayori om at f11
-
     s "Do you think she likes you?"
+    show sayori cm at t11
     mc "I mean, yeah. She doesn't seem to dislike any of us."
     "Sayori then jabs me with her elbow"
     show sayori om at f11
-
-    s "You know what I mean. Does she LIKE like you."
-    mc "HA! Yeah right. Her liking me like that? Not a chance. She probably has guys asking her out every class period. Besides, dating isn't something I'm looking towards at the moment."
+    s "You know what I mean. Does she {i}LIKE{i} like you."
+    show sayori cm at t11
+    mc "HA! Yeah right. Her liking me like that? Not a chance. She probably has guys asking her out every class period." 
+    mc "Besides, dating isn't something I'm looking towards at the moment."
     "Sayori's smile disappeared."
     show sayori om at f11
-
     s "Oh. Right. Sorry for even bringing it up"
+    show sayori cm at t11
     "She begins walking with her head down, staring at the ground."
     "I bump my shoulder into hers."
     mc "Hey. Don't worry about it. You've been a massive help with that whole thing already. "
     mc "Besides, even if I was ready to date again, I doubt Monika would give me the time of day in that regard."
     show sayori om at f11
-
     s "Stop selling yourself short. You're a great guy and any girl would be happy to be with you."
-    mc "You say that like a mom. But for real, chances are she doesn't have time for a relationship. Probably why she turns down all the guys who approached her."
+    show sayori cm at t11
+    mc "You say that like a mom. But for real, chances are she doesn't have time for a relationship."
+    mc "Probably why she turns down all the guys who approached her."
     show sayori om at f11
-
     s "But what if she said she was interested?"
+    show sayori cm at t11
     mc "Did she?"
     show sayori om at f11
-
     s "Huh?"
+    show sayori cm at t11
     mc "Tell you. Did she say she was interested?"
     show sayori om at f11
-
     s "Well, she hasn't said anything to me about it. But the way she looks at you, what else could it be?"
-    mc "Well, I've thought of that and I have 3 reasons. 1. She is keeping an eye on the demeanor of the newest member, who helps make the club official."
+    show sayori cm at t11
+    mc "Well, I've thought of that and I have tree ideas." 
+    mc "1. She is keeping an eye on the demeanor of the newest member, who helped make the club official."
     show sayori om at f11
-
     s "I can see that."
+    show sayori cm at t11
     mc "2. I'm the only guy there amongst pretty girls, so she's making sure I don't fulfill Natsuki's prophecies."
     show sayori om at f11
     s "I mean, you're not that much of a pervert."
@@ -483,9 +536,12 @@
     show sayori om at f11
     s "What?"
     show sayori cm at t11
-    mc "Slander aside, the last reason, and probably most likely, is the elephant in the room. Elsea."
+    mc "Slander aside, the last reason, and probably most likely, is the elephant in the room." 
+    mc "Elsea."
     show sayori om at f11
-    s "Ah. That one does make sense. I think they still have a class or two together as well this semester."
+    s "Ah. That one does make sense."
+    show sayori
+    s "I think they still have a class or two together as well this semester."
     show sayori cm at t11
     mc "Yeah, it could be that she's heard some things. But...I don't know."
     show sayori om at f11
