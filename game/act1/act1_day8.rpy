@@ -258,146 +258,165 @@
     show natsuki om at f44
     n "Eh. I got no problem with it. Might as well get this over with."
     show natsuki cm at t44
-    show yuri om at f
-    y "*Sigh* Thank you, you all for the added reprieve."
+    show yuri om at f41
+    y "{i}*Sigh*{i} Thank you, you all for the added reprieve."
+    show yuri cm at t41
+    pause 0.25
+    hide sayori
+    hide natsuki
+    hide monika
+    hide sayori
+    "As we pair off, I begin to try to gravitate to Sayori as I feel she will understand it better."
+    "My attempt was met with an eager grin of the bow haired ball of sunshine."
 
-    "As we pair off, I begin to try to gravitate to Sayori as I feel she will understand it better. My attempt was met with an eager grin of the bow haired ball of sunshine."
-
-    show sayori om at f
+    show sayori turned happ om at f11
     s "You! You! [player]! We shall share poems first!"
-
+    show sayori cm at t11
     mc "Yeah, I was actually hoping for this."
-
-    show sayori om at f
+    show sayori om at f11
     s "Don't worry. I know it's your first time so I'll be gentle."
-
+    show sayori cm at t11``
     mc "Uhh..."
-
-    show natsuki om at f
+    show natsuki turned om at f41 with moveinleft
     n "Geez, get a room Sayori."
-
+    hide natsuki with moveoutright
+    show sayori
+    pause 0.75
+    show sayori
+    pause 1.0
     ##"Sayori's face goes from a look of confusion to awareness, and then to utter embarrassment."
-
-    show sayori om at f
-    s "That is NOT how that was supposed to- ffffmmmm...."
-
+    show sayori om at f11
+    s "That is {i}{b}NOT{b}{i} how that was supposed to-{nw=2}" 
+    show sayori tap     
+    s "{b}ffffrrrmmmm....{b}"
     "I begin to chuckle at the situation she got herself into as we walk over to the other side of the classroom."
-
+    
+    scene bg club_day
+    show sayori turned at t11
     mc "Well, here you go."
-
-    show sayori om at f
+    show sayori ce om at f11
     s "Thank you, sir! And here you are as well."
     ###Sayori poem
-
+    show sayori oe cm at t11
     "As I read the poem I can't help to revel in both the quality and personality of her poem. "
-
     "While I can see the happiness in the words, there's a bit of a somber tone over them. And that last line..."
-
     "Wait..."
-
     mc "We're you late because you were writing your poem this morning?"
-
-    "Sayori gulps."
-
-    show sayori om at f
-    s "Whaa? Nahhh. What makes ya say that..."
-
-    "Mc: I could be wrong, but it's quite odd to be craving breakfast late at night."
-
-    show sayori om at f
+    show sayori
+    pause 2.0
+    #"Sayori gulps."
+    show sayori om at f11
+    s "Whaa? Nahhh...W-what makes ya say that?"
+    show sayori cm at t11
+    mc "I could be wrong, but it's quite odd to be craving breakfast late at night."
+    show sayori om at f11
     s "Sounds like someone's never had pancakes for dinner."
-
+    show sayori cm at t11
     mc "Wait a minute..."
-
+    show sayori 
     "I hold her paper up to my nose and sniff it."
-
+    show sayori
     mc "Sayori I can smell the syrup."
 
-    show sayori om at f
-    s "MmmmFine! But I just finished it this morning. I kinda had a bit of a block last night. Besides, you were late too."
-
+    show sayori tap om at f11
+    s "Mmmm...Fine! But I only did the last part this morning!" 
+    show sayori 
+    s "I kinda had a bit of a block last night. Besides, you were late too."
+    show sayori cm at f11
     mc "But still earlier than you. I even finished my poem last night like I was supposed to."
-    show sayori om at f
-    s "Stop being a meanie and get back to the poem. Did you understand it?"
-
-    mc "Oh, umm. I think? What I got from it was...uh, hope for the future, but there's still that bit of fear of something bad happening. "
-
+    show sayori om at f11
+    s "Stop being a meanie and get back to the poem. What ya think about it?"
+    show sayori cm at t11
+    mc "Oh, umm...it's good. I think? How am i suppose to judge this?" 
+    show sayori om at f11
+    s "It's okay. Just start off by going over what you got from it."
+    show sayori cm at t11
+    mc "What I got from it was...uh, hope for the future, but there's still that bit of fear of something bad happening."
     mc "Kinda like a leap of faith? Kinda...bittersweet, but more sweet than bitter."
-
-    show sayori om at f
-    s "That's pretty much it? Yeah, bittersweet poems are kinda my thing."
-
+    show sayori 
+    pause 1.0   
+    show sayori om at f11
+    s "That's pretty much it. Yeah, bittersweet poems are kinda my thing."
+    show sayori cam at t11
     mc "I'm kind of surprised you like writing about sad things."
-
-    show sayori om at f
-    s "Well, it's kinda flat to be gung-ho about just happy things. Without reflecting on the sad stuff, it's harder to appreciate the happy moments."
-
-    "I guess I never realized how much depth Sayori really has even after all this time. But is that because we grew apart or because I never saw it in the first place?"
-
+    show sayori om at f11
+    s "Well, it's kinda flat to be gung-ho about just happy things." 
+    s "Without reflecting on the sad stuff, it's harder to appreciate the happy moments."
+    show sayori cm at t11 
+    "I guess I never realized how much depth Sayori really has even after all this time." 
+    "But is that because we grew apart or because I never saw it in the first place?"
+    show sayori 1
     mc "Well, good job. Very well done. So, what did you think of mine?"
-
-    show sayori om at f
-    s "Huh?! Oh! I uhhh..was too focused on your reaction to mine I forgot to read it."
-
-    "She clonks on her head as she sticks out her tongue before she begins to read my poem."
-
-    "I can see her face slowly fade from anticipation to a somber concern."
-
-    show sayori om at f
+    show sayori om at f11
+    s "Huh?! Oh!" 
+    show sayori
+    s "I uhhh..was too focused on your reaction to mine I forgot to read it."
+    show sayori cm at t11
+    #"She clonks on her head as she sticks out her tongue before she begins to read my poem."
+    show sayori
+    pause 1.0
+    show sayori
+    pause 1.0   
+    #"I can see her face slowly fade from anticipation to a somber concern."
+    show sayori om at f11
     s "Is this about...you know.... Elsea?"
-
+    show sayori cm at t11
     mc "I mean, kinda. Mainly about how I've been feeling lately."
-
+    show sayori at dip 
+    pause 1.0
+    show sayori at player_perspective
     "Sayori sets my poem on the nearby desk and grabs my hand with a soft smile."
-
-    show sayori om at f
+    show sayori om
     s "You know, I'm always here for you."
-
     "I smile back at her."
-    mc "Yeah. I know. I've actually been feeling better since Sunday. It's just that nothing felt right while writing. Then I started to think about Monika's poem and..."
-
+    show sayori
+    mc "Yeah. I know. I've actually been feeling better since Sunday." 
+    mc "It's just that nothing felt right while writing." 
+    show sayori
+    mc "Then I started to think about Monika's poem and..."
+    show sayori at t11
     "Sayori lets go of my hand and sets back a bit."
-
-    show sayori om at f
-    s "O oh.Y-yeah. Uhh."
-
-    "She shakes her head a bit and smiles."
-
-    show sayori om at f
+    show sayori om at f11
+    s "O-oh.Y-yeah. Uhh..."
+    show sayori at t11
+    pause 0.5
+    #"She shakes her head a bit and smiles."
+    show sayori om at f11
     s "I'm glad! I told you she was great. Glad to see you finally coming around."
-
+    show sayori cm at t11
     mc "Uh. Yeah. I guess I am. So, what were your thoughts?"
-
-    show sayori om at f
-    s "Honestly? Pretty great. Sure, a bit bleak, but the emotion is there and gets the message across quite well."
-
-    mc "Huh. Thanks. I was worried it would be too bland. I was a bit scared to dig deep."
-
-    show sayori om at f
+    show sayori om at f11
+    s "Honestly? Pretty great." 
+    show sayori
+    s "Sure, a bit bleak, but the emotion is there and gets the message across quite well."
+    show sayori cm at t11
+    mc "Huh. Thanks. I was worried it would be too bland. I was a bit scared to dig deep like this."
+    show sayori om at f11
     s "And it paid off. Now that I know you have the potential, I can't wait to read the next [player] original."
-
+    show sayori cm at t11
     mc "Don't get your hopes up. This was probably my peak."
-
-    show sayori om at f
+    show sayori om at f11
     s "Nope! My hopes are staying sky high cus you'll only get better with practice!"
-
+    show sayori cm at t11
     mc "Heh. Thanks. That means a lot."
-
+    scene bg club_day
+    show natsuki turned at t11
     "As we switch off to our next member, I head off to Natsuki, who is staring daggers at her poem."
-
+    show natsuki
     "I stand in front of her quietly as she sharply looks up. "
-
     mc "You...doin..fine?"
-
-    "Natsuki then looks down and away from me."
-    show natsuki om at f
+    show natsuki
+    pause 1.0
+    show natsuki
+    pause 0.5
+    #"Natsuki then looks down and away from me."
+    show natsuki om at f11
     n "Eh..."
-
+    show natsuki cm at t11
     mc "Y-yeah. I kinda feel that too. I guess you were right about the whole awkwardness thing."
-
-    show natsuki om at f
-    n "You say that like I'm ever wrong. Whatever. Just...Here!"
-
+    show natsuki om at f11
+    n "You say that like I'm always wrong. Whatever. Just...Here!"
+    show natsuki cm at t11
     "She flings her poem towards me and holds it out for me to take."
 
     ###Natsuki's poem
@@ -412,17 +431,17 @@
 
     show natsuki om at f
     n "I figured you wouldn't like it."
-
+    show natsuki cm at t11
     mc "Huh?"
 
     show natsuki om at f
     n "I can see it in your face. That little eyebrow crap you do?"
-
+    show natsuki cm at t11
     mc "Eyebrow crap? Wait, I do that? What are you-"
 
     show natsuki om at f
     n "*Groan* Just come out and say you hate it so we can get it over with."
-
+    show natsuki cm at t11
     mc "Fine. I like it."
 
     show natsuki om at f
@@ -430,19 +449,19 @@
 
     show natsuki om at f
     n "...Huh?"
-
+    show natsuki cm at t11
     mc "I like it."
 
     "Natsuki begins to squint her eyes at me."
 
     show natsuki om at f
     n "What part exactly?"
-
+    show natsuki cm at t11
     mc "I have to break that down to you?"
 
     show natsuki om at f
     n "If you don't then you're either a liar or you're a moron. To be honest, the latter does make sense..."
-
+    show natsuki cm at t11
     mc "Okay, Fine! I like that the poem is simple, yet strong. To me, it means the best we can do is try because that's what we're made to do."
 
     mc "I like how it starts with such a rhythmic bounce to it and then falls flat at the end to subvert expectations."
@@ -451,14 +470,16 @@
 
     show natsuki om at f
     n "You're not just saying that to try and be nice are you?"
-
+    show natsuki cm at t11
     mc "I'd say my only complaint was that it's too short, but I feel you would take that personally."
 
     "Natsuki then smiles as she jabs me in the arm."
 
     show natsuki om at f
-    n "You jerk. Well, at least you're not a liar. And I guess  I can take moron off the table as well since you have enough sense to recognize a pro."
-
+    n "You jerk." 
+    show natsuki
+    n "Well, at least you're not a liar. And, I guess I can take moron off the table as well since you have enough sense to recognize a pro."
+    show natsuki cm at t11
     mc "Why thank you oh great pro."
 
     "Natsuki chuckles to herself with a big grin on her face."
@@ -467,41 +488,41 @@
 
     show natsuki om at f
     n "Sure, I'd be happy to give you some pointers."
-
+    show natsuki cm at t11
     "As I hold my poem out to her, she almost snatches it out of my hands. I can't tell if it was out of eagerness or pure aggression. With her, it's quite a toss up."
-
+    show natsuki cm at t11
     "As she reads it the slight smug look on her face slowly turns into one of concern. As she hands it back to me, she rubs the back of her head."
 
     show natsuki om at f
     n "Uh. It doesn't suck so, good job."
-
+    show natsuki cm at t11
     mc "Thanks? So, that's it?"
 
     show natsuki om at f
     n "That depends. Are you...okay? That was kind of a downer."
-
+    show natsuki cm at t11
     mc "Yeah. Just had some stuff to get off my chest and I read something that kinda inspired it out of me."
 
     show natsuki om at f
     n "Well, that makes sense. Especially for your first poem. It's good for what it is. Not great, but not crap."
-
-    mc "Wow. Mediocrity. Such high praise from the pro of poetry. Thank you Miss Poetry."
+    show natsuki cm at t11
+    mc "Wow. Mediocrity. Such high praise from the pro of poetry. Thank you Miss Pro-etry."
 
     show natsuki om at f
-    n "Tee hee. That's actually a good one. See. Simple stuff like that can be powerful. You don't need fancy words to write."
-
+    n "That's actually a good one. See. Simple stuff like that can be powerful. You don't need fancy words to write."
+    show natsuki cm at t11
     mc "Mmhhmm. Few words work well."
 
     "Natsuki starts glaring at me."
 
     show natsuki om at f
-    n "Look. If I need a dictionary and 4 lines for me to understand that you said ' I walked down the street', then you failed your job as a poet."
-
+    n "Look. If I need a dictionary and 4 lines for me to understand that you said 'I walked down the street', then you failed your job as a poet."
+    show natsuki cm at t11
     mc "Huh. I never thought of it that way. I'm gonna keep that in mind. Thanks."
 
     show natsuki om at f
     n "No problem."
-
+    hide natsuki
     "Natsuki hands me my poem as she walks over to Sayori. I take a look at who to go to next as Monika walks up to me."
 
     show monika om at
