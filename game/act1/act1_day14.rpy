@@ -61,19 +61,20 @@ label act1_day14:
     s "Sayori reporting for cupcake duty."
     show sayori cm at t11
     mc "At ease, soldier. Before we move out, you better fuel up. Don't want any casualties on our mission."
-    
+    show sayori
     "I hold the burrito out towards her as she sniffs it."
     show sayori om at f11
     s "Mmmmm...burrito..."
     show sayori cm at t11
     "She grabs it and begins gnawing at it like a feral animal."
-    
-    mc "I forgot how...cute you are when you eat those."
+    show sayori
+    mc "I forgot how...
+    mc "...cute you are when you eat those."
     show sayori om at f11
     s "hmfp...meanie..."
     show sayori cm at t11
     mc "Yeah, talking with a full mouth ain't helping."
-
+    show sayori om at f11
     s "Stop iiit! It's too early for this!"
     show sayori cm at t11
     mc "Fine, I'll stop. Finish up so we can get a move on."
@@ -82,7 +83,7 @@ label act1_day14:
     mc "Alright. I'll take these two and you take those two. "
     mc "Do NOT try to even sneak a peek! Don't forget. The penalty is DEATH."
     show sayori om at f11
-    s "I mean, YOUR death..."
+    s "I mean, {i}your{i} death..."
     show sayori cm at t11
     mc "Sayori, I WILL haunt you."
     show sayori om at f11
