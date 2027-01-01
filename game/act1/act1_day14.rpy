@@ -1,21 +1,39 @@
-﻿
+
 label act1_day14:
     scene bg black
     "Festival Day"
     scene bg club_day2
+    show sayori turned at f11
     s "[player], where have you been? The performance is about to start!"
+    show sayori at t11
     mc "Sorry, I don't know what happened."
+    show sayori at t21
+    show natsuki turned at f22
     n "Did you bring the cupcakes?"
+    show natsuki cm at t22
     mc "Wait, I didn't bring them?"
+    show sayori at t31
+    show natsuki at t32
+    show yuri turned at f33
     y "Do you have your poem?"
+    show yuri at t33
     mc "Wait..it's..somewhere..."
-show monika om at
-    mYou're going to ruin this for the club!"
+    show sayori at t41
+    show natsuki at t42
+    show yuri turned at t43
+    show monika forward at f44
+    m "You're going to ruin this for the club!"
+    show monika at t44
     mc "I'm trying my best!"
+    show sayori at f41
+    show natsuki at f42
+    show yuri turned at f43
+    show monika forward at f44
     dokis "Don't let us down!"
     dokis "Don't let us down!"
     dokis "Don't let-"
     scene bg bedroom
+    
     "My eyes shoot open. "
     "I grab my phone and check the time. "
     "5:57. "
@@ -24,6 +42,8 @@ show monika om at
     "I was able to get ready relatively quickly this morning. "
     "Can't tell if it's the anxiety of the event or the excitement of the festival, but I'm wired this morning. "
     "I pull out my phone to give her a call to make sure she's up."
+    
+
     "*Riing riing* [Phone Ringing Calling Sound]"
     s "H-hello?"
     "Great. She sounds like she just woke up."
@@ -35,40 +55,80 @@ show monika om at
     "*DING DONG*" #[Doorbell Ring]"
     scene bg front_door_morning
     "The door rings as I'm finishing my burrito."
+    show sayori turned at t11
     "I open the door to find a slightly lethargic Sayori with her eyes half open."
-    s "Sayori report for cupcake duty."
+    show sayori om at f11
+    s "Sayori reporting for cupcake duty."
+    show sayori cm at t11
     mc "At ease, soldier. Before we move out, you better fuel up. Don't want any casualties on our mission."
+    
     "I hold the burrito out towards her as she sniffs it."
+    show sayori om at f11
     s "Mmmmm...burrito..."
+    show sayori cm at t11
     "She grabs it and begins gnawing at it like a feral animal."
+    
     mc "I forgot how...cute you are when you eat those."
+    show sayori om at f11
     s "hmfp...meanie..."
+    show sayori cm at t11
     mc "Yeah, talking with a full mouth ain't helping."
+
     s "Stop iiit! It's too early for this!"
+    show sayori cm at t11
     mc "Fine, I'll stop. Finish up so we can get a move on."
     scene bg kitchen
     with dissolve
     mc "Alright. I'll take these two and you take those two. "
     mc "Do NOT try to even sneak a peek! Don't forget. The penalty is DEATH."
+    show sayori om at f11
     s "I mean, YOUR death..."
+    show sayori cm at t11
     mc "Sayori, I WILL haunt you."
+    show sayori om at f11
     s "Fine..."
+    show sayori cm at t11
     scene bg school
     "As we arrive, we see the other students are already working on the booths in the courtyard area. "
     "From what I can tell, it looks like mainly the sports clubs hosting outside with a few classes setting up food booths. "
+    show sayori forward at t11
     "I look back at Sayori and can see she's already planning her path when we're done."
+    
     s "[player]!! LOOK! Funnel cake..."
-    mc "Don't get too distracted, we still got to finish our setup."
-    s "Right!"
+    show sayori cm at t11
+    mc "Sayori..."
+    show sayori om at f11
+    s "Right! Can't get distracted."
+    show sayori om at f11
+    s "We still got to finish our setup."
+    show sayori cm at t11
     scene bg club_day
     "We walk into the clubroom to see everyone else already there setting up decorations. "
-    "Natsuki and Monika are placing table covers and battery operated candles on each of the desks while Yuri is adding some streamers on a blackboard near the front."
+    "Natsuki and Monika are placing table covers and battery operated candles on each of the desks."
+    " Meanwhile, Yuri is adding some streamers on a blackboard near the front."
+    show natsuki turned at f22
+    show sayori turned at t21
     n "Geez! Even when you're early you're late!"
-    s "Sorry! I was so excited for today that I couldn't sleep! Then I uhh...didn't wanna wake up...heh heh."
-show monika om at
-    mDon't let Natsuki get at you, Sayori. She only showed up 5 minutes ago."
+    show natsuki cm at t22
+    show sayori om at f21
+    s "Sorry! I was so excited for today that I couldn't sleep!"
+    show sayori 
+    s "Then I uhh...didn't wanna wake up...heh heh."
+    show sayori cm at t21
+    show monika forward om at f33
+    show natsuki at t32
+    show sayori at t31
+    m "Don't let Natsuki get at you, Sayori. 
+    show sayori 
+    show natsuki
+    show monika
+    m "She only showed up 5 minutes ago."
+    show monika cm at t33
     mc "And here I thought you were waiting for hours."
-    n "I was just worried about the cupcakes! Speaking of which, bring them over here."
+    show natsuki om at f32
+    n "I was just worried about the cupcakes!"
+    show natsuki
+    n "Speaking of which, bring them over here."
     "Natsuki guides us to a folding table draped with a cloth to place the cupcakes. She then opens each box inspecting the cupcakes."
     n "Not one missing or out of place. I guess you take your life seriously, [player]."
     mc "Glad to no longer be a joke in your eyes."
